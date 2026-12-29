@@ -11,8 +11,8 @@
 | 优先问题 | 已知边界 | 下一步可判定的目标 |
 |---|---|---|
 | [Godsil–Zhan §12 Q3](evidence.zh-CN.md#g10) | [循环图已有分类稿](evidence.zh-CN.md#c10)，线性连接集有额外限制 | 在五元向量空间上证明瞬时混合迫使整谱，或给非整谱简单图反例 |
-| [Coutinho–Guo 3.3](evidence.zh-CN.md#f10) | [QWM-06](evidence.zh-CN.md#f12) 报告一般有限谱判据 | 独立审查并从判据推出结构分类，追踪所有混合时刻的相位阶数 |
 | [Coutinho–Guo 4.6](evidence.zh-CN.md#f11) | [QWM-06](evidence.zh-CN.md#f12) 报告均匀目标的有限精确可行性判定，[强正则图](evidence.zh-CN.md#g05)有低维矩方法，[带符号模型](evidence.zh-CN.md#l05)存在边界不可达 | 刻画普通简单图上近似随机平均何时可精确实现 |
+| [Mullin 3.1](evidence.zh-CN.md#f09) · [PC-91354](https://github.com/OpenRSI-Foundation/physics-commons/issues/13195) | [F12](evidence.zh-CN.md#f12) 报告回答 [F10](evidence.zh-CN.md#f10) 的存在性问题（Coutinho–Guo 3.3），仍待独立审查 | 对所有混合时刻，证明演化算符必有有限阶，或给普通简单图反例 |
 | [Cao–Zhu §6](evidence.zh-CN.md#c11) | 奇素数和素数平方可近似，偶环 n≥6 有误差下界 | 先判 C₂₇ 的近似瞬时混合，再推广到奇素数幂 |
 | [Viren §7](evidence.zh-CN.md#t07) | 存在性、点数、窗口是三个目标 | 区分自由时刻最小支持、指定网格和最短读出窗口 |
 
@@ -25,11 +25,13 @@
 | [路径 P_N，N≥3](evidence.zh-CN.md#p19) | × | × | [令 q=N+1，排除 q 为 15、21 的倍数或 q≥12 且为 6 的倍数](evidence.zh-CN.md#p14) |
 | [环 C_n](evidence.zh-CN.md#c06) | 仅 3、4，有形式化报告 | [偶阶仅 4，奇素数与其平方可行，其余逐项待查](evidence.zh-CN.md#c11) | [全体可行，至多 ⌊n/2⌋+1 点](evidence.zh-CN.md#c12) |
 | [完全图，n≥2](evidence.zh-CN.md#f02) | 2、3、4 | 同左，周期性 | [2、3、4](evidence.zh-CN.md#f08) |
-| [强正则图](evidence.zh-CN.md#g04) | 原分类有更正 | 须区分整谱与非整谱 | [连通非完全情形，报告至多两点](evidence.zh-CN.md#g05) |
+| [强正则图](evidence.zh-CN.md#g04) | 预印本提出更正 | 须区分整谱与非整谱 | [连通非完全图，可行时报告至多两点](evidence.zh-CN.md#g05) |
 | [笛卡尔积](evidence.zh-CN.md#x01) | 要求因子共时 | 要求共同逼近 | [边缘可行仍可能联合失败](evidence.zh-CN.md#x03) |
 | [成对能谱仿射平面，带符号权](evidence.zh-CN.md#l05) | q<4A | q≤4A | q<4A，近似平均放宽至 q≤4A |
 
 固定长时间 [Cesàro 平均](evidence.zh-CN.md#f06)单列，普通简单图至少二阶时仅 K₂ 均匀。[测量后再演化](evidence.zh-CN.md#f04)允许改变过程，也另列。
+
+**相邻问题**　固定长时间平均矩阵的秩见 [F13](evidence.zh-CN.md#f13) [F14](evidence.zh-CN.md#f14) [F15](evidence.zh-CN.md#f15)。允许中间测量后，大直径路径有停步协议报告 [L10](evidence.zh-CN.md#l10) [L11](evidence.zh-CN.md#l11)，星图的步数下界见 [L12](evidence.zh-CN.md#l12)。它们不改变上表的单次读出结论。
 
 ## 证据使用
 

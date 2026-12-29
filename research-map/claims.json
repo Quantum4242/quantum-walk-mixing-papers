@@ -72,16 +72,17 @@
     ],
     "status": "partial",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "Heath Gerhardt",
       "John Watrous"
     ],
-    "locator": "Continuous-time quantum walks on the symmetric group",
+    "locator": "Continuous-time quantum walks on the symmetric group · APPROX/RANDOM 2003, pp. 290–301",
     "en": "Character expansions reveal destructive interference and nonuniform limiting distributions for selected generating sets of the symmetric group. Distinguish a limiting law from an instantaneous obstruction.",
     "zh": "对称群若干生成集上，特征标展开显示相消干涉和非均匀极限分布。仅凭极限分布不能排除瞬时混合。",
     "sources": [
+      "https://doi.org/10.1007/978-3-540-45198-3_25",
       "https://arxiv.org/abs/quant-ph/0305182"
     ],
     "code": [],
@@ -130,7 +131,7 @@
     ],
     "status": "settled",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "Ana Best",
@@ -138,10 +139,11 @@
       "Shawn Mead-Gluchacki",
       "Christino Tamon"
     ],
-    "locator": "Mixing of Quantum Walks on Generalized Hypercubes · Hamming graphs · Theorem 4",
+    "locator": "Mixing of Quantum Walks on Generalized Hypercubes · Hamming graphs · Theorem 4 · Int. J. Quantum Inf. 6",
     "en": "For H(d,q) with d≥1 and q≥2, uniformity is equivalent to q=2,3,4. Marginalizing the tensor power forces Kq to mix, including at the abstract’s ambiguous cutoff q=5 where 4/q² is too small.",
     "zh": "H(d,q) 在 d≥1、q≥2 时恰好对 q=2、3、4 可混合。张量积取边缘即要求 Kq 混合。摘要边界用语容易误读，q=5 时非对角概率至多 4/25，小于 1/5。",
     "sources": [
+      "https://doi.org/10.1142/S0219749908004377",
       "https://arxiv.org/abs/0808.2382",
       "https://arxiv.org/abs/quant-ph/0209106",
       "https://arxiv.org/pdf/0808.2382#page=9"
@@ -262,9 +264,9 @@
       "Gabriel Coutinho",
       "Krystal Guo"
     ],
-    "locator": "Selected open problems · 3.1",
-    "en": "Mullin’s question asks whether all eigenvalues of U at a uniform instant are roots of unity for ordinary graphs. Allowing arbitrary scalar shifts changes the question. OQP A36 still flags the general problem.",
-    "zh": "Mullin 问普通图在均匀时刻的演化算符特征值是否全是单位根。任意标量平移会改变这个命题。OQP A36 仍将一般问题列为开放。",
+    "locator": "Selected open problems · 3.1 · Physics Commons PC-91354",
+    "en": "Mullin’s question asks whether all eigenvalues of U at a uniform instant are roots of unity for ordinary graphs. Allowing arbitrary scalar shifts changes the question. OQP A36 still flags the general problem. Physics Commons accepted Xiaotian Li’s restatement as PC-91354. It asks if every mixing time gives exact return at some positive integer multiple.",
+    "zh": "Mullin 问普通图在均匀时刻的演化算符特征值是否全是单位根。任意标量平移会改变这个命题。OQP A36 仍将一般问题列为开放。Physics Commons 收录 Xiaotian Li 转述的算符形式 PC-91354，要求每个混合时刻都存在正整数倍精确回归。",
     "sources": [
       "https://doi.org/10.1515/spma-2024-0025",
       "https://arxiv.org/abs/2404.02236"
@@ -272,7 +274,8 @@
     "code": [],
     "review": [
       "https://openquantumproblems.com/p/A36",
-      "https://github.com/OpenRSI-Foundation/physics-commons/issues/13195"
+      "https://github.com/OpenRSI-Foundation/physics-commons/issues/13195",
+      "https://github.com/OpenRSI-Foundation/physics-commons/issues/13195#issuecomment-8199925918"
     ],
     "checked": "2026-12-30"
   },
@@ -941,7 +944,8 @@
     "status": "claimed",
     "evidence": [
       "R",
-      "X"
+      "X",
+      "L"
     ],
     "credit": [
       "Quantum4242"
@@ -2158,7 +2162,7 @@
   },
   {
     "id": "T04",
-    "year": 2016,
+    "year": 2017,
     "family": "tools",
     "topics": [
       "E",
@@ -2170,7 +2174,7 @@
     ],
     "status": "partial",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "Leonardo Banchi",
@@ -2178,10 +2182,11 @@
       "Chris Godsil",
       "Simone Severini"
     ],
-    "locator": "Pretty Good State Transfer in Qubit Chains · Heisenberg Hamiltonian",
+    "locator": "Pretty Good State Transfer in Qubit Chains · Heisenberg Hamiltonian · J. Math. Phys. 58",
     "en": "Kronecker compatibility tests constrain limiting phases. Transfer prescribes a target state. Approximate mixing instead asks for any compatible flat state, or one flat unitary globally.",
     "zh": "Kronecker 相容条件约束极限相位。态转移指定目标态。近似混合允许任何相容的平坦态，全局情形要求同一个平坦酉矩阵。",
     "sources": [
+      "https://doi.org/10.1063/1.4978327",
       "https://arxiv.org/abs/1608.04722"
     ],
     "code": [],
@@ -2222,7 +2227,7 @@
   },
   {
     "id": "T06",
-    "year": 2022,
+    "year": 2023,
     "family": "tools",
     "topics": [
       "C",
@@ -2234,15 +2239,16 @@
     ],
     "status": "partial",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "Javad Doliskani"
     ],
-    "locator": "How to Sample From The Limiting Distribution of a Continuous-Time Quantum Walk",
+    "locator": "How to Sample From The Limiting Distribution of a Continuous-Time Quantum Walk · IEEE Trans. Inf. Theory 69",
     "en": "Spectral ε-projectors sample the limiting distribution in an algorithmic access model. Account for oracle cost separately from the number of distinct readout times.",
     "zh": "谱 ε 投影在算法访问模型下采样极限分布。预言机查询成本应与互异读出时刻数分别核算。",
     "sources": [
+      "https://doi.org/10.1109/TIT.2023.3287556",
       "https://arxiv.org/abs/2209.13028"
     ],
     "code": [],
@@ -2299,7 +2305,7 @@
     ],
     "status": "partial",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "William Adamczak",
@@ -2310,10 +2316,11 @@
       "Jennifer Lin",
       "Christino Tamon"
     ],
-    "locator": "Non-uniform mixing of quantum walk on cycles",
+    "locator": "Non-uniform mixing of quantum walk on cycles · Int. J. Quantum Inf. 5",
     "en": "Early exclusions for classes of even orders, predating the full even-cycle result C01. Its time-averaged discussion uses a long interval.",
     "zh": "较早排除若干偶数阶环，后被 C01 的偶环结果涵盖。原文的时间平均取长区间。",
     "sources": [
+      "https://doi.org/10.1142/S0219749907003195",
       "https://arxiv.org/abs/0708.2096"
     ],
     "code": [],
@@ -2561,7 +2568,7 @@
     "methods": [
       "protocol"
     ],
-    "status": "open",
+    "status": "partial",
     "evidence": [
       "P"
     ],
@@ -2574,18 +2581,21 @@
       "Hanmeng Zhan"
     ],
     "locator": "Uniform Mixing in Chiral Quantum Walks · concluding questions (a)–(c)",
-    "en": "High-diameter trees with probabilistic mixing, speed limits for randomized stopping, and bounded-time Monte Carlo versions. Intermediate measurements distinguish these from F08.",
-    "zh": "大直径树的概率混合、随机停止的速度界、有界时间 Monte Carlo 版本。允许中间测量，问题范围与 F08 不同。",
+    "en": "Question (a) on unbounded tree diameter has two reported written solutions L10 and L11. L12 advances the star case of (b). General speed limits and (c) on fast bounded-time Monte Carlo protocols remain research targets.",
+    "zh": "第 (a) 问要求任意大直径树上的概率混合，已有两份书面解答报告 L10、L11。第 (b) 问的速度界在星图有新进展 L12。一般速度界及 (c) 的快速有界时间 Monte Carlo 协议仍待研究。",
     "sources": [
-      "https://arxiv.org/pdf/2605.04414#page=22"
+      "https://arxiv.org/pdf/2605.04414#page=22",
+      "https://arxiv.org/pdf/2605.04414#page=5"
     ],
     "code": [],
-    "review": [],
+    "review": [
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/issues/2"
+    ],
     "checked": "2026-12-30"
   },
   {
     "id": "T08",
-    "year": 2009,
+    "year": 2011,
     "family": "tools",
     "topics": [
       "R",
@@ -2598,17 +2608,18 @@
     ],
     "status": "settled",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "Raman Sanyal",
       "Frank Sottile",
       "Bernd Sturmfels"
     ],
-    "locator": "Orbitopes · §5 Thm 5.2",
+    "locator": "Orbitopes · §5 Thm 5.2 · Mathematika 57",
     "en": "The full trigonometric moment body through degree d is a PSD Hermitian Toeplitz section. Sparse harmonics are its projection if missing moments remain variables. Applies to rank-one commensurate frequencies over a full period.",
     "zh": "至 d 阶的完整三角矩体有半正定 Hermitian Toeplitz 表示。缺失矩保留为变量时可投影到稀疏谐波。适用范围是可公度的单基频和完整周期。",
     "sources": [
+      "https://doi.org/10.1112/S002557931100132X",
       "https://arxiv.org/abs/0911.5436",
       "https://arxiv.org/pdf/0911.5436#page=22"
     ],
@@ -2712,7 +2723,7 @@
   },
   {
     "id": "G13",
-    "year": 2011,
+    "year": 2026,
     "family": "groups",
     "topics": [
       "I",
@@ -2723,15 +2734,16 @@
     ],
     "status": "partial",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "Ada Chan"
     ],
-    "locator": "Complex Hadamard Matrices and Strongly Regular Graphs",
+    "locator": "Complex Hadamard Matrices and Strongly Regular Graphs · arXiv 2011 → Discrete Math. 349, 115297",
     "en": "Classifies parameter families supporting complex Hadamard matrices in the adjacency algebra. Dynamical attainability of a phase pattern places extra constraints. Compare G04 and G05.",
     "zh": "分类邻接代数可含复 Hadamard 矩阵的参数族。动力学还须满足相位可达条件，参见 G04、G05。",
     "sources": [
+      "https://doi.org/10.1016/j.disc.2026.115297",
       "https://arxiv.org/abs/1102.5601"
     ],
     "code": [],
@@ -2768,6 +2780,398 @@
     ],
     "code": [],
     "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L10",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "S",
+      "L"
+    ],
+    "methods": [
+      "protocol",
+      "arithmetic",
+      "spectral"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "wanghuan-520",
+      "loning"
+    ],
+    "locator": "Levine et al. §6(a) · Lean4Human E580 · even paths",
+    "en": "For odd primes p, a single stopped-walk protocol on P(p−1) reportedly terminates almost surely in a flat state from every vertex. Real gauge, transverse zeros, projection products, implicit correction and resets. Negative times and binary measurements are allowed. The Lean work by loning covers only spectral data and frequency independence.",
+    "zh": "奇素数 p 的 P(p−1) 上，报告同一个停步协议从任意顶点几乎必然以平坦态结束。实规范、横截零点、投影乘积、隐函数校正及失败重置。允许负时间与二元测量。loning 的 Lean 只核对谱与频率独立性。",
+    "sources": [
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/issues/2",
+      "https://arxiv.org/pdf/2605.04414#page=5"
+    ],
+    "code": [
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/issues/2#issuecomment-8143739466",
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/blob/412ece0fd3ecc888afc0f5c3b19f523e293af762/lean/targets/proposition/Target.lean"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L11",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "S",
+      "L"
+    ],
+    "methods": [
+      "protocol",
+      "arithmetic",
+      "spectral"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "auricautolive-cell"
+    ],
+    "locator": "Lean4Human E580 · odd paths",
+    "en": "For odd primes p, the P(2p−1) construction adapts L10 to a stationary mode and an affine section. A written argument proposes a finite-state controller. The attached Lean proof checks only the strict crossing margin.",
+    "zh": "奇素数 p 的 P(2p−1) 上，沿用 L10 协议并适配零频模式与仿射截面。书面论证提出有限状态控制器。所附 Lean 仅核对横截所需的严格不等式。",
+    "sources": [
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/issues/2#issuecomment-8193706306",
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/issues/2"
+    ],
+    "code": [
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/issues/2#issuecomment-8193706306",
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/blob/412ece0fd3ecc888afc0f5c3b19f523e293af762/lean/targets/proposition/Target.lean"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L12",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "S",
+      "L"
+    ],
+    "methods": [
+      "protocol",
+      "spectral"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "ElonSG"
+    ],
+    "locator": "Lean4Human E580 · twin-class depth · Levine et al. Thm 2",
+    "en": "For more than four vertices with r identical adjacency rows and a common controller, the reported success probability by step k≤r−2 is at most one half for some input. On stars with r≥4 leaves this gives worst-case expected steps ≥(r−1)/2, matching the order of the paper’s upper bound. The finite-depth bound is formalized and the expectation bound is a corollary.",
+    "zh": "图有超过四个顶点，邻接矩阵有 r 个相同的行。报告对共用控制器，k≤r−2 时存在起点使 k 步内成功率至多一半。r≥4 片叶的星图最坏期望步数至少 (r−1)/2，与原论文线性上界同阶。形式化范围为有限步概率界，期望界为推论。",
+    "sources": [
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/issues/2#issuecomment-8198712416",
+      "https://arxiv.org/pdf/2605.04414#page=8"
+    ],
+    "code": [
+      "https://github.com/ElonSG/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/tree/c1da7efe9d76071f2e4bad132c0357ba778a5ffb/docs/research/twin-class-depth",
+      "https://github.com/lean4human/L4H-20261228-042554-E580-ProbabilisticUniformMixingOnTreesOfUnboundedDiameter/blob/412ece0fd3ecc888afc0f5c3b19f523e293af762/lean/targets/proposition/Target.lean"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P20",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "interval",
+      "arithmetic",
+      "moments"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "X"
+    ],
+    "credit": [
+      "wanghuan-520"
+    ],
+    "locator": "Lean4Human 78DB · P₆₄ and through modulus 200",
+    "en": "An interval certificate uses 1,025 times on a 1/100 grid for P₆₄. Follow-up reports cover 3≤q=N+1≤200 including prior results. Overlaps P11 and P14–P17. The finite construction and time grid remain relevant.",
+    "zh": "P₆₄ 的 1,025 个百分之一网格时刻附区间证书。后续报告覆盖 3≤q=N+1≤200，含前人结论。与 P11、P14–P17 重合，保留有限构造与时间格点信息。",
+    "sources": [
+      "https://github.com/lean4human/L4H-20261212-011202-78DB-PathUniformAverageMixingAndParityCollisions/issues/2",
+      "https://github.com/lean4human/L4H-20261212-011202-78DB-PathUniformAverageMixingAndParityCollisions/issues/2#issuecomment-7871981736"
+    ],
+    "code": [
+      "https://github.com/lean4human/L4H-20261212-011202-78DB-PathUniformAverageMixingAndParityCollisions/issues/2",
+      "https://github.com/lean4human/L4H-20261212-011202-78DB-PathUniformAverageMixingAndParityCollisions/issues/2#issuecomment-7871628956",
+      "https://github.com/lean4human/L4H-20261212-011202-78DB-PathUniformAverageMixingAndParityCollisions/issues/2#issuecomment-7871981736"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P21",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "characters",
+      "convex",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R"
+    ],
+    "credit": [
+      "wanghuan-520",
+      "chronoai-shining"
+    ],
+    "locator": "Lean4Human 78DB · mixed moduli",
+    "en": "wanghuan-520 reports phase blocks at q=4p for primes p≥5 and q=2ᵃpᵇ for primes p≥101, a≥0, b≥1. chronoai-shining reports the q=8p extension to p≥17. Haar slack and conversion to actual times remain useful within the full classification.",
+    "zh": "wanghuan-520 报告 q=4p（素数 p≥5）及 q=2ᵃpᵇ（p≥101，a≥0，b≥1）的分块构造。chronoai-shining 报告 q=8p 的阈值降至 p≥17。关注 Haar 余量和实际读出转换，存在性已被全分类覆盖。",
+    "sources": [
+      "https://github.com/lean4human/L4H-20261212-011202-78DB-PathUniformAverageMixingAndParityCollisions/issues/2#issuecomment-7871435205",
+      "https://github.com/lean4human/L4H-20261212-011202-78DB-PathUniformAverageMixingAndParityCollisions/issues/2#issuecomment-7871832000",
+      "https://github.com/lean4human/L4H-20261212-011202-78DB-PathUniformAverageMixingAndParityCollisions/issues/2#issuecomment-7871898674"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F13",
+    "year": 2026,
+    "family": "basics",
+    "topics": [
+      "C",
+      "D"
+    ],
+    "methods": [
+      "spectral",
+      "tensor",
+      "algebra"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "Bowei Liu",
+      "Jaime Nistal"
+    ],
+    "locator": "Coutinho–Guo 4.1 (journal) · OQP A57 · Liu problem41",
+    "en": "A negative answer is reported for finiteness of graphs with rank-two Cesàro mean. Liu gives a connected family of order 4ʲ for j≥3. Nistal reported a separate 32·4ʳ family the same day. L refers to Liu’s problem41. Neither family directly decides random-time uniformity.",
+    "zh": "固定长时间平均秩二图的有限性问题已有否定报告。Liu 给出阶 4ʲ、j≥3 的连通族，Nistal 同日给出阶 32·4ʳ 的另一个族。L 指 Liu 的 problem41。二者均不直接判定随机时间均匀混合。",
+    "sources": [
+      "https://doi.org/10.1515/spma-2024-0025",
+      "https://doi.org/10.5281/zenodo.24995075",
+      "https://github.com/n1stal/conjecture-lab/tree/eebcfdab4e76113bfa763c7e354c2314f2d5df1b/research/2026-12-09-quantum/rank-two-average-mixing"
+    ],
+    "code": [
+      "https://github.com/boweiliu0428/quantum-walks-lean/blob/1be84bfdcb20f56bbc8d6220fccc42e5aab1b5f9/QuantumWalks/Results.lean"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A57",
+      "https://github.com/jpbruneton/open_quantum_problems/issues/107"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F14",
+    "year": 2026,
+    "family": "basics",
+    "topics": [
+      "C",
+      "D"
+    ],
+    "methods": [
+      "spectral",
+      "algebra"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "Jaime Nistal",
+      "Brett Kuprel"
+    ],
+    "locator": "Coutinho–Guo 4.2 (journal) · 4.1 (arXiv v1) · OQP A57",
+    "en": "Two reports give full rank of the long-time average for primitive distance-regular graphs with K₂ treated separately. Nistal first gave a kernel formula in terms of the distance-D matrix. Kuprel constructs commuting matrices from ball indicators and reports Lean formalization.",
+    "zh": "本原距离正则图的长时间平均满秩结论有两份报告，K₂ 单列。Nistal 先给距离 D 层邻接矩阵控制的核公式。Kuprel 后以球指示函数构造交换矩阵，报告 Lean 形式化。",
+    "sources": [
+      "https://doi.org/10.1515/spma-2024-0025",
+      "https://github.com/n1stal/conjecture-lab/tree/eebcfdab4e76113bfa763c7e354c2314f2d5df1b/research/2026-12-09-quantum/distance-regular-average-mixing",
+      "https://github.com/jpbruneton/open_quantum_problems/issues/146"
+    ],
+    "code": [
+      "https://github.com/Kuprel/oqm-a57/tree/b4097afc161076627dab81bcf77303238e5efa63"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A57"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F15",
+    "year": 2026,
+    "family": "basics",
+    "topics": [
+      "C",
+      "D"
+    ],
+    "methods": [
+      "spectral",
+      "algebra"
+    ],
+    "status": "partial",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "Brett Kuprel"
+    ],
+    "locator": "OQP A57 · which orders admit rank two?",
+    "en": "Kuprel reports tests and a parametrization at rank two. Issue #180 withdraws the earlier claim to have classified realizable bases. For fixed odd d, order d·2ᵏ occurs for sufficiently large k. P₃ is the only odd bipartite example reported. Odd nonbipartite orders above three remain open. L is limited to the theorems at the linked revisions.",
+    "zh": "Kuprel 报告秩二判据与参数化。#180 撤回先前关于可实现基底已获分类的说法。固定奇数 d，充分大 k 时阶 d·2ᵏ 有例。奇阶二部图只有 P₃。大于三的奇阶非二部图仍待定。L 仅在所链版本的具体定理范围内使用。",
+    "sources": [
+      "https://github.com/Kuprel/oqm-a57/blob/5a651362b16982fcfa99a38a7aa306a22123187f/output/remaining.md#the-order-question",
+      "https://github.com/Kuprel/oqm-a57/blob/5a651362b16982fcfa99a38a7aa306a22123187f/output/pdf/Questions.pdf#page=113",
+      "https://github.com/jpbruneton/open_quantum_problems/issues/180"
+    ],
+    "code": [
+      "https://github.com/Kuprel/oqm-a57/tree/b4097afc161076627dab81bcf77303238e5efa63",
+      "https://github.com/Kuprel/oqm-a57/tree/e30f299d8aee604ddbf1628981f56bc2295d3795",
+      "https://github.com/Kuprel/oqm-a57/tree/5a651362b16982fcfa99a38a7aa306a22123187f"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A57",
+      "https://github.com/jpbruneton/open_quantum_problems/issues/161",
+      "https://github.com/OpenRSI-Foundation/physics-commons/issues/13552"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T13",
+    "year": 2008,
+    "family": "tools",
+    "topics": [
+      "I",
+      "E",
+      "D"
+    ],
+    "methods": [
+      "characters",
+      "algebra"
+    ],
+    "status": "settled",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Uffe Haagerup"
+    ],
+    "locator": "Cyclic p-roots of prime lengths p and related complex Hadamard matrices",
+    "en": "Cyclic p-roots form a finite set for prime p with multiplicity count binomial(2p−2,p−1). C01 uses finiteness for exact exclusion. C09 adds coset products at prime powers. A finite set can still contain compatible limiting phases.",
+    "zh": "素数 p 的循环 p 根集合有限，计重数为二项式系数 C(2p−2,p−1)。C01 用于精确混合排除。C09 在素数幂上加入陪集乘积约束。有限性仍允许存在相容的极限相位。",
+    "sources": [
+      "https://arxiv.org/abs/0803.2629",
+      "https://web.math.ku.dk/~haagerup/publications/CyclicRootsNov07.pdf"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T14",
+    "year": 2016,
+    "family": "tools",
+    "topics": [
+      "R",
+      "S",
+      "D"
+    ],
+    "methods": [
+      "moments",
+      "algebra"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Zai Yang",
+      "Lihua Xie",
+      "Petre Stoica"
+    ],
+    "locator": "Vandermonde decomposition of multilevel Toeplitz matrices · Thm 1",
+    "en": "A complete positive semidefinite multilevel Toeplitz matrix of rank r strictly smaller than every side length admits a unique positive r-term Vandermonde decomposition. Complete missing moments first and then test actual-time realization of torus nodes. The universal uniqueness guarantee stops at this rank threshold.",
+    "zh": "完整多级半正定 Toeplitz 矩阵在秩 r 严格小于每个方向尺寸时有唯一的 r 项正 Vandermonde 分解。先完成缺失矩，再核对分解所得环面节点能否由真实时间实现。秩条件外没有这一普遍唯一性保证。",
+    "sources": [
+      "https://doi.org/10.1109/TIT.2016.2553041",
+      "https://arxiv.org/pdf/1505.02510#page=4"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T15",
+    "year": 2022,
+    "family": "tools",
+    "topics": [
+      "E",
+      "R",
+      "S"
+    ],
+    "methods": [
+      "arithmetic",
+      "convex"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "H. Scott Dumas",
+      "Stéphane Fischler",
+      "Abed Bounemoura"
+    ],
+    "locator": "Filling times for linear flow on the torus · Thm 1 · geometry of numbers · earlier method by Bounemoura",
+    "en": "For a normalized direction in dimension d under the stated truncated Diophantine bounds, τ>d−1 and other hypotheses, the δ-filling time is bounded by C(d,τ)/(γδ^τ). Useful for converting phase constructions with strict slack into horizons after restoring the frequency scale. It does not guarantee an exact point hit. See Bounemoura for the earlier geometric approach.",
+    "zh": "对归一化的 d 维方向，在定理的截断丢番图下界及 τ>d−1 等假设下，δ 稠密时间至多 C(d,τ)/(γδ^τ)。可将带严格余量的相位构造转为读出时限估计，须恢复频率尺度。它不保证轨道精确命中某个点。另见 Bounemoura 的先行几何方法。",
+    "sources": [
+      "https://doi.org/10.1007/s12346-022-00637-3",
+      "https://arxiv.org/pdf/2112.11786#page=3"
+    ],
+    "code": [],
+    "review": [
+      "https://arxiv.org/abs/1506.06469"
+    ],
     "checked": "2026-12-30"
   }
 ]

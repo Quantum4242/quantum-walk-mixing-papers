@@ -32,6 +32,34 @@ for r in rows:
         assert u.scheme=='https' and u.hostname and not u.username and ' ' not in url, url
 
 
+record_ids = {r['id'] for r in rows}
+def link_mentions(sentence):
+    """Resolve explicit claim IDs only, including IDs next to Chinese text."""
+    def link(match):
+        key = match.group()
+        return f'[{key}](#{key.lower()})' if key in record_ids else key
+    return re.sub(r'(?<![A-Za-z0-9])[A-Z][0-9]{2,}(?![A-Za-z0-9])', link, sentence)
+
+
+def source_label(url):
+    parts = urlsplit(url)
+    host = parts.hostname
+    path = parts.path.strip('/').split('/')
+    if host == 'github.com' and len(path) >= 2:
+        if len(path) >= 4 and path[2] in ('issues', 'pull'):
+            return f'{path[0]} #{path[3]}'
+        if len(path) >= 5 and path[2:4] == ['releases','download']:
+            return path[-1]
+        if len(path) > 2 and path[2] == 'blob':
+            return path[-1]
+        return path[0] + '/' + path[1] if len(path[1]) < 44 else path[0]
+    if host == 'doi.org':
+        return '/'.join(path)
+    if host == 'arxiv.org':
+        return path[-1] + (' ' + parts.fragment if parts.fragment else '')
+    return host.removeprefix('www.')
+
+
 def render(zh):
     def t(s):
         return s.split(' / ')[int(zh)]
@@ -40,7 +68,7 @@ def render(zh):
     def links(data):
         return ' · '.join(f"[{r['id']}](#{r['id'].lower()})" for r in data)
     lines = ['# '+t('Evidence register / 证据与来源目录'),
-        f"[{t('Map / 地图')}](README{suffix}) · [{t('中文 / English')}](evidence{alt}) · [JSON](claims.json)",
+        f"[{t('Map / 地图')}](README{suffix}) · [{t('中文 / English')}](evidence{alt}) · [{t('Priorities / 优先问题')}](frontier{suffix}) · [{t('Attribution / 归属核查')}](sources{suffix}) · [JSON](claims.json)",
         f"{max(r['checked'] for r in rows)} · {len(rows)} "+t('records. Multiple records can concern one claim. A dash means no matching code was located. / 条记录。同一命题可有多条记录。横线表示本次未定位到对应代码。'),
         t('Publication, formalization and external reading are independent attributes. See each entry for the scope of a check. / 发表、形式化和外部审读是独立属性。核查范围以各条说明为准。')]
     for label,key,choices in [('Families / 图族','family',families),('Questions / 问题','topics',topics),
@@ -56,12 +84,11 @@ def render(zh):
         for r in sorted((x for x in rows if x['family']==fam),key=lambda x:(x['year'],x['id'])):
             lines.extend(['### '+r['id'],f"**{r['year']} · {r['locator']}**  \n"+', '.join(r['credit']),
                 '**'+t(states[r['status']])+'** · '+'+'.join(r['evidence'])+' · '+', '.join(t(methods[k]) for k in r['methods']),
-                r['zh' if zh else 'en']])
+                link_mentions(r['zh' if zh else 'en'])])
             refs=[]
             for field,lbl in [('sources','Source / 原文'),('code','Code / 代码'),('review','Review / 核查')]:
                 for i,url in enumerate(r[field],1):
-                    host=urlsplit(url).hostname
-                    tag = url.split('/')[-1] if host in ('arxiv.org','doi.org') else host.split('.')[0]
+                    tag = source_label(url)
                     refs.append(f'[{t(lbl)} {i} · {tag}]({url})')
                 if field=='code' and not r[field]:
                     refs.append(t('Code — / 代码 —'))

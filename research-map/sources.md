@@ -42,6 +42,16 @@
 - **Spectral criteria.** [F10](evidence.md#f10) [F11](evidence.md#f11) record the questions. [F12](evidence.md#f12) reports an answer to 3.3 and exact feasibility of the uniform target within 4.6. [T03](evidence.md#t03) precedes the reciprocal-factor method, [T12](evidence.md#t12) the support restriction and [T01](evidence.md#t01) finite representation. The paper couples restricted orbit closures to successive dimension reduction. This carries no claim about the general continuous Skolem problem.
 - **Validation scope.** Compare the [instantaneous statement](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedQuantumSchanuel.lean), [random-time statement](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedUAM.lean) and [verification log](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md). Separate a finite criterion, prototype examples, a clean rebuild of all dependencies and independent review. The $n^2+1$ times give a general upper bound.
 
+## Recent platform records and original questions
+
+| Platform record | Original problem and scope | Evidence boundary |
+|---|---|---|
+| [Physics Commons PC-91354](https://github.com/OpenRSI-Foundation/physics-commons/issues/13195#issuecomment-8199925918) | Operator formulation of [F09](evidence.md#f09) submitted by Xiaotian Li. The original is attributed to Mullin and appears as Coutinho–Guo 3.1. | The problem was accepted. A solution remains to be established. |
+| [OQP A57](https://openquantumproblems.com/p/A57) | Published 4.1 on rank-two finiteness [F13](evidence.md#f13). Published 4.2 on full rank for primitive distance-regular graphs [F14](evidence.md#f14) corresponds to 4.1 in arXiv v1. | Cite Liu and Nistal for the rank-two families. For full rank credit Nistal’s earlier work and Kuprel’s later formalization. [F15](evidence.md#f15) tracks the withdrawn classification claim and remaining odd orders. All concern a fixed Cesàro limit. |
+| Lean4Human 78DB | [P20](evidence.md#p20) [P21](evidence.md#p21) track finite ranges and mixed-modulus work by wanghuan-520 and chronoai-shining. | Full classifications cover existence. The 1/100 grid, phase blocks and Haar slack still inform resource questions. |
+| Lean4Human E580 | Levine et al. §6(a) [L09](evidence.md#l09). The even-order report by wanghuan-520 [L10](evidence.md#l10) precedes the odd-order extension by auricautolive-cell [L11](evidence.md#l11). | Code covers spectral lemmas or a crossing inequality. ElonSG’s [L12](evidence.md#l12) gives a finite-depth star obstruction related to §6(b). |
+| Transferable methods | Haagerup [T13](evidence.md#t13), Yang, Xie and Stoica [T14](evidence.md#t14), Dumas and Fischler [T15](evidence.md#t15). | The sources concern cyclic roots, matrix decomposition and torus filling. Their [sampling applications](frontier.md) require additional real-time and slack checks. |
+
 ## Search scope and exclusions
 
 | Source | Entry points and limits |

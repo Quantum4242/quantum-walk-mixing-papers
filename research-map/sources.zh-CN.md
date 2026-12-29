@@ -42,6 +42,16 @@
 - **谱判据**　[F10](evidence.zh-CN.md#f10) [F11](evidence.zh-CN.md#f11) 对应两道原题。[F12](evidence.zh-CN.md#f12) 报告回答 3.3，并解决 4.6 中均匀目标的精确存在性子问。[T03](evidence.zh-CN.md#t03) 是互反因子方法的先例，[T12](evidence.zh-CN.md#t12) 是支撑限制的先例，[T01](evidence.zh-CN.md#t01) 给有限表示。论文将受限真实轨道的闭包判定与逐次降维相连。此处不宣称一般连续 Skolem 问题获解。
 - **核验范围**　对照 [瞬时声明](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedQuantumSchanuel.lean)、[随机时间声明](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedUAM.lean) 与 [核验日志](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md)。有限判据、原型案例、从零重建全部依赖和独立审稿分别记录。$n^2+1$ 个时刻是一般上界。
 
+## 新近平台记录与原题对照
+
+| 平台记录 | 对应原题与范围 | 证据边界 |
+|---|---|---|
+| [Physics Commons PC-91354](https://github.com/OpenRSI-Foundation/physics-commons/issues/13195#issuecomment-8199925918) | [F09](evidence.zh-CN.md#f09) 的算符表述，由 Xiaotian Li 提交。原题归于 Mullin，后收录于 Coutinho–Guo 3.1。 | 平台接受题目，解答仍待查。 |
+| [OQP A57](https://openquantumproblems.com/p/A57) | 期刊版 4.1 秩二有限性 [F13](evidence.zh-CN.md#f13)。期刊版 4.2 本原距离正则图满秩 [F14](evidence.zh-CN.md#f14) 对应 arXiv v1 的 4.1。 | Liu 与 Nistal 的秩二族并列。满秩结论注意 Nistal 先行、Kuprel 后续形式化。[F15](evidence.zh-CN.md#f15) 记录撤回分类主张及剩余奇阶问题。三项均研究固定长时间平均。 |
+| Lean4Human 78DB | [P20](evidence.zh-CN.md#p20) [P21](evidence.zh-CN.md#p21) 补入 wanghuan-520 和 chronoai-shining 的有限区间与混合模数构造。 | 全分类已覆盖存在性，百分之一网格、相位分块和 Haar 余量仍可供采样资源研究。 |
+| Lean4Human E580 | Levine 等 §6(a) [L09](evidence.zh-CN.md#l09)。wanghuan-520 先报告偶数阶路径 [L10](evidence.zh-CN.md#l10)，auricautolive-cell 承接并推广到奇数阶 [L11](evidence.zh-CN.md#l11)。 | 两组公开代码只覆盖谱引理或横截不等式。ElonSG 的 [L12](evidence.zh-CN.md#l12) 给星图有限步下界，直接联系 §6(b) 的速度问题。 |
+| 跨领域方法 | Haagerup [T13](evidence.zh-CN.md#t13)，Yang、Xie、Stoica [T14](evidence.zh-CN.md#t14)，Dumas、Fischler [T15](evidence.zh-CN.md#t15)。 | 原文依次处理循环根、矩阵分解和环面覆盖。与量子采样的衔接见[优先问题](frontier.zh-CN.md)，需额外验证真实时刻与误差余量。 |
+
 ## 检索范围与排除记录
 
 | 来源 | 已核对的入口与边界 |
