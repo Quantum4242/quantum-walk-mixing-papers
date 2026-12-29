@@ -1,0 +1,90 @@
+# 量子行走均匀混合研究论文索引
+
+[English](README.md) · 中文 · [机器可读索引](papers.json)
+
+本仓库汇总连续时间量子行走均匀混合、谱算术结构与观测时刻采样方面已公开的 AI 辅助研究。它是论文与复现材料的索引，而非通用分类定理的宣告。各项成果保留在原独立仓库，引用固定版本；不重复上传论文或源码。
+
+## 研究主线
+
+- **图族分类**：路径、环及笛卡尔积上的随机时间均匀平均混合。
+- **谱算术与结构判据**：从有理独立谱间隙，到带符号加权仿射平面上的混合阈值及采样刚性。
+- **数学工具**：可复用矩阵不等式、精确代数和可检查证明。
+
+## 核心研究论文
+
+### QWM-01 — 开放量子自旋链上均匀平均混合的算术分类
+
+路径图全长度算术分类、预定代数步长网格上的存在性与有限采样支持数上界。
+
+[英文](https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/PathUAM-CP529-main-en.pdf) · [中文](https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/PathUAM-CP529-main-zh.pdf) · [版本](https://github.com/Quantum4242/path-uniform-mixing-classification/releases/tag/v1.0.1) · [复现与审查](https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/REPRODUCIBILITY.md) · [仓库](https://github.com/Quantum4242/path-uniform-mixing-classification)
+
+**状态:** 历史 Lean 生产认证已通过；增强独立内核重放及第三方全新项目重放尚未完成。论文已注明同期重合研究。
+
+### QWM-02 — 全体环图上连续时间量子行走的均匀平均混合
+
+全体普通无权环图均存在随机时间 UAM，至多 ⌊n/2⌋+1 个观测时刻，该上界并非最小采样数。
+
+[英文](https://github.com/Quantum4242/cycle-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/cycle-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/cycle-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/cycle-uniform-mixing/actions/runs/51961093053) · [仓库](https://github.com/Quantum4242/cycle-uniform-mixing)
+
+**状态:** 361 个 Lean 模块全新编译与独立重放通过；OQP #225 已获得维护者审查，不等于期刊同行评审。
+
+### QWM-03 — 完全图与完全二部图笛卡尔积上的均匀平均混合
+
+所述完全图、完全二部图的任意无权笛卡尔积分类，以及两因子积的任意正方向权重分类。
+
+[英文](https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-en.pdf) · [中文](https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-zh.pdf) · [版本](https://github.com/Quantum4242/cartesian-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/cartesian-uniform-mixing/blob/7187eebf636bc6a97cc0a6a2cee584f3fb99459f/VERIFICATION.md) · [仓库](https://github.com/Quantum4242/cartesian-uniform-mixing)
+
+**状态:** 49 个 Lean 模块、154 项标准公理审计；本地全新验证及 GitHub 重放通过。
+
+### QWM-04 — 有理线性独立谱间隙下的局部瞬时均匀混合
+
+有理独立的可见谱间隙情形下的局部瞬时均匀混合分类及同步定理。
+
+[英文](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/download/v1.0.0/independent-mixing-en.pdf) · [中文](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/download/v1.0.0/independent-mixing-zh.pdf) · [版本](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/actions/runs/52450351915) · [仓库](https://github.com/Quantum4242/local-instantaneous-uniform-mixing)
+
+**状态:** GitHub 三项验证通过；不主张一般全局均匀混合分类。
+
+### QWM-05 — 加权仿射平面量子行走的均匀混合与采样刚性
+
+配对谱带符号加权仿射平面哈密顿量族的四类混合阈值、任意允许时刻集合上的转换及采样刚性。
+
+[英文](https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/download/v1.0.0/affine-mixing-en.pdf) · [中文](https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/download/v1.0.0/affine-mixing-zh.pdf) · [版本](https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/affine-plane-uniform-mixing/actions/runs/52459338210) · [仓库](https://github.com/Quantum4242/affine-plane-uniform-mixing)
+
+**状态:** 52 个 Lean 模块、184 项标准公理审计、两项 CI 通过；部分采样与算术推论仅有解析证明。
+
+## 相关数学成果
+
+### QWM-R01 — 实正交矩阵最大元素绝对值的锐下界
+
+正交矩阵相干性界、会议矩阵刚性及量子行走应用的独立形式化与解析研究。
+
+[英文](https://github.com/Quantum4242/orthogonal-matrix-coherence/releases/download/v1.1.1/main.pdf) · [中文](https://github.com/Quantum4242/orthogonal-matrix-coherence/releases/download/v1.1.1/main.zh-CN.pdf) · [版本](https://github.com/Quantum4242/orthogonal-matrix-coherence/releases/tag/v1.1.1) · [复现与审查](https://github.com/Quantum4242/orthogonal-matrix-coherence/blob/v1.1.1/ATTRIBUTION.md) · [仓库](https://github.com/Quantum4242/orthogonal-matrix-coherence)
+
+**状态:** 归属更正注明 Lluis Eriksson 的在先重合数学结论，不主张重合成果首创；保留先前版本已验证的 3 个 Lean 模块。
+
+## 历史研究记录
+
+### QWM-H01 — 八格点量子链的显式读出协议
+
+半整数网格上的17时刻显式读出；明确引用在先存在性与支持数上界。
+
+[英文](https://github.com/Quantum4242/P8-explicit-readout/blob/01979252c88551039cec7228d3103c142c8c09e5/paper/proof.en.md) · [中文](https://github.com/Quantum4242/P8-explicit-readout/blob/01979252c88551039cec7228d3103c142c8c09e5/paper/P8-quantum-walk.pdf) · [版本](https://github.com/Quantum4242/P8-explicit-readout) · [复现与审查](https://github.com/Quantum4242/P8-explicit-readout/blob/01979252c88551039cec7228d3103c142c8c09e5/records/prior-art.md) · [仓库](https://github.com/Quantum4242/P8-explicit-readout)
+
+**状态:** 计算机辅助数学证书，未经过 Lean 形式化。
+
+### QWM-H02 — 十九格点路径图上的均匀平均混合
+
+2000 以下的 91 个非负整数读出时刻及独立相位环面证明。
+
+[英文](https://github.com/Quantum4242/P19-uniform-mixing/blob/ae1640fdb84f90356b72a155a3c99a7062fe49d6/paper/paper-en.pdf) · [中文](https://github.com/Quantum4242/P19-uniform-mixing/blob/ae1640fdb84f90356b72a155a3c99a7062fe49d6/paper/paper-zh.pdf) · [版本](https://github.com/Quantum4242/P19-uniform-mixing) · [复现与审查](https://github.com/Quantum4242/P19-uniform-mixing/blob/ae1640fdb84f90356b72a155a3c99a7062fe49d6/records/formalization.md) · [仓库](https://github.com/Quantum4242/P19-uniform-mixing)
+
+**状态:** 精确区间证书；仅部分 Lean 形式化，完整矩阵证明编译未获确认。
+
+## 学术与复现说明
+
+- UAM 指由选定的观测时刻概率分布得到的均匀平均；它与单时刻瞬时均匀混合、固定的长时间 Cesàro 平均不同。
+- 所列为公开研究预印本、可复现证明或研究札记，不代表期刊同行评审。形式化、计算证书与解析推论分别注明；以各原仓库最新勘误及核验记录为准。
+- 引用请使用每篇论文的原始标题和明确版本。已知在先、同期和重合成果在原文中注明；欢迎有依据的纠错。
+- 本索引作为轻量主页，仅收录已经公开的材料。后续只在形成实质性、完整且审查通过的研究成果时加入新论文。各原仓库的许可独立生效。
+
+最近核对：2026-12-29。
