@@ -1,0 +1,2625 @@
+[
+  {
+    "id": "F01",
+    "year": 2002,
+    "family": "basics",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "tensor"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Cristopher Moore",
+      "Alexander Russell"
+    ],
+    "locator": "Quantum Walks on the Hypercube · CT walk",
+    "en": "The d-cube mixes at π/4 with adjacency, or dπ/4 with A/d. Factor the walk into d identical two-state rotations.",
+    "zh": "超立方体用邻接矩阵时在 π/4 混合，换成 A/d 则为 dπ/4。各方向是相同的二态旋转。",
+    "sources": [
+      "https://arxiv.org/abs/quant-ph/0104137"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F02",
+    "year": 2003,
+    "family": "basics",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "spectral",
+      "tensor"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Amir Ahmadi",
+      "Ryan Belk",
+      "Christino Tamon",
+      "Carolyn Wendler"
+    ],
+    "locator": "Mixing in Continuous Quantum Walks on Graphs · QIC 3, 611–618",
+    "en": "For balanced complete multipartite graphs with at least two parts the list is K₂, K₃, K₄, C₄. The cycle conjecture asks about one instant.",
+    "zh": "至少两部且各部等大的完全多部图中仅 K₂、K₃、K₄、C₄ 可行。原文的环图猜想针对单时刻。",
+    "sources": [
+      "https://arxiv.org/abs/quant-ph/0209106",
+      "https://www.rintonpress.com/xqic3/qic-3-6/611-618.pdf"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F03",
+    "year": 2003,
+    "family": "basics",
+    "topics": [
+      "I",
+      "C"
+    ],
+    "methods": [
+      "representation"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Heath Gerhardt",
+      "John Watrous"
+    ],
+    "locator": "Continuous-time quantum walks on the symmetric group",
+    "en": "Character expansions reveal destructive interference and nonuniform limiting distributions for selected generating sets of the symmetric group. Distinguish a limiting law from an instantaneous obstruction.",
+    "zh": "对称群若干生成集上，特征标展开显示相消干涉和非均匀极限分布。仅凭极限分布不能排除瞬时混合。",
+    "sources": [
+      "https://arxiv.org/abs/quant-ph/0305182"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F04",
+    "year": 2007,
+    "family": "basics",
+    "topics": [
+      "E",
+      "S"
+    ],
+    "methods": [
+      "protocol"
+    ],
+    "status": "partial",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Peter C. Richter"
+    ],
+    "locator": "Almost uniform sampling via quantum walks · New J. Phys. 9, 72",
+    "en": "Repeated randomized measurements drive an induced stochastic process towards uniformity. The number of rounds and total evolution time belong to a different protocol from a single randomized readout.",
+    "zh": "多次随机测量诱导随机过程，分布趋近均匀。轮数及总演化时间属于多轮协议，须同一次随机读出分开。",
+    "sources": [
+      "https://doi.org/10.1088/1367-2630/9/3/072",
+      "https://arxiv.org/abs/quant-ph/0606202"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F05",
+    "year": 2008,
+    "family": "basics",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "tensor",
+      "characters"
+    ],
+    "status": "settled",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Ana Best",
+      "Markus Kliegl",
+      "Shawn Mead-Gluchacki",
+      "Christino Tamon"
+    ],
+    "locator": "Mixing of Quantum Walks on Generalized Hypercubes · Hamming graphs · Theorem 4",
+    "en": "For H(d,q) with d≥1 and q≥2, uniformity is equivalent to q=2,3,4. Marginalizing the tensor power forces Kq to mix, including at the abstract’s ambiguous cutoff q=5 where 4/q² is too small.",
+    "zh": "H(d,q) 在 d≥1、q≥2 时恰好对 q=2、3、4 可混合。张量积取边缘即要求 Kq 混合。摘要边界用语容易误读，q=5 时非对角概率至多 4/25，小于 1/5。",
+    "sources": [
+      "https://arxiv.org/abs/0808.2382",
+      "https://arxiv.org/abs/quant-ph/0209106",
+      "https://arxiv.org/pdf/0808.2382#page=9"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F06",
+    "year": 2013,
+    "family": "basics",
+    "topics": [
+      "C"
+    ],
+    "methods": [
+      "spectral"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Chris Godsil"
+    ],
+    "locator": "Average mixing of continuous quantum walks · JCTA 120",
+    "en": "The infinite Cesàro average for real adjacency is the sum of projector Schur squares. Among simple graphs with at least two vertices only K₂ has a uniform such average.",
+    "zh": "实邻接矩阵的无限时长 Cesàro 平均等于各谱投影的逐项平方之和。至少两个顶点的简单图中仅 K₂ 的这种平均均匀。",
+    "sources": [
+      "https://doi.org/10.1016/j.jcta.2013.05.006",
+      "https://arxiv.org/abs/1103.2578"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F07",
+    "year": 2018,
+    "family": "basics",
+    "topics": [
+      "C",
+      "D"
+    ],
+    "methods": [
+      "spectral"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Gabriel Coutinho",
+      "Chris Godsil",
+      "Krystal Guo",
+      "Hanmeng Zhan"
+    ],
+    "locator": "A New Perspective on the Average Mixing Matrix · EJC 25",
+    "en": "Compress orthogonal projection onto the adjacency commutant to the diagonal subspace. This gives the average mixing matrix and relates its rank to symmetry.",
+    "zh": "把投影到邻接矩阵交换子代数的正交投影压缩到对角子空间，可得平均混合矩阵，并将其秩和对称性联系起来。",
+    "sources": [
+      "https://doi.org/10.37236/7867"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F08",
+    "year": 2024,
+    "family": "basics",
+    "topics": [
+      "R",
+      "S",
+      "D"
+    ],
+    "methods": [
+      "moments",
+      "spectral"
+    ],
+    "status": "partial",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Pedro Baptista",
+      "Gabriel Coutinho",
+      "Vitor Marques"
+    ],
+    "locator": "Unexpected Averages of Mixing Matrices · QIP 23, 272",
+    "en": "Arbitrary time distributions enter via gap moments. Positive examples P₃, P₄ and trace exclusions Kₙ (n≥5), Kₐ,ᵦ (a+b>7). The question of existence on every path received a negative answer at P₁₁.",
+    "zh": "任意读出分布通过能隙矩进入。P₃、P₄ 有构造，迹界排除 n≥5 的完全图及 a+b>7 的完全二部图。所有路径是否可行的问题后来由 P₁₁ 否定。",
+    "sources": [
+      "https://doi.org/10.1007/s11128-024-04480-0",
+      "https://arxiv.org/abs/2308.16378"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F09",
+    "year": 2024,
+    "family": "basics",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "arithmetic"
+    ],
+    "status": "open",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Natalie Mullin",
+      "Gabriel Coutinho",
+      "Krystal Guo"
+    ],
+    "locator": "Selected open problems · 3.1",
+    "en": "Mullin’s question asks whether all eigenvalues of U at a uniform instant are roots of unity for ordinary graphs. Allowing arbitrary scalar shifts changes the question. OQP A36 still flags the general problem.",
+    "zh": "Mullin 问普通图在均匀时刻的演化算符特征值是否全是单位根。任意标量平移会改变这个命题。OQP A36 仍将一般问题列为开放。",
+    "sources": [
+      "https://doi.org/10.1515/spma-2024-0025",
+      "https://arxiv.org/abs/2404.02236"
+    ],
+    "code": [],
+    "review": [
+      "https://openquantumproblems.com/p/A36",
+      "https://github.com/OpenRSI-Foundation/physics-commons/issues/13195"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F10",
+    "year": 2024,
+    "family": "basics",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "spectral",
+      "arithmetic"
+    ],
+    "status": "partial",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Gabriel Coutinho",
+      "Krystal Guo"
+    ],
+    "locator": "Selected open problems · 3.3",
+    "en": "Seek conditions in terms of eigenvalues and eigenspaces eliminating the unknown time for global IUM. Family and independent-gap criteria cover sectors. A complete published answer was not identified here.",
+    "zh": "从特征值与特征空间出发，消去全局瞬时混合中的未知时间。图族和独立能隙判据覆盖部分情形，本次未核到完整的正式发表答案。",
+    "sources": [
+      "https://doi.org/10.1515/spma-2024-0025",
+      "https://arxiv.org/abs/2404.02236"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F11",
+    "year": 2024,
+    "family": "basics",
+    "topics": [
+      "R",
+      "D"
+    ],
+    "methods": [
+      "moments",
+      "spectral"
+    ],
+    "status": "partial",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Gabriel Coutinho",
+      "Krystal Guo"
+    ],
+    "locator": "Selected open problems · 4.6",
+    "en": "Develop a spectral theory of the expected mixing matrix for arbitrary random times. Feasibility of J/n is one target inside this wider program.",
+    "zh": "为任意随机读出时刻的平均混合矩阵建立谱理论。判断 J/n 是否可达只是其中一问。",
+    "sources": [
+      "https://doi.org/10.1515/spma-2024-0025",
+      "https://arxiv.org/abs/2404.02236"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C01",
+    "year": 2017,
+    "family": "cycles",
+    "topics": [
+      "I",
+      "E"
+    ],
+    "methods": [
+      "characters",
+      "arithmetic"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Chris Godsil",
+      "Natalie Mullin",
+      "Aidan Roy"
+    ],
+    "locator": "Uniform Mixing and Association Schemes · EJC P3.22",
+    "en": "No IUM on even cycles of order ≥6 or prime cycles of order ≥5. Prime cycles admit arbitrarily accurate mixing. The SRG correction is a separate issue, see G04.",
+    "zh": "偶数阶环 n≥6 与素数阶环 n≥5 均无瞬时混合。素数环可以任意逼近均匀。强正则图部分另见 G04 的更正。",
+    "sources": [
+      "https://doi.org/10.37236/4745",
+      "https://arxiv.org/abs/1301.5889"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C02",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "I",
+      "E"
+    ],
+    "methods": [
+      "characters",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Xiwang Cao",
+      "Cuiwen Zhu"
+    ],
+    "locator": "Uniform mixing and ε-uniform mixing on cycles",
+    "en": "Exclude C₉ and C₁₅ at one instant. Obtain ε-mixing for every prime square, including 9. Compare C03 for the shared negative result.",
+    "zh": "排除 C₉、C₁₅ 的瞬时混合，证明所有素数平方阶环可任意逼近均匀，包含 C₉。C₉ 的否定结果与 C03 重合。",
+    "sources": [
+      "https://arxiv.org/abs/2607.04207"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C03",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "algebra"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Alison Gray",
+      "Pransu Patel",
+      "Isaiah Young"
+    ],
+    "locator": "The cycle C9 does not admit uniform mixing",
+    "en": "An alternative Gröbner-basis route to the C₉ exclusion. Treat the result as a statement about the walk and its phase constraints.",
+    "zh": "用 Gröbner 基排除 C₉ 瞬时混合。此处只记录量子行走相位约束下的结论。",
+    "sources": [
+      "https://arxiv.org/abs/2607.28345"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C04",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "algebra",
+      "characters"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "The Omega Institute",
+      "ElonSG"
+    ],
+    "locator": "trureturing #14443 · C₂₁",
+    "en": "A Laurent identity excludes C₂₁ without the Schanuel input. OQP reports checking the integer cancellation independently, without a fresh Lean build.",
+    "zh": "Laurent 恒等式无须 Schanuel 输入即可排除 C₂₁。OQP 报告独立复算了整数消去，未重新编译 Lean。",
+    "sources": [
+      "https://github.com/the-omega-institute/trureturing/pull/14443"
+    ],
+    "code": [
+      "https://github.com/the-omega-institute/trureturing/pull/14443"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A36"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C05",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "arithmetic",
+      "characters"
+    ],
+    "status": "conditional",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "Zhaoting Ye"
+    ],
+    "locator": "Zenodo · OQP #136",
+    "en": "All-cycle exclusion for n≥5. Even case unconditional, odd case takes Schanuel as a hypothesis. The common-factor reduction uses support extrema. See T02 and C08 for dependency closure.",
+    "zh": "排除 n≥5 的环。偶数情形无条件，奇数情形显式假设 Schanuel。公共因子归约结合支撑极值，依赖如何接入见 T02 和 C08。",
+    "sources": [
+      "https://doi.org/10.5281/zenodo.25264940",
+      "https://doi.org/10.5281/zenodo.25246709"
+    ],
+    "code": [
+      "https://github.com/LingyeNBird/cycle-quantum-walk-uniform-mixing"
+    ],
+    "review": [
+      "https://github.com/jpbruneton/open_quantum_problems/issues/136",
+      "https://openquantumproblems.com/p/A36"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C06",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "arithmetic",
+      "characters"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P",
+      "L"
+    ],
+    "credit": [
+      "Our Goldbach",
+      "zhilizeng6648"
+    ],
+    "locator": "2612.38135v2 · day 25 · CycleNoMixing",
+    "en": "The linked theorem excludes every n≥5 from vertex 0 under A/2. Fourier diagonalization, a Newton polytope obstruction and an imported Schanuel result. Same target as C05, with a different dependency record.",
+    "zh": "所链定理对 A/2 从 0 点出发排除一切 n≥5。采用傅里叶对角化、牛顿多面体阻碍及导入的 Schanuel 成果。与 C05 同一目标，依赖记录不同。",
+    "sources": [
+      "https://arxiv.org/abs/2612.38135v2"
+    ],
+    "code": [
+      "https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bf09b7debf47240a994ae2f0570c60ebb5cff1d6/lean/Conjectures/ArxivProblems/CycleNoMixing.lean"
+    ],
+    "review": [
+      "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/bf09b7debf47240a994ae2f0570c60ebb5cff1d6",
+      "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/quant-ph.0209106/CycleMixing.lean"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C07",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "I",
+      "E"
+    ],
+    "methods": [
+      "characters",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "Rohan Balani"
+    ],
+    "locator": "2612.33602v2 · even-cycle bound",
+    "en": "For every even n≥6 some probability is off by at least 1/n² at every time, also for real bipartite circulants with only odd shifts. The separate all-cycle IUM theorem takes Schanuel as input.",
+    "zh": "每个偶数 n≥6 在任意时刻都有概率偏差至少 1/n²，亦适用于只含奇数位移的实二部循环矩阵。另一个全环瞬时定理显式使用 Schanuel。",
+    "sources": [
+      "https://arxiv.org/abs/2612.33602v2"
+    ],
+    "code": [
+      "https://github.com/rohanbalani/quantum-walk-mixing"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A36",
+      "https://github.com/jpbruneton/open_quantum_problems/issues/208"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C08",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "Carlo Perassi",
+      "Rohan Balani",
+      "Zhaoting Ye",
+      "OpenAI"
+    ],
+    "locator": "QuantumWalkUnconditional · OQP A36",
+    "en": "A Lean 4.36 integration discharges the explicit Schanuel hypothesis. This verifies a dependency link for earlier reductions. It adds no new graph family and still depends mathematically on T02.",
+    "zh": "Lean 4.36 联编消去了显式的 Schanuel 假设，补齐此前归约的依赖。覆盖图族未扩大，数学上依然依赖 T02。",
+    "sources": [
+      "https://github.com/carlok/quantum-walk-unconditional"
+    ],
+    "code": [
+      "https://github.com/carlok/quantum-walk-unconditional/blob/main/QuantumWalkUnconditional.lean",
+      "https://github.com/carlok/openai-math-v436-four-exp"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A36"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C09",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "characters",
+      "algebra",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Wee Chong Aw",
+      "Xiwang Cao",
+      "Cheng Yeaw Ku"
+    ],
+    "locator": "Constrained Cyclic Roots of Prime-Power Length and Uniform Mixing",
+    "en": "Fixed coset products give finite fibres. For prime-power circulants with unit connection elements the positive list is K₂, K₃, C₄. This removes reliance on Schanuel for prime-power cycles.",
+    "zh": "固定陪集乘积产生有限纤维。素数幂阶、连接元均可逆的循环图中仅 K₂、K₃、C₄ 可行。素数幂环的排除由此无须 Schanuel。",
+    "sources": [
+      "https://arxiv.org/abs/2612.36095v2"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C10",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "characters",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Xiwang Cao",
+      "Gaojun Luo"
+    ],
+    "locator": "2612.38598 · Theorem 1.1 & Table 1",
+    "en": "Using Schanuel and local cyclotomic Galois action, the paper derives integrality and the list K₂, K₃, C₄, K₄ for order ≥2. This includes the cycle question, beyond C09’s unit restriction.",
+    "zh": "利用 Schanuel 和局部圆分伽罗瓦作用，推出谱整性，并把至少二阶的简单无向循环图归为 K₂、K₃、C₄、K₄。覆盖环图，放宽了 C09 的连接元限制。",
+    "sources": [
+      "https://arxiv.org/abs/2612.38598",
+      "https://arxiv.org/html/2612.38598v1"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C11",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "E"
+    ],
+    "methods": [
+      "characters",
+      "algebra"
+    ],
+    "status": "open",
+    "evidence": [
+      "P",
+      "V"
+    ],
+    "credit": [
+      "Xiwang Cao",
+      "Cuiwen Zhu",
+      "Rohan Balani",
+      "OQP"
+    ],
+    "locator": "Cao–Zhu §6 · Balani §9(1) · OQP A36",
+    "en": "Beyond odd primes and their squares, OQP lists C₂₇ as an unresolved ε-mixing test. C09 excludes exact mixing there. Require the cyclic autocorrelations and every spectral phase relation simultaneously.",
+    "zh": "奇素数及其平方之外，OQP 将 C₂₇ 列作近似混合待解样例。C09 已排除其精确瞬时混合。需要循环自相关与全部谱相位关系同时成立。",
+    "sources": [
+      "https://openquantumproblems.com/p/A36",
+      "https://arxiv.org/abs/2607.04207",
+      "https://arxiv.org/abs/2612.36095",
+      "https://arxiv.org/pdf/2612.33602#page=9",
+      "https://arxiv.org/pdf/2607.04207#page=17"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C12",
+    "year": 2026,
+    "family": "cycles",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "characters",
+      "convex",
+      "moments"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-02 · v1.0.0 · OQP #225",
+    "en": "All simple cycles n≥3 admit a common law on at most ⌊n/2⌋+1 positive times. Labels preserve integer relations. Kuprel’s quadrature is credited. OQP read the proof and reran arithmetic, without rebuilding Lean.",
+    "zh": "全部简单环 n≥3 均有至多 ⌊n/2⌋+1 个正时刻的公共分布。谱标签保持整数关系，求积法注明 Kuprel。OQP 审读证明并重跑算术程序，未重编 Lean。",
+    "sources": [
+      "https://github.com/Quantum4242/cycle-uniform-mixing/releases/download/v1.0.0/paper-en.pdf",
+      "https://github.com/Quantum4242/cycle-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/cycle-uniform-mixing",
+      "https://github.com/Kuprel/oqm-60/blob/df9d5d993db363c83a0f813be2e1c654da42c686/A60/Quadrature.lean"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/cycle-uniform-mixing/actions/runs/51961093053",
+      "https://github.com/jpbruneton/open_quantum_problems/issues/225#issuecomment-8108291317",
+      "https://openquantumproblems.com/p/A60"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P01",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R"
+    ],
+    "methods": [
+      "arithmetic",
+      "moments"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Musung Kang"
+    ],
+    "locator": "An Exact Obstruction to Uniform Average Mixing on P₁₁",
+    "en": "Equal gaps with incompatible forced cosine moments refute the all-paths question. This example is subsumed by P02.",
+    "zh": "同一能隙被迫取两个不同余弦矩，否定所有路径均可混合的设想。P02 包含这一反例。",
+    "sources": [
+      "https://arxiv.org/abs/2607.25490"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P02",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "D"
+    ],
+    "methods": [
+      "arithmetic",
+      "moments",
+      "convex"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Musung Kang"
+    ],
+    "locator": "Arithmetic of Bohr Frequencies Governs Uniform Mixing in Randomly Timed Quantum Spin Chains",
+    "en": "For P_N, q=N+1, distinct mode pairs need cosine moment −1/N for even index difference and 0 for odd. Classifies collisions and proves existence for q prime, twice prime or a power of two.",
+    "zh": "P_N 取 q=N+1。不同模式下标差为偶数时余弦矩须为 −1/N，奇数时须为零。给出碰撞分类，证明 q 为素数、两倍素数或 2 的幂时存在。",
+    "sources": [
+      "https://arxiv.org/abs/2609.14463",
+      "https://inspirehep.net/literature/3203130"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P03",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "convex",
+      "characters"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R"
+    ],
+    "credit": [
+      "SCOPE Science"
+    ],
+    "locator": "P₈ · 4 Oct · audited 6 Oct",
+    "en": "Existence with at most 17 real readouts predates later explicit lists. No actual list of times supplied. A separate 64-phase construction was moved to failed attempts as overlapping.",
+    "zh": "至多 17 个真实读出时刻的存在性早于后来的显式列表。未列出具体时刻。另一个 64 相位点构造因重合而转入撤回记录。",
+    "sources": [
+      "https://github.com/SCOPE-Science/SCOPE2026/blob/main/2026/10/04/uniform-average-mixing-on-the-eight-vertex-path-p-8--606431707242/RESULT.md"
+    ],
+    "code": [],
+    "review": [
+      "https://github.com/SCOPE-Science/SCOPE2026/commit/d3fc8998836a7ed5734ccb8a08323af1d6592fda",
+      "https://github.com/SCOPE-Science/SCOPE2026/commit/9d682f06daecd4329233b398f164def2116d4705"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P04",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "interval"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "X"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-H01 · P₈",
+    "en": "Explicit half-integer 17-time readout. The earlier existence and upper bound are credited in the note. No optimality or Lean claim.",
+    "zh": "显式给出半整数网格上的 17 点方案，札记已说明在先存在性和上界。未声称最优或经 Lean 认证。",
+    "sources": [
+      "https://github.com/Quantum4242/P8-explicit-readout/blob/01979252c88551039cec7228d3103c142c8c09e5/paper/proof.en.md",
+      "https://github.com/Quantum4242/P8-explicit-readout/blob/01979252c88551039cec7228d3103c142c8c09e5/paper/P8-quantum-walk.pdf"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/P8-explicit-readout"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/P8-explicit-readout/blob/01979252c88551039cec7228d3103c142c8c09e5/records/prior-art.md"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P05",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "interval",
+      "convex"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "X"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-H02 · P₁₉",
+    "en": "91 distinct nonnegative integers below 2000. The interval check and phase-torus proof are separate. Only parts of the Lean argument were formalized.",
+    "zh": "2000 以下 91 个互异非负整数时刻。区间证书与相位环面证明分开记录，仅有部分 Lean 形式化。",
+    "sources": [
+      "https://github.com/Quantum4242/P19-uniform-mixing/blob/ae1640fdb84f90356b72a155a3c99a7062fe49d6/paper/paper-en.pdf",
+      "https://github.com/Quantum4242/P19-uniform-mixing/blob/ae1640fdb84f90356b72a155a3c99a7062fe49d6/paper/paper-zh.pdf"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/P19-uniform-mixing"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/P19-uniform-mixing/blob/ae1640fdb84f90356b72a155a3c99a7062fe49d6/records/formalization.md"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P06",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "interval",
+      "moments"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P",
+      "X"
+    ],
+    "credit": [
+      "Shourya Viren"
+    ],
+    "locator": "2612.12347v2 · Conjecture 1.5 and §7",
+    "en": "A rational 17-point P₈ certificate and 16 other cases complete N≤63 with Kang. Smooth densities for certified cases. The conjecture names the general equivalence, regardless of earlier parallel manuscripts.",
+    "zh": "P₈ 的有理 17 点证书及另 16 例结合 Kang 覆盖 N≤63，并为认证案例构造光滑密度。一般等价命题沿用原文猜想编号，另记同期及更早稿本。",
+    "sources": [
+      "https://arxiv.org/abs/2612.12347v2"
+    ],
+    "code": [
+      "https://github.com/YEETSHOCKING/UAM-in-Quantum-Walk-"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P07",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "S",
+      "R"
+    ],
+    "methods": [
+      "moments",
+      "characters"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "The Omega Institute"
+    ],
+    "locator": "trureturing #42586, #42641",
+    "en": "For P₈, at most 16 times and a separate smooth positive-time density using a squared sinc window. A density has different support costs from a discrete law.",
+    "zh": "P₈ 至多 16 个时刻。另一项工作用 sinc 平方窗给出正时间上的光滑密度。连续密度和离散方案的支持成本不同。",
+    "sources": [
+      "https://github.com/the-omega-institute/trureturing/pull/42586",
+      "https://github.com/the-omega-institute/trureturing/pull/42641"
+    ],
+    "code": [
+      "https://github.com/the-omega-institute/trureturing/pull/42586",
+      "https://github.com/the-omega-institute/trureturing/pull/42641"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A60"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P08",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "S"
+    ],
+    "methods": [
+      "interval",
+      "moments"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "X"
+    ],
+    "credit": [
+      "ElonSG"
+    ],
+    "locator": "Lean4Human 1BBD · issue 2 · 15 Dec",
+    "en": "An issue reports nine distinct positive readouts for P₈ using an interval contraction, and a Gram lower bound of four. Numerical centers are included. For the stronger reported lower bound see P09.",
+    "zh": "公开讨论用区间压缩映射报告 P₈ 的九个互异正读出时刻，并以 Gram 矩阵给出下界 4。原帖附中心值。更强的下界报告见 P09。",
+    "sources": [
+      "https://github.com/lean4human/L4H-20261212-011022-1BBD-MinimumSupportForUniformAverageMixingOnTheEightVertexPath/issues/2"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P09",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "S",
+      "R"
+    ],
+    "methods": [
+      "interval",
+      "convex"
+    ],
+    "status": "partial",
+    "evidence": [
+      "R",
+      "X"
+    ],
+    "credit": [
+      "Zeel Patel"
+    ],
+    "locator": "Random observation times on paths · first-horizon.tex and lower-bound note",
+    "en": "Reports 5≤minimum≤9 without a deadline. With zero allowed, the first feasible window ends near 15.07402226846745 and has a unique nine-atom law including 0. The two lower-bound programs and horizon certificate were not rerun here.",
+    "zh": "报告无时限最少点数在 5 到 9 之间。允许零时刻时，最早可行窗口右端约 15.07402226846745，唯一九点方案包括 0。本次未复跑其两个下界程序和最短窗口证书。",
+    "sources": [
+      "https://gist.github.com/Kapersky1337/3aba4c2ba1fc4db5b814948f3ef3e1a6"
+    ],
+    "code": [
+      "https://gist.github.com/Kapersky1337/3aba4c2ba1fc4db5b814948f3ef3e1a6"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P10",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "S"
+    ],
+    "methods": [
+      "moments"
+    ],
+    "status": "open",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "McBMcResearch",
+      "Lean4Human"
+    ],
+    "locator": "1BBD · solution at 4066092",
+    "en": "The Lean target has an existential natural number and uses Nat.find. It proves existence of a minimum after feasibility, leaving its numerical value unspecified. A merged proof does not close the numerical question.",
+    "zh": "Lean 目标对自然数作存在量化。先证可行再调用 Nat.find，给出了最小值存在性。合并记录没有确定这个数值。",
+    "sources": [
+      "https://github.com/lean4human/L4H-20261212-011022-1BBD-MinimumSupportForUniformAverageMixingOnTheEightVertexPath/pull/3"
+    ],
+    "code": [
+      "https://github.com/lean4human/L4H-20261212-011022-1BBD-MinimumSupportForUniformAverageMixingOnTheEightVertexPath/blob/40660925ab007375a28e1f2c11d9484cd4f440c3/docs/layer-mathesis/harness/demo/Solution.lean"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P11",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "characters",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "The Omega Institute"
+    ],
+    "locator": "trureturing #42974, #42965, #43092",
+    "en": "Positive families q=pᵃ for odd prime p, a≥2, and q=5p for prime p≥13. The latter includes P₆₄. Nested inside P14–P17.",
+    "zh": "覆盖奇素数幂 q=pᵃ、a≥2，以及素数 p≥13 的 q=5p，后一族含 P₆₄。属于 P14–P17 的子族。",
+    "sources": [
+      "https://github.com/the-omega-institute/trureturing/pull/42974",
+      "https://github.com/the-omega-institute/trureturing/pull/42965",
+      "https://github.com/the-omega-institute/trureturing/pull/43092"
+    ],
+    "code": [
+      "https://github.com/the-omega-institute/trureturing/pull/42974",
+      "https://github.com/the-omega-institute/trureturing/pull/42965",
+      "https://github.com/the-omega-institute/trureturing/pull/43092"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A60"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P12",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "characters",
+      "convex"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R"
+    ],
+    "credit": [
+      "Rajath Gadagkar",
+      "Zeel Patel",
+      "Jingkun Zhang",
+      "Jing Yuan",
+      "Lluis Eriksson"
+    ],
+    "locator": "Odd prime powers · aiXiv 2612.04399 and parallel constructions",
+    "en": "Overlapping odd prime-power work. Compare Gadagkar’s torus blocks, Patel’s finite colours, Zhang’s certificates, Yuan’s integer-grid claim and Eriksson’s AIRR record. Consult each for its time set and verification scope.",
+    "zh": "奇素数幂子族的重合工作。可比较 Gadagkar 的环面分块、Patel 的有限染色、张景焜的证书、Jing Yuan 的整数网格命题及 Eriksson 的 AIRR 记录。时刻限制和核验范围各异。",
+    "sources": [
+      "https://aixiv.online/abs/2612.04399",
+      "https://gist.github.com/Kapersky1337/3aba4c2ba1fc4db5b814948f3ef3e1a6",
+      "https://github.com/kiritozjk/prime-power-path-quantum-mixing",
+      "https://github.com/DrJayYuan/prime-power-quantum-mixing",
+      "https://airr.science/papers/ARR-2026-6GHG87FQNB85ETMS/versions/v1/"
+    ],
+    "code": [
+      "https://github.com/rajathgadagkar/conjectures/tree/main/results/viren-path-uam-prime-powers",
+      "https://gist.github.com/Kapersky1337/3aba4c2ba1fc4db5b814948f3ef3e1a6",
+      "https://github.com/kiritozjk/prime-power-path-quantum-mixing",
+      "https://github.com/DrJayYuan/prime-power-quantum-mixing"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P13",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "arithmetic",
+      "characters"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "marlonka"
+    ],
+    "locator": "5afcb78 · integer readouts",
+    "en": "An integer-time theorem for q coprime to 210, with support control. A subfamily of the later-indexed general arithmetic criterion. No priority inference from repository order.",
+    "zh": "q 与 210 互素时的整数时刻定理，含支持上界。该范围包含于一般算术判据，仓库排序不用于认定首创。",
+    "sources": [
+      "https://github.com/marlonka/formal-mathematics/commit/5afcb78c5011ee3a553263488cbf869f3645fb57"
+    ],
+    "code": [
+      "https://github.com/marlonka/formal-mathematics/commit/5afcb78c5011ee3a553263488cbf869f3645fb57"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P14",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S",
+      "D"
+    ],
+    "methods": [
+      "characters",
+      "convex",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-01 · 27 Nov early text · CP529",
+    "en": "Full divisibility classification, Borel and prescribed one-sided grid laws for any origin and nonzero real algebraic step. At most ⌊N²/4⌋+1 atoms. Production certification reported. Enhanced kernel and independent clean replay incomplete.",
+    "zh": "完整整除分类，覆盖 Borel 律及任意起点、非零实代数步长的单侧网格。支持至多 ⌊N²/4⌋+1。记录了生产认证，增强内核和第三方全新重放未完成。",
+    "sources": [
+      "https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/PathUAM-CP529-main-en.pdf",
+      "https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/PathUAM-CP529-main-zh.pdf",
+      "https://github.com/Quantum4242/path-uniform-mixing-classification/releases/tag/v0.1.0"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/path-uniform-mixing-classification"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/REPRODUCIBILITY.md",
+      "https://openquantumproblems.com/p/A60"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P15",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "D"
+    ],
+    "methods": [
+      "characters",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "soorig"
+    ],
+    "locator": "1D-spin-chain-UAM · 13 Dec",
+    "en": "Divisibility, absence of collisions and existence of a finite law are equivalent. The stated finite-law necessity has a narrower quantifier than the Borel version.",
+    "zh": "整除条件、无碰撞和有限分布存在性三者等价。形式化陈述中的必要性量词限于有限律。",
+    "sources": [
+      "https://github.com/soorig/1D-spin-chain-UAM"
+    ],
+    "code": [
+      "https://github.com/soorig/1D-spin-chain-UAM"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A60"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P16",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "D"
+    ],
+    "methods": [
+      "characters",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "X",
+      "V"
+    ],
+    "credit": [
+      "vinnor"
+    ],
+    "locator": "proof-ledger · 15 Dec",
+    "en": "Written full classification for finite laws with exact relation-table checks. OQP notes overlaps in the odd density with P14 and the census with P17.",
+    "zh": "有限分布全分类的书面证明，附精确关系表检查。OQP 指出奇数情形密度与 P14 重合，关系枚举和 P17 重合。",
+    "sources": [
+      "https://github.com/vinnor/proof-ledger/tree/main/conjectures/viren-path-mixing-1-5"
+    ],
+    "code": [
+      "https://github.com/vinnor/proof-ledger/blob/main/conjectures/viren-path-mixing-1-5/verify.py"
+    ],
+    "review": [
+      "https://openquantumproblems.com/p/A60"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P17",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S",
+      "D"
+    ],
+    "methods": [
+      "characters",
+      "convex",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "Brett Kuprel"
+    ],
+    "locator": "OQP #147 · 16 Dec · A60",
+    "en": "Full Borel parity criterion, divisibility form and finite realization with ⌊N²/4⌋+1 times. OQP’s A60 badge refers to this proof. The finite quadrature also feeds C12.",
+    "zh": "完整 Borel 奇偶判据、整除形式及 ⌊N²/4⌋+1 点实现。A60 的 Lean 标记依据此证明。其有限求积法也用于 C12。",
+    "sources": [
+      "https://github.com/Kuprel/oqm-60/blob/main/output/pdf/A60.pdf"
+    ],
+    "code": [
+      "https://github.com/Kuprel/oqm-60/tree/df9d5d993db363c83a0f813be2e1c654da42c686"
+    ],
+    "review": [
+      "https://github.com/jpbruneton/open_quantum_problems/issues/147",
+      "https://openquantumproblems.com/p/A60"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P18",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "moments",
+      "characters"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "godot-attendant"
+    ],
+    "locator": "Uniform mixing on quantum paths with an unknown readout delay",
+    "en": "One fixed law supports infinitely many delays for N≤4, at most four for N=5 (sharp), at most two for N≥6. The two-delay bound is attained for N=4p−1, p prime ≥7.",
+    "zh": "同一分布在 N≤4 可容纳无穷多个时钟偏移，N=5 至多四个且可达，N≥6 至多两个。N=4p−1、素数 p≥7 时可达两个。",
+    "sources": [
+      "https://github.com/godot-attendant/quantum-path-readout"
+    ],
+    "code": [
+      "https://github.com/godot-attendant/quantum-path-readout/blob/main/Walk/Results.lean"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G01",
+    "year": 2017,
+    "family": "groups",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "characters",
+      "tensor"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Chris Godsil",
+      "Hanmeng Zhan"
+    ],
+    "locator": "Uniform Mixing on Cayley Graphs · EJC P3.20",
+    "en": "Classify 2(d+2)-regular Cayley graphs over the ternary d-space at 2π/9. Give fast examples over alphabets 3 and 4, and irregular examples from powers of K₁,₃. The classification fixes both degree and time.",
+    "zh": "在 2π/9 分类三元 d 维空间上度数 2(d+2) 的 Cayley 图。给出三元和四元快速例子及 K₁,₃ 笛卡尔幂的非正则例子。分类限定度数和时刻。",
+    "sources": [
+      "https://doi.org/10.37236/6855",
+      "https://arxiv.org/abs/1504.00721"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G02",
+    "year": 2020,
+    "family": "groups",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "algebra",
+      "characters"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Ada Chan"
+    ],
+    "locator": "Complex Hadamard matrices, instantaneous uniform mixing and cubes",
+    "en": "For folded, halved and folded halved cubes, the conditions for a complex Hadamard in the adjacency algebra and for IUM agree. This coincidence needs proof for each larger class.",
+    "zh": "折叠立方体、半立方体与折叠半立方体中，邻接代数含复 Hadamard 矩阵与瞬时混合的条件一致。推广到更大图类需另证。",
+    "sources": [
+      "https://doi.org/10.5802/alco.112"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G03",
+    "year": 2019,
+    "family": "groups",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "characters"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Xiwang Cao"
+    ],
+    "locator": "1911.07495 · integral abelian Cayley graphs · v9",
+    "en": "Test Fourier flatness by differences of character phases. A bent connection indicator gives cubelike examples. The alphabet restriction to 2,3,4 concerns the paper’s linear abelian class.",
+    "zh": "以特征标相位差检验傅里叶平坦性。弯曲函数作连接集指示函数产生类立方图例子。字母表仅限 2、3、4 的限制针对文中线性阿贝尔图类。",
+    "sources": [
+      "https://arxiv.org/abs/1911.07495",
+      "https://arxiv.org/abs/1911.07495v9"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G04",
+    "year": 2017,
+    "family": "groups",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "algebra",
+      "arithmetic"
+    ],
+    "status": "disputed",
+    "evidence": [
+      "J",
+      "P"
+    ],
+    "credit": [
+      "Chris Godsil",
+      "Natalie Mullin",
+      "Aidan Roy",
+      "Musung Kang"
+    ],
+    "locator": "EJC P3.22 · arXiv version Thm 5.1 and Lemma 5.2",
+    "en": "Kang challenges the sign and parity conditions in the SRG classification. The halved 5-cube and parameters (36,14,4,6) give opposite tests. See the audit for direct calculations.",
+    "zh": "Kang 指出强正则图分类的符号和奇偶条件有误。半 5 立方体与 (36,14,4,6) 分别给出正反检验，核查页有直接计算。",
+    "sources": [
+      "https://arxiv.org/abs/1301.5889",
+      "https://doi.org/10.37236/4745",
+      "https://arxiv.org/abs/2610.10017"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G05",
+    "year": 2026,
+    "family": "groups",
+    "topics": [
+      "I",
+      "R",
+      "S"
+    ],
+    "methods": [
+      "moments",
+      "convex"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Musung Kang"
+    ],
+    "locator": "Moment Methods for Uniform Average Mixing on Strongly Regular Graphs",
+    "en": "Connected noncomplete SRGs reduce to two affine constraints on three cosine moments. The preprint classifies UAM and realizes every attainable average with ≤2 times. Petersen and its complement illustrate the additional families. Bounded densities in UAM cases occur exactly without IUM.",
+    "zh": "连通非完全强正则图化为三个余弦矩上的两个仿射条件。预印本给出 UAM 分类，每个可达平均至多用两点实现。Petersen 图及补图是新增族的例子。在 UAM 成立时，有界密度存在当且仅当无瞬时混合。",
+    "sources": [
+      "https://arxiv.org/abs/2610.10017"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G06",
+    "year": 2022,
+    "family": "groups",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "representation",
+      "algebra"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Peter Sin",
+      "Julien Sorci"
+    ],
+    "locator": "Continuous-time Quantum Walks on Cayley Graphs of Extraspecial Groups",
+    "en": "No normal Cayley graph of an extraspecial group admits IUM. The same setting supports examples of transfer and fractional revival. Those phenomena cannot substitute for flatness.",
+    "zh": "超特殊群上的正规 Cayley 图均无瞬时混合。该背景下仍有完美态转移与分数复现，二者都不能代替平坦性。",
+    "sources": [
+      "https://doi.org/10.5802/alco.237",
+      "https://arxiv.org/abs/2011.07566"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G07",
+    "year": 2024,
+    "family": "groups",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "algebra",
+      "spectral"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Gabriel Coutinho",
+      "Krystal Guo"
+    ],
+    "locator": "Selected open problems · arXiv Lemma 3.4",
+    "en": "For the Hadamard graph built from a Hadamard matrix of order n, IUM occurs exactly at order n=4. Here n is the matrix order.",
+    "zh": "由 n 阶 Hadamard 矩阵构造的 Hadamard 图，恰在矩阵阶数 n=4 时有瞬时混合。",
+    "sources": [
+      "https://arxiv.org/abs/2404.02236",
+      "https://doi.org/10.1515/spma-2024-0025"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "X01",
+    "year": 2026,
+    "family": "products",
+    "topics": [
+      "R"
+    ],
+    "methods": [
+      "tensor",
+      "moments"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Musung Kang"
+    ],
+    "locator": "2609.14463 · Theorem S26",
+    "en": "For primes p≥5 the grid P(p−1) □ P(p−1) fails UAM despite both factors admitting it. The same random time is shared.",
+    "zh": "素数 p≥5 时，两条 P(p−1) 都可行，它们的笛卡尔平方却无 UAM。两个因子共享同一随机时刻。",
+    "sources": [
+      "https://arxiv.org/abs/2609.14463"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "X02",
+    "year": 2026,
+    "family": "products",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "tensor",
+      "convex",
+      "characters"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "The Omega Institute"
+    ],
+    "locator": "trureturing #43153 and #43209",
+    "en": "Positive common-time path grids for moduli (2ᵃ,p²), a≥2, p odd prime, and (p,q) for distinct odd primes. The latter uses a shared rotation to respect a phase constraint.",
+    "zh": "路径模数为 (2ᵃ,p²)，a≥2、p 为奇素数，或互异奇素数 (p,q) 时，有公共读出律。后一种构造通过共同旋转满足相位约束。",
+    "sources": [
+      "https://github.com/the-omega-institute/trureturing/pull/43153",
+      "https://github.com/the-omega-institute/trureturing/pull/43209"
+    ],
+    "code": [
+      "https://github.com/the-omega-institute/trureturing/pull/43153",
+      "https://github.com/the-omega-institute/trureturing/pull/43209"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "X03",
+    "year": 2026,
+    "family": "products",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "tensor",
+      "moments"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-03 · unweighted theorem",
+    "en": "Among nontrivial complete and complete bipartite factors the allowed list is K₂, K₃, P₃, K₄, C₄, K₁,₃. There is a full count rule for unweighted products and ≤12 times suffice in positive cases. All pairs from K₂,K₂,K₃,K₃ work, yet the fourfold product fails.",
+    "zh": "非平凡完全及完全二部因子中仅 K₂、K₃、P₃、K₄、C₄、K₁,₃ 可行。任意无权积有完整计数规则，正例至多 12 点。K₂、K₂、K₃、K₃ 中任取两个均可行，四者同取失败。",
+    "sources": [
+      "https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-en.pdf",
+      "https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-zh.pdf"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/cartesian-uniform-mixing"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/cartesian-uniform-mixing/blob/7187eebf636bc6a97cc0a6a2cee584f3fb99459f/VERIFICATION.md"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "X04",
+    "year": 2026,
+    "family": "products",
+    "topics": [
+      "R",
+      "D"
+    ],
+    "methods": [
+      "tensor",
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-03 · weighted pairs §4",
+    "en": "Positive direction weights on two factors are classified by natural frequency ratios. For two P₃ factors UAM fails exactly for ratios 1/2, 1 and 2. No unrestricted multiweight conclusion follows.",
+    "zh": "两个因子取任意正方向权时由自然频率比分类。两个 P₃ 的比值恰为 1/2、1、2 时失败。多方向任意权仍需另证。",
+    "sources": [
+      "https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-en.pdf",
+      "https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-zh.pdf"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/cartesian-uniform-mixing"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/cartesian-uniform-mixing/blob/7187eebf636bc6a97cc0a6a2cee584f3fb99459f/VERIFICATION.md"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "X05",
+    "year": 2026,
+    "family": "products",
+    "topics": [
+      "E"
+    ],
+    "methods": [
+      "tensor",
+      "protocol"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Addison Ballif",
+      "Ada Chan"
+    ],
+    "locator": "Generalized Rooted Products Approximate Base Graph at Any Layer",
+    "en": "Layer-wise ε-mixing occurs in an infinite family. Its target is a layer. Projection onto a layer does not certify uniformity on all vertices.",
+    "zh": "一个无限族支持层内近似均匀混合。目标限定在一层，无法据此断言全图均匀。",
+    "sources": [
+      "https://arxiv.org/abs/2612.19592"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L01",
+    "year": 2021,
+    "family": "local",
+    "topics": [
+      "I",
+      "L"
+    ],
+    "methods": [
+      "spectral"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Chris Godsil"
+    ],
+    "locator": "Sedentary quantum walks · cones",
+    "en": "The apex over a regular base of degree ≤2 admits local mixing. The apex evolves in a two-dimensional invariant space. Other starting sites need separate tests.",
+    "zh": "底图正则、度数至多 2 时，锥顶可局部混合。锥顶在二维不变空间内演化，其他起点仍须另验。",
+    "sources": [
+      "https://doi.org/10.1016/j.laa.2020.08.027",
+      "https://arxiv.org/abs/1710.11192",
+      "https://www.math.uwaterloo.ca/~cgodsil/quagmire/QuantumWalks/pdfs/GrfSpc3.pdf#page=326"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L02",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "E",
+      "L"
+    ],
+    "methods": [
+      "spectral"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Hermie Monterde"
+    ],
+    "locator": "Local ε-uniform mixing in continuous quantum walks",
+    "en": "Eigenvector inequalities and twin obstructions work locally. In the stated adjacency, Laplacian and signless Laplacian settings a vertex with a twin cannot mix even approximately for n≥5.",
+    "zh": "通过本征向量不等式与孪生点排除局部近似混合。在文中的邻接、拉普拉斯及无符号拉普拉斯模型中，n≥5 时有孪生点的顶点无法任意逼近均匀。",
+    "sources": [
+      "https://arxiv.org/abs/2603.20977"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L03",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "I",
+      "L",
+      "D"
+    ],
+    "methods": [
+      "arithmetic",
+      "algebra",
+      "spectral"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-04 · supported gaps",
+    "en": "Finite algebraic Hermitian input of dimension >1, gaps relative to one supported mode rationally independent. One or ≥4 supported eigenvalues fail. Two require a modulus test, three an antipodal structure and square dimension. Successful starts under the hypothesis synchronize.",
+    "zh": "维数大于 1 的代数 Hermitian 矩阵，要求相对一个支撑模式的能隙有理独立。支撑 1 个或至少 4 个特征值均失败。两个用模长判据，三个要求对径结构及平方维数。符合假设的成功起点可同步。",
+    "sources": [
+      "https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/download/v1.0.0/independent-mixing-en.pdf",
+      "https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/download/v1.0.0/independent-mixing-zh.pdf"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/local-instantaneous-uniform-mixing"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/local-instantaneous-uniform-mixing/actions/runs/52450351915"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L04",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "I",
+      "L",
+      "C"
+    ],
+    "methods": [
+      "protocol",
+      "characters"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Luke Levine",
+      "Jessy Jacob Mesapam",
+      "Benjamin Mustico",
+      "Christino Tamon",
+      "Gabriel Tucker",
+      "Hanmeng Zhan"
+    ],
+    "locator": "Uniform Mixing in Chiral Quantum Walks · v3",
+    "en": "Signed complete graphs allow new local examples. Oriented circulants can have uniform long-time averages. A measurement-guided star protocol changes the readout model. These results use different hypotheses from F02 and F06.",
+    "zh": "带符号完全图产生新的局部例子，有向循环图可有均匀长时间平均。测量引导的星图协议改变了读出模型，与 F02、F06 的条件不同。",
+    "sources": [
+      "https://arxiv.org/abs/2605.04414v3"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L05",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "I",
+      "E",
+      "R",
+      "S",
+      "D"
+    ],
+    "methods": [
+      "moments",
+      "convex"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-05 · paired affine-plane family",
+    "en": "In the signed construction with d≥2 independent paired energies and multiplicity sum A, 2A≤q, both exact notions require and suffice with q<4A. Both approximate thresholds are q≤4A. Every exact law concentrates on the discrete IUM times. Extra arithmetic corollaries are analytic.",
+    "zh": "带符号仿射平面构造中，d≥2 对独立能量的重数和为 A，2A≤q。两类精确混合均等价于 q<4A，两类近似混合均等价于 q≤4A。精确律集中于离散的瞬时混合时刻，附加算术推论为解析结果。",
+    "sources": [
+      "https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/download/v1.0.0/affine-mixing-en.pdf",
+      "https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/download/v1.0.0/affine-mixing-zh.pdf"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/affine-plane-uniform-mixing",
+      "https://github.com/Quantum4242/affine-plane-uniform-mixing/blob/v1.0.0/lean/PairedMaster.lean"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/affine-plane-uniform-mixing/actions/runs/52459338210"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L06",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "E",
+      "D"
+    ],
+    "methods": [
+      "algebra"
+    ],
+    "status": "disputed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "Lluis Eriksson",
+      "Quantum4242"
+    ],
+    "locator": "QWM-R01 · attribution correction",
+    "en": "Priority correction for overlapping real orthogonal entry bounds and conference rigidity. The repository credits Eriksson. Lean checks the specified matrix statements. Quantum applications and some refinements are analytic.",
+    "zh": "实正交矩阵元素界及会议矩阵刚性的重合部分已更正归属，仓库注明 Eriksson 在先。Lean 仅覆盖指定矩阵结论，量子应用及部分加强为解析推论。",
+    "sources": [
+      "https://github.com/Quantum4242/orthogonal-matrix-coherence/releases/download/v1.1.1/main.pdf",
+      "https://github.com/Quantum4242/orthogonal-matrix-coherence/releases/download/v1.1.1/main.zh-CN.pdf",
+      "https://airr.science/papers/ARR-2026-5Y9MGC61VC8XTT4G/versions/v1/"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/orthogonal-matrix-coherence"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/orthogonal-matrix-coherence/blob/v1.1.1/ATTRIBUTION.md"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "P19",
+    "year": 2026,
+    "family": "paths",
+    "topics": [
+      "I",
+      "E"
+    ],
+    "methods": [
+      "spectral"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Hermie Monterde"
+    ],
+    "locator": "Local ε-uniform mixing · Corollary 27",
+    "en": "No unweighted P_N for N≥3 admits global ε-uniform mixing for adjacency, hence none mixes at one instant. Local mixing from the centre of P₃ is compatible with this.",
+    "zh": "普通路径 N≥3 时，邻接行走无法全局任意逼近均匀，因而也无全局瞬时混合。P₃ 从中心起点可局部混合与此相容。",
+    "sources": [
+      "https://arxiv.org/abs/2603.20977",
+      "https://arxiv.org/pdf/2603.20977#page=18"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L07",
+    "year": 2007,
+    "family": "local",
+    "topics": [
+      "I",
+      "L"
+    ],
+    "methods": [
+      "protocol",
+      "spectral"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "W. Carlson",
+      "A. Ford",
+      "E. Harris",
+      "J. Rosen",
+      "Christino Tamon",
+      "K. Wrobel"
+    ],
+    "locator": "Universal Mixing of Quantum Walk on Graphs",
+    "en": "Varying nonnegative edge weights allows universal instantaneous output distributions on weighted stars and complete multipartite graphs for the source protocol. Fixing the Hamiltonian for every start gives a different problem.",
+    "zh": "允许调节非负边权时，带权星图和完全多部图能按原文的起点协议产生任意输出分布。全局问题还要求所有起点共享固定哈密顿量。",
+    "sources": [
+      "https://arxiv.org/abs/quant-ph/0608044",
+      "https://www.rintonpress.com/xqic7/qic-7-8/738-751.pdf"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T01",
+    "year": 2005,
+    "family": "tools",
+    "topics": [
+      "R",
+      "S"
+    ],
+    "methods": [
+      "convex"
+    ],
+    "status": "settled",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Christian Bayer",
+      "Josef Teichmann"
+    ],
+    "locator": "The proof of Tchakaloff’s theorem · Corollary 2",
+    "en": "Integrable finite-dimensional observables have an exact positive finite quadrature using actual domain points. Append the constant 1. Affine dimension D gives ≤D+1 atoms, with no optimality implication.",
+    "zh": "有限维可积观测量存在取实际定义域点的精确正求积。附加常数 1 后，仿射维数 D 给出至多 D+1 个原子，未断言最优。",
+    "sources": [
+      "https://arxiv.org/abs/math/0502473",
+      "https://people.math.ethz.ch/~jteichma/tchakaloff120405.pdf"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T02",
+    "year": 2026,
+    "family": "tools",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "arithmetic"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L",
+      "V"
+    ],
+    "credit": [
+      "OpenAI",
+      "Andrew V. Sutherland"
+    ],
+    "locator": "Complex Schanuel · December release and verification",
+    "en": "A transcendence-degree lower bound underlies C05–C08, C10 and L03. Sutherland reports individual challenges passing. One supplementary single-process whole-build kernel replay exhausted memory. Scope and port verification must be checked separately.",
+    "zh": "复 Schanuel 超越次数下界用于 C05–C08、C10、L03。Sutherland 报告逐题检查通过，一次额外的全构建单进程内核重放耗尽内存。陈述匹配及各移植版本须分别核验。",
+    "sources": [
+      "https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026"
+    ],
+    "code": [
+      "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1"
+    ],
+    "review": [
+      "https://math.mit.edu/~drew/schanuel/"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T03",
+    "year": 2015,
+    "family": "tools",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "arithmetic",
+      "algebra"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Ventsislav Chonev",
+      "Joël Ouaknine",
+      "James Worrell"
+    ],
+    "locator": "On the Skolem Problem for Continuous Linear Dynamical Systems",
+    "en": "Continuous zero detection. The cited work gives a bounded-interval algorithm conditional on Schanuel and reductions in restricted frequency regimes. Its hypotheses and interval matter. Discrete recurrence results do not by themselves decide IUM.",
+    "zh": "连续零点检测。该文在 Schanuel 条件下处理有界区间，并给出特定频率情形的归约。须保留区间与频率假设。离散递推零点结论本身不能判定瞬时混合。",
+    "sources": [
+      "https://arxiv.org/abs/1506.00695"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T04",
+    "year": 2016,
+    "family": "tools",
+    "topics": [
+      "E",
+      "D"
+    ],
+    "methods": [
+      "arithmetic",
+      "characters"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Leonardo Banchi",
+      "Gabriel Coutinho",
+      "Chris Godsil",
+      "Simone Severini"
+    ],
+    "locator": "Pretty Good State Transfer in Qubit Chains · Heisenberg Hamiltonian",
+    "en": "Kronecker compatibility tests constrain limiting phases. Transfer prescribes a target state. Approximate mixing instead asks for any compatible flat state, or one flat unitary globally.",
+    "zh": "Kronecker 相容条件约束极限相位。态转移指定目标态。近似混合允许任何相容的平坦态，全局情形要求同一个平坦酉矩阵。",
+    "sources": [
+      "https://arxiv.org/abs/1608.04722"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T05",
+    "year": 2020,
+    "family": "tools",
+    "topics": [
+      "C",
+      "S"
+    ],
+    "methods": [
+      "spectral",
+      "protocol"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Shantanav Chakraborty",
+      "Kyle Luh",
+      "Jérémie Roland"
+    ],
+    "locator": "How fast do quantum walks mix?",
+    "en": "Random graph gap estimates govern convergence towards a limiting distribution. A bound on that mixing time does not supply a law with exact target J/n.",
+    "zh": "随机图的谱隙估计控制趋向极限分布的时间。此类混合时间界无法直接给出以 J/n 为精确目标的采样律。",
+    "sources": [
+      "https://arxiv.org/abs/2001.06305"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T06",
+    "year": 2022,
+    "family": "tools",
+    "topics": [
+      "C",
+      "S"
+    ],
+    "methods": [
+      "spectral",
+      "protocol"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Javad Doliskani"
+    ],
+    "locator": "How to Sample From The Limiting Distribution of a Continuous-Time Quantum Walk",
+    "en": "Spectral ε-projectors sample the limiting distribution in an algorithmic access model. Account for oracle cost separately from the number of distinct readout times.",
+    "zh": "谱 ε 投影在算法访问模型下采样极限分布。预言机查询成本应与互异读出时刻数分别核算。",
+    "sources": [
+      "https://arxiv.org/abs/2209.13028"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T07",
+    "year": 2026,
+    "family": "tools",
+    "topics": [
+      "R",
+      "S",
+      "D"
+    ],
+    "methods": [
+      "moments",
+      "convex"
+    ],
+    "status": "open",
+    "evidence": [
+      "P",
+      "V"
+    ],
+    "credit": [
+      "Shourya Viren",
+      "OQP"
+    ],
+    "locator": "§7 · time resources on paths and other families",
+    "en": "Determine minimal support and effective readout horizons as functions of size. Known feasibility, finite laws, special windows and grid existence leave the general resource trade-off undetermined.",
+    "zh": "确定最小支持数以及随规模变化的有效读出时间界。已知可行性、有限律、特定窗口和网格存在性仍未确定一般的资源权衡。",
+    "sources": [
+      "https://arxiv.org/abs/2612.12347v2",
+      "https://openquantumproblems.com/p/A60",
+      "https://gist.github.com/Kapersky1337/3aba4c2ba1fc4db5b814948f3ef3e1a6"
+    ],
+    "code": [
+      "https://github.com/YEETSHOCKING/UAM-in-Quantum-Walk-",
+      "https://gist.github.com/Kapersky1337/3aba4c2ba1fc4db5b814948f3ef3e1a6"
+    ],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C13",
+    "year": 2007,
+    "family": "cycles",
+    "topics": [
+      "I",
+      "C"
+    ],
+    "methods": [
+      "characters"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "William Adamczak",
+      "Kevin Andrew",
+      "Leon Bergen",
+      "Dillon Ethier",
+      "Peter Hernberg",
+      "Jennifer Lin",
+      "Christino Tamon"
+    ],
+    "locator": "Non-uniform mixing of quantum walk on cycles",
+    "en": "Early exclusions for classes of even orders, predating the full even-cycle result C01. Its time-averaged discussion uses a long interval.",
+    "zh": "较早排除若干偶数阶环，后被 C01 的偶环结果涵盖。原文的时间平均取长区间。",
+    "sources": [
+      "https://arxiv.org/abs/0708.2096"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "C14",
+    "year": 2013,
+    "family": "cycles",
+    "topics": [
+      "I",
+      "E"
+    ],
+    "methods": [
+      "algebra",
+      "arithmetic"
+    ],
+    "status": "settled",
+    "evidence": [
+      "R",
+      "J"
+    ],
+    "credit": [
+      "Natalie Mullin"
+    ],
+    "locator": "Waterloo PhD · Uniform Mixing of Quantum Walks and Association Schemes",
+    "en": "The thesis already contains the even and prime exclusions and prime approximation later associated with C01. The algebraicity-to-rational-ratio route is relevant to F09.",
+    "zh": "Waterloo 博士论文已包含 C01 的偶环、素数环排除及素数环近似结论。从代数性到有理比的推理也与 F09 相关。",
+    "sources": [
+      "https://uwspace.uwaterloo.ca/items/bc0fa101-91ea-4e80-8702-f34c5ce9e9de",
+      "https://arxiv.org/abs/1301.5889"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G08",
+    "year": 2003,
+    "family": "groups",
+    "topics": [
+      "C",
+      "I"
+    ],
+    "methods": [
+      "representation"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "William Adamczak",
+      "Kevin Andrew",
+      "Peter Hernberg",
+      "Christino Tamon"
+    ],
+    "locator": "A note on graphs resistant to quantum uniform mixing",
+    "en": "Group circulants and bunkbed graphs illustrate the difference between mixing on a partition and on individual vertices. Spectral degeneracy matters for the limiting average.",
+    "zh": "群循环图与双层图区分了分区均匀和逐顶点均匀，强调谱简并对极限平均的影响。",
+    "sources": [
+      "https://arxiv.org/abs/quant-ph/0308073"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G09",
+    "year": 2025,
+    "family": "groups",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "representation",
+      "characters"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Peter Sin"
+    ],
+    "locator": "Uniform mixing in continuous-time quantum walks on oriented, nonabelian Cayley graphs",
+    "en": "An oriented normal nonabelian family admits uniform mixing. Orientation is essential to specifying the comparison with G06. The underlying groups differ as well.",
+    "zh": "有向、正规、非阿贝尔 Cayley 图中出现正例。与 G06 比较时要同时区分取向与底群。",
+    "sources": [
+      "https://arxiv.org/abs/2510.08376"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G10",
+    "year": 2017,
+    "family": "groups",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "arithmetic",
+      "characters"
+    ],
+    "status": "partial",
+    "evidence": [
+      "J",
+      "P"
+    ],
+    "credit": [
+      "Chris Godsil",
+      "Hanmeng Zhan"
+    ],
+    "locator": "Uniform Mixing on Cayley Graphs · arXiv §12 Q2–3",
+    "en": "Do mixing Cayley graphs on (Z/q)ᵈ have integral spectrum? The authors single out q=5. The cyclic case C10 and the linear restriction G03 leave non-linear connections in higher rank to investigate.",
+    "zh": "在 (Z/q)ᵈ 上，瞬时混合是否迫使 Cayley 图谱为整数？原文点名 q=5。C10 的循环群和 G03 的线性连接集限制尚未覆盖高秩非线性情形。",
+    "sources": [
+      "https://arxiv.org/pdf/1504.00721#page=31",
+      "https://doi.org/10.37236/6855",
+      "https://arxiv.org/html/2612.38598v1"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G11",
+    "year": 2017,
+    "family": "groups",
+    "topics": [
+      "I",
+      "S",
+      "D"
+    ],
+    "methods": [
+      "arithmetic"
+    ],
+    "status": "partial",
+    "evidence": [
+      "J",
+      "P"
+    ],
+    "credit": [
+      "Chris Godsil",
+      "Hanmeng Zhan"
+    ],
+    "locator": "Uniform Mixing on Cayley Graphs · arXiv §12 Q4–5",
+    "en": "Is the mixing time a rational multiple of π on these groups? How fast can mixing occur? For nonintegral eigenvalues this is logically distinct from asking about the phases in F09. Fix edge scale before comparing speeds.",
+    "zh": "此类群上的混合时刻是否为 π 的有理倍数？最快能多快？非整谱下这与 F09 的演化相位问题不同。速度比较须固定边权尺度。",
+    "sources": [
+      "https://arxiv.org/pdf/1504.00721#page=31",
+      "https://uwspace.uwaterloo.ca/items/c8bb29cd-79ee-4669-8798-e4d99ae001fa"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G12",
+    "year": 2017,
+    "family": "groups",
+    "topics": [
+      "I"
+    ],
+    "methods": [
+      "tensor",
+      "spectral"
+    ],
+    "status": "open",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Chris Godsil",
+      "Hanmeng Zhan",
+      "Ada Chan"
+    ],
+    "locator": "Godsil–Zhan §12 Q6 · Chan 2021 workshop",
+    "en": "Seek further irregular simple graphs with IUM, beyond the claw and known product constructions. A weighted graph, a local apex, or a Cartesian product of synchronized examples would not address the stronger structural gap.",
+    "zh": "寻找爪图及已知积构造之外的非正则简单图瞬时混合族。带权模型、仅锥顶局部混合或同步旧例的笛卡尔积不足以填补这个结构空白。",
+    "sources": [
+      "https://arxiv.org/pdf/1504.00721#page=31",
+      "https://www.math.uwaterloo.ca/~cgodsil/quagmire/may21workshop/slides/ada_chan.pdf#page=30"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L08",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "characters",
+      "algebra"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "L"
+    ],
+    "credit": [
+      "Edgar Barriga",
+      "Camila Muñoz",
+      "Alejandro Muñoz",
+      "Santiago Rojas-Rojas",
+      "Pablo Solano",
+      "Carla Hermann-Avigliano",
+      "Aldo Delgado",
+      "The Omega Institute"
+    ],
+    "locator": "PolygonalFourierCouplings · Barriga et al. §II.B",
+    "en": "For adjustable positive real circulant couplings, a single evolution realizes a DFT up to input/output phases in every dimension. This implies flatness. Fixed distance-decay profiles are outside the result. Repository flags an unfinished additional audit.",
+    "zh": "允许调节正实循环耦合时，一次演化配合输入输出移相可在任意维实现离散傅里叶变换，从而平坦。指定距离衰减律不在其内。仓库注明另有审计未完成。",
+    "sources": [
+      "https://arxiv.org/abs/2609.05644",
+      "https://github.com/the-omega-institute/trureturing/blob/244d5975dc10422a1b634feaa513c1efe9c3ae27/Problems/barriga-2026-polygonal-fourier-couplings.md"
+    ],
+    "code": [
+      "https://github.com/the-omega-institute/trureturing/blob/244d5975dc10422a1b634feaa513c1efe9c3ae27/D5/S3/Quantum/Dynamics/PolygonalFourierCouplings.lean"
+    ],
+    "review": [
+      "https://github.com/the-omega-institute/trureturing/issues/19204"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "L09",
+    "year": 2026,
+    "family": "local",
+    "topics": [
+      "S",
+      "E",
+      "L"
+    ],
+    "methods": [
+      "protocol"
+    ],
+    "status": "open",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Luke Levine",
+      "Jessy Jacob Mesapam",
+      "Benjamin Mustico",
+      "Christino Tamon",
+      "Gabriel Tucker",
+      "Hanmeng Zhan"
+    ],
+    "locator": "Uniform Mixing in Chiral Quantum Walks · concluding questions (a)–(c)",
+    "en": "High-diameter trees with probabilistic mixing, speed limits for randomized stopping, and bounded-time Monte Carlo versions. Intermediate measurements distinguish these from F08.",
+    "zh": "大直径树的概率混合、随机停止的速度界、有界时间 Monte Carlo 版本。允许中间测量，问题范围与 F08 不同。",
+    "sources": [
+      "https://arxiv.org/pdf/2605.04414#page=22"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T08",
+    "year": 2009,
+    "family": "tools",
+    "topics": [
+      "R",
+      "S",
+      "D"
+    ],
+    "methods": [
+      "moments",
+      "convex"
+    ],
+    "status": "settled",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Raman Sanyal",
+      "Frank Sottile",
+      "Bernd Sturmfels"
+    ],
+    "locator": "Orbitopes · §5 Thm 5.2",
+    "en": "The full trigonometric moment body through degree d is a PSD Hermitian Toeplitz section. Sparse harmonics are its projection if missing moments remain variables. Applies to rank-one commensurate frequencies over a full period.",
+    "zh": "至 d 阶的完整三角矩体有半正定 Hermitian Toeplitz 表示。缺失矩保留为变量时可投影到稀疏谐波。适用范围是可公度的单基频和完整周期。",
+    "sources": [
+      "https://arxiv.org/abs/0911.5436",
+      "https://arxiv.org/pdf/0911.5436#page=22"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T09",
+    "year": 2022,
+    "family": "tools",
+    "topics": [
+      "R",
+      "S",
+      "D"
+    ],
+    "methods": [
+      "moments",
+      "convex"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Philipp J. di Dio",
+      "Konrad Schmüdgen"
+    ],
+    "locator": "The multidimensional truncated moment problem · The moment cone",
+    "en": "Exposed faces, facial dimensions and bounds on the Carathéodory number. A worst-case bound over all moments is different from optimal support at a specified target such as J/n.",
+    "zh": "研究暴露面、面维数与 Carathéodory 数上下界。全体矩向量上的最坏界与 J/n 这一指定目标的最小支持有别。",
+    "sources": [
+      "https://doi.org/10.1016/j.jmaa.2022.126066",
+      "https://arxiv.org/abs/1809.00584",
+      "https://arxiv.org/abs/1703.01494"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T10",
+    "year": 2018,
+    "family": "tools",
+    "topics": [
+      "R",
+      "D"
+    ],
+    "methods": [
+      "convex",
+      "algebra"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "Claus Scheiderer"
+    ],
+    "locator": "Spectrahedral shadows",
+    "en": "Some compact convex semialgebraic sets lack semidefinite lifts. This rules out an argument from semialgebraicity alone. It does not establish impossibility for CTQW moment bodies.",
+    "zh": "某些紧凸半代数集没有半正定提升。不能仅凭半代数性宣称存在精确半正定表示。该结果并未证明量子行走矩体本身不可表示。",
+    "sources": [
+      "https://doi.org/10.1137/17M1118981",
+      "https://arxiv.org/abs/1612.07048"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  }
+]

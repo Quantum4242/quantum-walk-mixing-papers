@@ -4,6 +4,12 @@ English · [中文](README.zh-CN.md) · [Machine-readable index](papers.json)
 
 A curated index of publicly released AI-assisted research on continuous-time quantum-walk uniform mixing, spectral arithmetic, and observation-time sampling. This is a bibliography and reproducibility guide, not a claim of an unrestricted classification theorem. Each entry links to the original, independently maintained repository and a fixed paper edition; no manuscripts or proof packages are duplicated here.
 
+## Global research map
+
+[English map](research-map/README.md) · [中文](research-map/README.zh-CN.md) · [Sources and code by graph family](research-map/evidence.md) · [Machine-readable records](research-map/claims.json)
+
+The series index below remains independent. The map also tracks external papers, public proof projects, corrections and open questions.
+
 ## Research themes
 
 - **Graph-family classification:** random-time uniform average mixing on paths, cycles, and Cartesian products.
