@@ -2,7 +2,7 @@
 
 [地图](README.zh-CN.md) · [English](evidence.md) · [JSON](claims.json)
 
-2026-12-30 · 81 条记录。同一命题可有多条记录。横线表示本次未定位到对应代码。
+2026-12-30 · 84 条记录。同一命题可有多条记录。横线表示本次未定位到对应代码。
 
 发表、形式化和外部审读是独立属性。核查范围以各条说明为准。
 
@@ -13,35 +13,35 @@
 | 基础问题 | [F01](#f01) · [F02](#f02) · [F03](#f03) · [F04](#f04) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [F12](#f12) |
 | 环与循环图 | [C01](#c01) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [C12](#c12) · [C13](#c13) · [C14](#c14) |
 | 路径与自旋链 | [P01](#p01) · [P02](#p02) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [P19](#p19) |
-| Cayley 图与结合方案 | [G01](#g01) · [G02](#g02) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [G06](#g06) · [G07](#g07) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [G12](#g12) |
+| Cayley 图与结合方案 | [G01](#g01) · [G02](#g02) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [G06](#g06) · [G07](#g07) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [G13](#g13) |
 | 积图与网格 | [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [X05](#x05) |
 | 局部与带权模型 | [L01](#l01) · [L02](#l02) · [L03](#l03) · [L04](#l04) · [L05](#l05) · [L06](#l06) · [L07](#l07) · [L08](#l08) · [L09](#l09) |
-| 可迁移方法与资源 | [T01](#t01) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) |
+| 可迁移方法与资源 | [T01](#t01) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T11](#t11) · [T12](#t12) |
 
 ## 问题
 
 | 问题 | ID |
 |---|---|
-| I · 瞬时 | [F01](#f01) · [F02](#f02) · [F03](#f03) · [F05](#f05) · [F09](#f09) · [F10](#f10) · [C01](#c01) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [G01](#g01) · [G02](#g02) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L03](#l03) · [L04](#l04) · [L05](#l05) · [P19](#p19) · [L07](#l07) · [T02](#t02) · [T03](#t03) · [C13](#c13) · [C14](#c14) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [L08](#l08) · [F12](#f12) |
-| R · 随机时间 | [F08](#f08) · [F11](#f11) · [C12](#c12) · [P01](#p01) · [P02](#p02) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P09](#p09) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L05](#l05) · [T01](#t01) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [F12](#f12) |
+| I · 瞬时 | [F01](#f01) · [F02](#f02) · [F03](#f03) · [F05](#f05) · [F09](#f09) · [F10](#f10) · [F12](#f12) · [C01](#c01) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [G01](#g01) · [G02](#g02) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L03](#l03) · [L04](#l04) · [L05](#l05) · [P19](#p19) · [L07](#l07) · [T02](#t02) · [T03](#t03) · [C13](#c13) · [C14](#c14) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [L08](#l08) · [T11](#t11) · [G13](#g13) |
+| R · 随机时间 | [F08](#f08) · [F11](#f11) · [F12](#f12) · [C12](#c12) · [P01](#p01) · [P02](#p02) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P09](#p09) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L05](#l05) · [T01](#t01) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T12](#t12) |
 | E · 近似 | [F04](#f04) · [C01](#c01) · [C02](#c02) · [C07](#c07) · [C11](#c11) · [X05](#x05) · [L02](#l02) · [L05](#l05) · [L06](#l06) · [P19](#p19) · [T04](#t04) · [C14](#c14) · [L09](#l09) |
 | C · 长时间平均 | [F03](#f03) · [F06](#f06) · [F07](#f07) · [L04](#l04) · [T05](#t05) · [T06](#t06) · [C13](#c13) · [G08](#g08) |
-| S · 采样资源 | [F04](#f04) · [F08](#f08) · [C12](#c12) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X02](#x02) · [X03](#x03) · [L05](#l05) · [T01](#t01) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [G11](#g11) · [L09](#l09) · [T08](#t08) · [T09](#t09) · [F12](#f12) |
-| D · 谱判据 | [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [C05](#c05) · [C06](#c06) · [C08](#c08) · [C10](#c10) · [P02](#p02) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [G03](#g03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [T07](#t07) · [G10](#g10) · [G11](#g11) · [L08](#l08) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [F12](#f12) |
+| S · 采样资源 | [F04](#f04) · [F08](#f08) · [F12](#f12) · [C12](#c12) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X02](#x02) · [X03](#x03) · [L05](#l05) · [T01](#t01) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [G11](#g11) · [L09](#l09) · [T08](#t08) · [T09](#t09) · [T12](#t12) |
+| D · 谱判据 | [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [F12](#f12) · [C05](#c05) · [C06](#c06) · [C08](#c08) · [C10](#c10) · [P02](#p02) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [G03](#g03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [T07](#t07) · [G10](#g10) · [G11](#g11) · [L08](#l08) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T11](#t11) · [G13](#g13) · [T12](#t12) |
 | L · 局部 | [L01](#l01) · [L02](#l02) · [L03](#l03) · [L04](#l04) · [L07](#l07) · [L09](#l09) |
 
 ## 方法
 
 | 方法 | ID |
 |---|---|
-| 谱投影 | [F02](#f02) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F10](#f10) · [F11](#f11) · [G07](#g07) · [L01](#l01) · [L02](#l02) · [L03](#l03) · [P19](#p19) · [L07](#l07) · [T05](#t05) · [T06](#t06) · [G12](#g12) · [F12](#f12) |
+| 谱投影 | [F02](#f02) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F10](#f10) · [F11](#f11) · [F12](#f12) · [G07](#g07) · [L01](#l01) · [L02](#l02) · [L03](#l03) · [P19](#p19) · [L07](#l07) · [T05](#t05) · [T06](#t06) · [G12](#g12) |
 | 张量积 | [F01](#f01) · [F02](#f02) · [F05](#f05) · [G01](#g01) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [X05](#x05) · [G12](#g12) |
 | 傅里叶特征标 | [F05](#f05) · [C01](#c01) · [C02](#c02) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [C12](#c12) · [P03](#p03) · [P07](#p07) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G01](#g01) · [G02](#g02) · [G03](#g03) · [X02](#x02) · [L04](#l04) · [T04](#t04) · [C13](#c13) · [G09](#g09) · [G10](#g10) · [L08](#l08) |
-| 算术与超越性 | [F09](#f09) · [F10](#f10) · [C01](#c01) · [C02](#c02) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [P01](#p01) · [P02](#p02) · [P11](#p11) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [G04](#g04) · [X04](#x04) · [L03](#l03) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [C14](#c14) · [G10](#g10) · [G11](#g11) · [F12](#f12) |
-| 矩约束 | [F08](#f08) · [F11](#f11) · [C12](#c12) · [P01](#p01) · [P02](#p02) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P10](#p10) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X03](#x03) · [L05](#l05) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [F12](#f12) |
-| 凸几何 | [C12](#c12) · [P02](#p02) · [P03](#p03) · [P05](#p05) · [P09](#p09) · [P12](#p12) · [P14](#p14) · [P17](#p17) · [G05](#g05) · [X02](#x02) · [L05](#l05) · [T01](#t01) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [F12](#f12) |
-| 多项式与矩阵 | [C03](#c03) · [C04](#c04) · [C09](#c09) · [C11](#c11) · [G02](#g02) · [G04](#g04) · [G06](#g06) · [G07](#g07) · [L03](#l03) · [L06](#l06) · [T03](#t03) · [C14](#c14) · [L08](#l08) · [T10](#t10) · [F12](#f12) |
-| 群表示 | [F03](#f03) · [G06](#g06) · [G08](#g08) · [G09](#g09) |
+| 算术与超越性 | [F09](#f09) · [F10](#f10) · [F12](#f12) · [C01](#c01) · [C02](#c02) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [P01](#p01) · [P02](#p02) · [P11](#p11) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [G04](#g04) · [X04](#x04) · [L03](#l03) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [C14](#c14) · [G10](#g10) · [G11](#g11) · [T11](#t11) |
+| 矩约束 | [F08](#f08) · [F11](#f11) · [F12](#f12) · [C12](#c12) · [P01](#p01) · [P02](#p02) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P10](#p10) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X03](#x03) · [L05](#l05) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T12](#t12) |
+| 凸几何 | [F12](#f12) · [C12](#c12) · [P02](#p02) · [P03](#p03) · [P05](#p05) · [P09](#p09) · [P12](#p12) · [P14](#p14) · [P17](#p17) · [G05](#g05) · [X02](#x02) · [L05](#l05) · [T01](#t01) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T12](#t12) |
+| 多项式与矩阵 | [F12](#f12) · [C03](#c03) · [C04](#c04) · [C09](#c09) · [C11](#c11) · [G02](#g02) · [G04](#g04) · [G06](#g06) · [G07](#g07) · [L03](#l03) · [L06](#l06) · [T03](#t03) · [C14](#c14) · [L08](#l08) · [T10](#t10) · [G13](#g13) |
+| 群表示 | [F03](#f03) · [G06](#g06) · [G08](#g08) · [G09](#g09) · [T11](#t11) |
 | 区间证书 | [P04](#p04) · [P05](#p05) · [P06](#p06) · [P08](#p08) · [P09](#p09) |
 | 测量协议 | [F04](#f04) · [X05](#x05) · [L04](#l04) · [L07](#l07) · [T05](#t05) · [T06](#t06) · [L09](#l09) |
 
@@ -49,10 +49,10 @@
 
 | 结论状态 | ID |
 |---|---|
-| 已解决 | [F01](#f01) · [F02](#f02) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [C01](#c01) · [G01](#g01) · [G02](#g02) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L07](#l07) · [T01](#t01) · [C14](#c14) · [T08](#t08) · [T09](#t09) · [T10](#t10) |
-| 已报告解决 | [F10](#f10) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [C12](#c12) · [P01](#p01) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P07](#p07) · [P08](#p08) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [P19](#p19) · [T02](#t02) · [G09](#g09) · [L08](#l08) · [F12](#f12) |
+| 已解决 | [F01](#f01) · [F02](#f02) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [C01](#c01) · [G01](#g01) · [G02](#g02) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L07](#l07) · [T01](#t01) · [C14](#c14) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T11](#t11) · [T12](#t12) |
+| 已报告解决 | [F10](#f10) · [F12](#f12) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [C12](#c12) · [P01](#p01) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P07](#p07) · [P08](#p08) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [P19](#p19) · [T02](#t02) · [G09](#g09) · [L08](#l08) |
 | 条件性 | [C05](#c05) |
-| 部分或限域 | [F03](#f03) · [F04](#f04) · [F08](#f08) · [F11](#f11) · [P02](#p02) · [P06](#p06) · [P09](#p09) · [G03](#g03) · [X05](#x05) · [L02](#l02) · [L04](#l04) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [C13](#c13) · [G08](#g08) · [G10](#g10) · [G11](#g11) |
+| 部分或限域 | [F03](#f03) · [F04](#f04) · [F08](#f08) · [F11](#f11) · [P02](#p02) · [P06](#p06) · [P09](#p09) · [G03](#g03) · [X05](#x05) · [L02](#l02) · [L04](#l04) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [C13](#c13) · [G08](#g08) · [G10](#g10) · [G11](#g11) · [G13](#g13) |
 | 更正或争议 | [G04](#g04) · [L06](#l06) |
 | 检索范围内开放 | [F09](#f09) · [C11](#c11) · [P10](#p10) · [T07](#t07) · [G12](#g12) · [L09](#l09) |
 
@@ -60,11 +60,11 @@
 
 | 证据 | ID |
 |---|---|
-| J · 期刊或会议 | [F01](#f01) · [F02](#f02) · [F04](#f04) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [C01](#c01) · [G01](#g01) · [G02](#g02) · [G04](#g04) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L07](#l07) · [C14](#c14) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [T09](#t09) · [T10](#t10) |
-| P · 预印本 | [F03](#f03) · [F05](#f05) · [C02](#c02) · [C03](#c03) · [C06](#c06) · [C07](#c07) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [P01](#p01) · [P02](#p02) · [P06](#p06) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [X01](#x01) · [X05](#x05) · [L02](#l02) · [L04](#l04) · [P19](#p19) · [T01](#t01) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [C13](#c13) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [L09](#l09) · [T08](#t08) |
-| R · 其他公开记录 | [C04](#c04) · [C05](#c05) · [C08](#c08) · [C12](#c12) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [C14](#c14) · [L08](#l08) · [F12](#f12) |
-| X · 计算证据 | [P04](#p04) · [P05](#p05) · [P06](#p06) · [P08](#p08) · [P09](#p09) · [P16](#p16) · [F12](#f12) |
-| L · 有形式化记录 | [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C12](#c12) · [P07](#p07) · [P10](#p10) · [P11](#p11) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P17](#p17) · [P18](#p18) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [L08](#l08) · [F12](#f12) |
+| J · 期刊或会议 | [F01](#f01) · [F02](#f02) · [F04](#f04) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [C01](#c01) · [G01](#g01) · [G02](#g02) · [G04](#g04) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L07](#l07) · [T01](#t01) · [T03](#t03) · [T05](#t05) · [C14](#c14) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [T09](#t09) · [T10](#t10) · [T11](#t11) · [T12](#t12) |
+| P · 预印本 | [F03](#f03) · [F05](#f05) · [C02](#c02) · [C03](#c03) · [C06](#c06) · [C07](#c07) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [P01](#p01) · [P02](#p02) · [P06](#p06) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [X01](#x01) · [X05](#x05) · [L02](#l02) · [L04](#l04) · [P19](#p19) · [T04](#t04) · [T06](#t06) · [T07](#t07) · [C13](#c13) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [L09](#l09) · [T08](#t08) · [G13](#g13) |
+| R · 其他公开记录 | [F12](#f12) · [C04](#c04) · [C05](#c05) · [C08](#c08) · [C12](#c12) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [C14](#c14) · [L08](#l08) |
+| X · 计算证据 | [F12](#f12) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P08](#p08) · [P09](#p09) · [P16](#p16) |
+| L · 有形式化记录 | [F12](#f12) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C12](#c12) · [P07](#p07) · [P10](#p10) · [P11](#p11) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P17](#p17) · [P18](#p18) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [L08](#l08) |
 | V · 有外部核查或审读 | [C04](#c04) · [C05](#c05) · [C07](#c07) · [C08](#c08) · [C11](#c11) · [C12](#c12) · [P07](#p07) · [P11](#p11) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [T02](#t02) · [T07](#t07) |
 
 ## 基础问题
@@ -177,7 +177,7 @@ Gabriel Coutinho, Krystal Guo
 
 从特征值与特征空间消去全局瞬时混合中的未知时间。QWM-06（F12）报告任意代数厄米输入（含简单图）的有限判据，独立外部审查尚待完成。
 
-[原文 1 · spma-2024-0025](https://doi.org/10.1515/spma-2024-0025) · [原文 2 · 2404.02236](https://arxiv.org/abs/2404.02236) · 代码 — · [核查 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0)
+[原文 1 · spma-2024-0025](https://doi.org/10.1515/spma-2024-0025) · [原文 2 · 2404.02236](https://arxiv.org/abs/2404.02236) · [原文 3 · 2404.02236#page=11](https://arxiv.org/pdf/2404.02236#page=11) · 代码 — · [核查 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0)
 
 ### F11
 
@@ -186,9 +186,9 @@ Gabriel Coutinho, Krystal Guo
 
 **部分或限域** · J · 矩约束, 谱投影
 
-为任意随机读出时刻的平均混合矩阵建立谱理论。判断 J/n 是否可达只是其中一问。 QWM-06（F12）报告该目标的有限精确可行性判据，更广泛的谱理论仍开放。
+为任意随机读出时刻的平均混合矩阵建立谱理论。判断 J/n 是否可达只是其中一问。QWM-06（F12）报告该目标的有限精确可行性判据，更广泛的谱理论仍开放。
 
-[原文 1 · spma-2024-0025](https://doi.org/10.1515/spma-2024-0025) · [原文 2 · 2404.02236](https://arxiv.org/abs/2404.02236) · 代码 —
+[原文 1 · spma-2024-0025](https://doi.org/10.1515/spma-2024-0025) · [原文 2 · 2404.02236](https://arxiv.org/abs/2404.02236) · [原文 3 · 2404.02236#page=13](https://arxiv.org/pdf/2404.02236#page=13) · 代码 —
 
 ### F12
 
@@ -197,9 +197,9 @@ Quantum4242
 
 **已报告解决** · R+X+L · 谱投影, 算术与超越性, 凸几何, 多项式与矩阵, 矩约束
 
-全局瞬时均匀混合（Coutinho–Guo 3.3）及精确 Borel 随机时间均匀混合（4.6 的特定均匀存在性问题）的有限无时间谱判据。80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。 文中注明连续 Skolem 因子方法和核心簇的来源，不声称通用求解器或完整解决4.6。
+全局瞬时均匀混合（Coutinho–Guo 3.3）及精确 Borel 随机时间均匀混合（4.6 的特定均匀存在性问题）的有限无时间谱判据。按发布记录，80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。文中注明连续 Skolem 因子方法和核心簇的来源，不声称通用求解器或完整解决 4.6。
 
-[原文 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [原文 2 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [原文 3 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [代码 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/tree/v1.0.0/reproduction/src) · [核查 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md)
+[原文 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [原文 2 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [原文 3 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [原文 4 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/paper-en.tex) · [代码 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/tree/v1.0.0/reproduction/src) · [代码 2 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedQuantumSchanuel.lean) · [代码 3 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedUAM.lean) · [核查 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md) · [核查 2 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/PRIOR-ART-REVIEW.md)
 
 ## 环与循环图
 
@@ -278,7 +278,7 @@ Zhaoting Ye
 
 排除 n≥5 的环。偶数情形无条件，奇数情形显式假设 Schanuel。公共因子归约结合支撑极值，依赖如何接入见 T02 和 C08。
 
-[原文 1 · zenodo.25264940](https://doi.org/10.5281/zenodo.25264940) · [原文 2 · zenodo.25246709](https://doi.org/10.5281/zenodo.25246709) · [代码 1 · github](https://github.com/LingyeNBird/cycle-quantum-walk-uniform-mixing) · [核查 1 · github](https://github.com/jpbruneton/open_quantum_problems/issues/136) · [核查 2 · openquantumproblems](https://openquantumproblems.com/p/A36)
+[原文 1 · zenodo.25264940](https://doi.org/10.5281/zenodo.25264940) · [原文 2 · zenodo.25246709](https://doi.org/10.5281/zenodo.25246709) · [代码 1 · github](https://github.com/LingyeNBird/cycle-quantum-walk-uniform-mixing) · [核查 1 · github](https://github.com/jpbruneton/open_quantum_problems/issues/136) · [核查 2 · openquantumproblems](https://openquantumproblems.com/p/A36) · [核查 3 · 2612.36095v2](https://arxiv.org/html/2612.36095v2)
 
 ### C06
 
@@ -289,7 +289,7 @@ Our Goldbach, zhilizeng6648
 
 所链定理对 A/2 从 0 点出发排除一切 n≥5。采用傅里叶对角化、牛顿多面体阻碍及导入的 Schanuel 成果。与 C05 同一目标，依赖记录不同。
 
-[原文 1 · 2612.38135v2](https://arxiv.org/abs/2612.38135v2) · [代码 1 · github](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bf09b7debf47240a994ae2f0570c60ebb5cff1d6/lean/Conjectures/ArxivProblems/CycleNoMixing.lean) · [核查 1 · github](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/bf09b7debf47240a994ae2f0570c60ebb5cff1d6) · [核查 2 · github](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/quant-ph.0209106/CycleMixing.lean)
+[原文 1 · 2612.38135v2](https://arxiv.org/abs/2612.38135v2) · [代码 1 · github](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bf09b7debf47240a994ae2f0570c60ebb5cff1d6/lean/Conjectures/ArxivProblems/CycleNoMixing.lean) · [核查 1 · github](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/bf09b7debf47240a994ae2f0570c60ebb5cff1d6) · [核查 2 · github](https://github.com/google-deepmind/formal-conjectures/blob/6f1a546a1c6d101b387616616e3bec45d0618196/FormalConjectures/Arxiv/quant-ph.0209106/CycleMixing.lean)
 
 ### C07
 
@@ -368,7 +368,7 @@ Musung Kang
 
 同一能隙被迫取两个不同余弦矩，否定所有路径均可混合的设想。P02 包含这一反例。
 
-[原文 1 · 2607.25490](https://arxiv.org/abs/2607.25490) · 代码 —
+[原文 1 · 2607.25490](https://arxiv.org/abs/2607.25490) · [原文 2 · 2609.14463](https://arxiv.org/abs/2609.14463) · 代码 —
 
 ### P02
 
@@ -581,6 +581,17 @@ William Adamczak, Kevin Andrew, Peter Hernberg, Christino Tamon
 
 [原文 1 · 0308073](https://arxiv.org/abs/quant-ph/0308073) · 代码 —
 
+### G13
+
+**2011 · Complex Hadamard Matrices and Strongly Regular Graphs**  
+Ada Chan
+
+**部分或限域** · P · 多项式与矩阵
+
+分类邻接代数可含复 Hadamard 矩阵的参数族。动力学还须满足相位可达条件，参见 G04、G05。
+
+[原文 1 · 1102.5601](https://arxiv.org/abs/1102.5601) · 代码 —
+
 ### G01
 
 **2017 · Uniform Mixing on Cayley Graphs · EJC P3.20**  
@@ -599,20 +610,20 @@ Chris Godsil, Natalie Mullin, Aidan Roy, Musung Kang
 
 **更正或争议** · J+P · 多项式与矩阵, 算术与超越性
 
-Kang 指出强正则图分类的符号和奇偶条件有误。半 5 立方体与 (36,14,4,6) 分别给出正反检验，核查页有直接计算。
+Kang 指出强正则图分类的符号和奇偶条件有误。半 5 立方体与 (36,14,4,6) 分别给出正反检验，详见 G05 对原文的更正。
 
 [原文 1 · 1301.5889](https://arxiv.org/abs/1301.5889) · [原文 2 · 4745](https://doi.org/10.37236/4745) · [原文 3 · 2610.10017](https://arxiv.org/abs/2610.10017) · 代码 —
 
 ### G10
 
-**2017 · Uniform Mixing on Cayley Graphs · arXiv §12 Q2–3**  
+**2017 · Uniform Mixing on Cayley Graphs · arXiv §12 Q2–3 · pp. 30–31**  
 Chris Godsil, Hanmeng Zhan
 
 **部分或限域** · J+P · 算术与超越性, 傅里叶特征标
 
 在 (Z/q)ᵈ 上，瞬时混合是否迫使 Cayley 图谱为整数？原文点名 q=5。C10 的循环群和 G03 的线性连接集限制尚未覆盖高秩非线性情形。
 
-[原文 1 · 1504.00721#page=31](https://arxiv.org/pdf/1504.00721#page=31) · [原文 2 · 6855](https://doi.org/10.37236/6855) · [原文 3 · 2612.38598v1](https://arxiv.org/html/2612.38598v1) · 代码 —
+[原文 1 · 1504.00721#page=30](https://arxiv.org/pdf/1504.00721#page=30) · [原文 2 · 1504.00721#page=31](https://arxiv.org/pdf/1504.00721#page=31) · [原文 3 · 6855](https://doi.org/10.37236/6855) · [原文 4 · 2612.38598v1](https://arxiv.org/html/2612.38598v1) · 代码 —
 
 ### G11
 
@@ -638,14 +649,14 @@ Chris Godsil, Hanmeng Zhan, Ada Chan
 
 ### G03
 
-**2019 · 1911.07495 · integral abelian Cayley graphs · v9**  
+**2019 · 1911.07495 · integral abelian Cayley graphs · v9 · §4.2.3 Theorem 5**  
 Xiwang Cao
 
 **部分或限域** · P · 傅里叶特征标
 
 以特征标相位差检验傅里叶平坦性。弯曲函数作连接集指示函数产生类立方图例子。字母表仅限 2、3、4 的限制针对文中线性阿贝尔图类。
 
-[原文 1 · 1911.07495](https://arxiv.org/abs/1911.07495) · [原文 2 · 1911.07495v9](https://arxiv.org/abs/1911.07495v9) · 代码 —
+[原文 1 · 1911.07495](https://arxiv.org/abs/1911.07495) · [原文 2 · 1911.07495v9](https://arxiv.org/abs/1911.07495v9) · [原文 3 · 1911.07495v9](https://arxiv.org/html/1911.07495v9) · 代码 —
 
 ### G02
 
@@ -785,7 +796,7 @@ Chris Godsil
 
 ### L02
 
-**2026 · Local ε-uniform mixing in continuous quantum walks**  
+**2026 · Local ε-uniform mixing · twin obstruction**  
 Hermie Monterde
 
 **部分或限域** · P · 谱投影
@@ -862,16 +873,27 @@ Luke Levine, Jessy Jacob Mesapam, Benjamin Mustico, Christino Tamon, Gabriel Tuc
 
 ## 可迁移方法与资源
 
+### T11
+
+**1982 · Rational G-matrices with rational eigenvalues · JCTA 32**  
+W. G. Bridges, R. A. Mena
+
+**已解决** · J · 群表示, 算术与超越性
+
+阿贝尔 Cayley 图整谱等价于连接集属于子群生成的布尔代数。初等阿贝尔群上等价于若干去零直线之并。另附特征标证明。
+
+[原文 1 · www](https://www.sciencedirect.com/science/article/pii/0097316582900267) · [原文 2 · www](https://www.sfu.ca/~mdevos/notes/misc/int_cayley.pdf) · 代码 —
+
 ### T01
 
-**2005 · The proof of Tchakaloff’s theorem · Corollary 2**  
+**2006 · The proof of Tchakaloff’s theorem · Corollary 2**  
 Christian Bayer, Josef Teichmann
 
-**已解决** · P · 凸几何
+**已解决** · J · 凸几何
 
 有限维可积观测量存在取实际定义域点的精确正求积。附加常数 1 后，仿射维数 D 给出至多 D+1 个原子，未断言最优。
 
-[原文 1 · 0502473](https://arxiv.org/abs/math/0502473) · [原文 2 · people](https://people.math.ethz.ch/~jteichma/tchakaloff120405.pdf) · 代码 —
+[原文 1 · S0002-9939-06-08249-9](https://doi.org/10.1090/S0002-9939-06-08249-9) · [原文 2 · 0502473](https://arxiv.org/abs/math/0502473) · [原文 3 · people](https://people.math.ethz.ch/~jteichma/tchakaloff120405.pdf) · 代码 —
 
 ### T08
 
@@ -886,14 +908,14 @@ Raman Sanyal, Frank Sottile, Bernd Sturmfels
 
 ### T03
 
-**2015 · On the Skolem Problem for Continuous Linear Dynamical Systems**  
+**2016 · On the Skolem Problem for Continuous Linear Dynamical Systems**  
 Ventsislav Chonev, Joël Ouaknine, James Worrell
 
-**部分或限域** · P · 算术与超越性, 多项式与矩阵
+**部分或限域** · J · 算术与超越性, 多项式与矩阵
 
 连续零点检测。该文在 Schanuel 条件下处理有界区间，并给出特定频率情形的归约。须保留区间与频率假设。离散递推零点结论本身不能判定瞬时混合。
 
-[原文 1 · 1506.00695](https://arxiv.org/abs/1506.00695) · 代码 —
+[原文 1 · LIPIcs.ICALP.2016.100](https://doi.org/10.4230/LIPIcs.ICALP.2016.100) · [原文 2 · 1506.00695](https://arxiv.org/abs/1506.00695) · 代码 —
 
 ### T04
 
@@ -922,11 +944,22 @@ Claus Scheiderer
 **2020 · How fast do quantum walks mix?**  
 Shantanav Chakraborty, Kyle Luh, Jérémie Roland
 
-**部分或限域** · P · 谱投影, 测量协议
+**部分或限域** · J · 谱投影, 测量协议
 
 随机图的谱隙估计控制趋向极限分布的时间。此类混合时间界无法直接给出以 J/n 为精确目标的采样律。
 
-[原文 1 · 2001.06305](https://arxiv.org/abs/2001.06305) · 代码 —
+[原文 1 · PhysRevLett.124.050501](https://doi.org/10.1103/PhysRevLett.124.050501) · [原文 2 · 2001.06305](https://arxiv.org/abs/2001.06305) · 代码 —
+
+### T12
+
+**2020 · The Core Variety and Representing Measures in the Truncated Moment Problem · J. Operator Theory 84**  
+Grigoriy Blekherman, Lawrence Fialkow
+
+**已解决** · J · 矩约束, 凸几何
+
+在文中正性假设下，有限维函数空间上线性泛函能否由测度表示，可由核心簇刻画。逐层取零集缩小支撑。在量子行走中，F12 还要区分受限真实时间轨道及其闭包。
+
+[原文 1 · jot.2019mar15.2239](https://doi.org/10.7900/jot.2019mar15.2239) · [原文 2 · 1804.04276](https://arxiv.org/abs/1804.04276) · 代码 —
 
 ### T06
 
@@ -957,7 +990,7 @@ OpenAI, Andrew V. Sutherland
 
 **已报告解决** · R+L+V · 算术与超越性
 
-复 Schanuel 超越次数下界用于 C05–C08、C10、L03。Sutherland 报告逐题检查通过，一次额外的全构建单进程内核重放耗尽内存。陈述匹配及各移植版本须分别核验。
+复 Schanuel 超越次数下界用于 C05–C08、C10、L03、F12。Sutherland 报告逐题检查通过，一次额外的全构建单进程内核重放耗尽内存。陈述匹配及各移植版本须分别核验。
 
 [原文 1 · github](https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026) · [代码 1 · github](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) · [核查 1 · math](https://math.mit.edu/~drew/schanuel/)
 
@@ -977,7 +1010,7 @@ Shourya Viren, OQP
 | 归属 | ID |
 |---|---|
 | A. Ford | [L07](#l07) |
-| Ada Chan | [G02](#g02) · [X05](#x05) · [G12](#g12) |
+| Ada Chan | [G02](#g02) · [X05](#x05) · [G12](#g12) · [G13](#g13) |
 | Addison Ballif | [X05](#x05) |
 | Aidan Roy | [C01](#c01) · [G04](#g04) |
 | Aldo Delgado | [L08](#l08) |
@@ -1010,6 +1043,7 @@ Shourya Viren, OQP
 | Gabriel Tucker | [L04](#l04) · [L09](#l09) |
 | Gaojun Luo | [C10](#c10) |
 | godot-attendant | [P18](#p18) |
+| Grigoriy Blekherman | [T12](#t12) |
 | Hanmeng Zhan | [F07](#f07) · [G01](#g01) · [L04](#l04) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [L09](#l09) |
 | Heath Gerhardt | [F03](#f03) |
 | Hermie Monterde | [L02](#l02) · [P19](#p19) |
@@ -1031,6 +1065,7 @@ Shourya Viren, OQP
 | Konrad Schmüdgen | [T09](#t09) |
 | Krystal Guo | [F07](#f07) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [G07](#g07) |
 | Kyle Luh | [T05](#t05) |
+| Lawrence Fialkow | [T12](#t12) |
 | Lean4Human | [P10](#p10) |
 | Leon Bergen | [C13](#c13) |
 | Leonardo Banchi | [T04](#t04) |
@@ -1051,7 +1086,8 @@ Shourya Viren, OQP
 | Peter Sin | [G06](#g06) · [G09](#g09) |
 | Philipp J. di Dio | [T09](#t09) |
 | Pransu Patel | [C03](#c03) |
-| Quantum4242 | [C12](#c12) · [P04](#p04) · [P05](#p05) · [P14](#p14) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [F12](#f12) |
+| Quantum4242 | [F12](#f12) · [C12](#c12) · [P04](#p04) · [P05](#p05) · [P14](#p14) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) |
+| R. A. Mena | [T11](#t11) |
 | Rajath Gadagkar | [P12](#p12) |
 | Raman Sanyal | [T08](#t08) |
 | Rohan Balani | [C07](#c07) · [C08](#c08) · [C11](#c11) |
@@ -1068,6 +1104,7 @@ Shourya Viren, OQP
 | vinnor | [P16](#p16) |
 | Vitor Marques | [F08](#f08) |
 | W. Carlson | [L07](#l07) |
+| W. G. Bridges | [T11](#t11) |
 | Wee Chong Aw | [C09](#c09) |
 | William Adamczak | [C13](#c13) · [G08](#g08) |
 | Xiwang Cao | [C02](#c02) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [G03](#g03) |

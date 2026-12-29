@@ -2,6 +2,8 @@
 
 [论文索引](../README.zh-CN.md) · [English](README.md) · [证据目录](evidence.zh-CN.md) · [结构化记录](claims.json)
 
+**[优先攻关问题与方法迁移](frontier.zh-CN.md) · [团队、归属与检索记录](sources.zh-CN.md)**
+
 2026-12-30 · 全球公开研究快照。按 [图族](evidence.zh-CN.md#图族)、[问题](evidence.zh-CN.md#问题)、[方法](evidence.zh-CN.md#方法)、[状态](evidence.zh-CN.md#结论状态)、[证据](evidence.zh-CN.md#证据)、[研究者](evidence.zh-CN.md#研究者账号与项目) 检索。每条记录保留原文与已定位的代码、审读或更正。
 
 ## 哪些问题值得继续
@@ -9,7 +11,7 @@
 | 优先问题 | 已知边界 | 下一步可判定的目标 |
 |---|---|---|
 | [Godsil–Zhan §12 Q3](evidence.zh-CN.md#g10) | [循环图已有分类稿](evidence.zh-CN.md#c10)，线性连接集有额外限制 | 在五元向量空间上证明瞬时混合迫使整谱，或给非整谱简单图反例 |
-| [Coutinho–Guo 3.3](evidence.zh-CN.md#f10) | [QWM-06](evidence.zh-CN.md#f12) 报告一般有限谱判据 | 独立外部审查；从判据推出结构分类 |
+| [Coutinho–Guo 3.3](evidence.zh-CN.md#f10) | [QWM-06](evidence.zh-CN.md#f12) 报告一般有限谱判据 | 独立审查并从判据推出结构分类，追踪所有混合时刻的相位阶数 |
 | [Coutinho–Guo 4.6](evidence.zh-CN.md#f11) | [QWM-06](evidence.zh-CN.md#f12) 报告均匀目标的有限精确可行性判定，[强正则图](evidence.zh-CN.md#g05)有低维矩方法，[带符号模型](evidence.zh-CN.md#l05)存在边界不可达 | 刻画普通简单图上近似随机平均何时可精确实现 |
 | [Cao–Zhu §6](evidence.zh-CN.md#c11) | 奇素数和素数平方可近似，偶环 n≥6 有误差下界 | 先判 C₂₇ 的近似瞬时混合，再推广到奇素数幂 |
 | [Viren §7](evidence.zh-CN.md#t07) | 存在性、点数、窗口是三个目标 | 区分自由时刻最小支持、指定网格和最短读出窗口 |
@@ -32,5 +34,7 @@
 ## 证据使用
 
 J 为期刊或会议，P 为预印本，R 为其他公开记录。X 表示有计算证据，L 表示报告了形式化，V 表示有外部审读或核查。各标记独立，不能据 L 推断整篇论文已认证，也不能据 V 推断期刊评审。原始来源的更正优先。未发现代码的条目标横线。
+
+F10 和 F11 的 J 对应原题出处。后续公开解答的证据见 [F12](evidence.zh-CN.md#f12)。[方法迁移页](frontier.zh-CN.md) 给出研究优先级及判断依据。目录按命题分项，同一论文可对应多条记录。
 
 本地图由 AI 辅助整理，只使用公开材料。更新时修改 [claims.json](claims.json)，运行 `python3 research-map/build.py` 同步两种语言的证据目录。

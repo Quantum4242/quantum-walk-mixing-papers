@@ -2,6 +2,8 @@
 
 [Paper index](../README.md) · [中文](README.zh-CN.md) · [Evidence register](evidence.md) · [Structured records](claims.json)
 
+**[Research priorities and transferable methods](frontier.md) · [Teams, attribution and search record](sources.md)**
+
 2026-12-30 · Global snapshot of public research. Browse by [family](evidence.md#families), [question](evidence.md#questions), [method](evidence.md#methods), [status](evidence.md#status), [evidence](evidence.md#evidence) or [researcher](evidence.md#authors-accounts-and-projects). Each entry links to sources and, where located, code, reviews or corrections.
 
 ## Research priorities
@@ -9,8 +11,8 @@
 | Problem | Boundary of current results | Target |
 |---|---|---|
 | [Godsil–Zhan §12 Q3](evidence.md#g10) | [Circulants have a reported classification](evidence.md#c10). Linear connections have additional restrictions. | Prove integrality for mixing Cayley graphs on vector spaces over the field of five elements, or find a nonintegral simple counterexample. |
-| [Coutinho–Guo 3.3](evidence.md#f10) | [QWM-06](evidence.md#f12) reports a general finite spectral criterion. | Independent assessment; derive useful structural classifications from the criterion. |
-| [Coutinho–Guo 4.6](evidence.md#f11) | [QWM-06](evidence.md#f12) reports a finite exact feasibility test for uniform targets; low-dimensional moments on [SRGs](evidence.md#g05). Unattainable boundary points in a [signed model](evidence.md#l05). | Characterize when approximate random-time uniformity on ordinary simple graphs lifts to exact sampling. |
+| [Coutinho–Guo 3.3](evidence.md#f10) | [QWM-06](evidence.md#f12) reports a general finite spectral criterion. | Seek independent assessment and derive useful structural classifications from the criterion. |
+| [Coutinho–Guo 4.6](evidence.md#f11) | [QWM-06](evidence.md#f12) reports a finite exact feasibility test for uniform targets. There are low-dimensional moments on [SRGs](evidence.md#g05). Unattainable boundary points in a [signed model](evidence.md#l05). | Characterize when approximate random-time uniformity on ordinary simple graphs lifts to exact sampling. |
 | [Cao–Zhu §6](evidence.md#c11) | Odd primes and their squares work approximately. Even cycles of order ≥6 have an error floor. | Decide approximate instantaneous mixing for C₂₇, then odd prime powers. |
 | [Viren §7](evidence.md#t07) | Feasibility, number of times and observation window differ. | Separate minimum free support, prescribed grids and earliest readout horizon. |
 
@@ -32,5 +34,7 @@ The fixed [Cesàro limit](evidence.md#f06) is uniform only on K₂ among simple 
 ## Reading the evidence
 
 J denotes a journal or proceedings, P a preprint and R another public record. X tracks computational evidence, L reported formalization and V external reading or checks. The tags are independent. A formal theorem can cover only part of a paper. External reading need not entail peer review. Original corrections govern. A dash indicates no matching code located.
+
+J on F10 and F11 refers to the original questions. See [F12](evidence.md#f12) for evidence about the proposed answers. The [priorities page](frontier.md) explains the ranking. Entries track claims, so several can cite one paper.
 
 AI-assisted synthesis of public sources. Edit [claims.json](claims.json) and run `python3 research-map/build.py` to refresh both registers.

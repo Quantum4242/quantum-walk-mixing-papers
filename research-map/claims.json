@@ -301,7 +301,8 @@
     "zh": "从特征值与特征空间消去全局瞬时混合中的未知时间。QWM-06（F12）报告任意代数厄米输入（含简单图）的有限判据，独立外部审查尚待完成。",
     "sources": [
       "https://doi.org/10.1515/spma-2024-0025",
-      "https://arxiv.org/abs/2404.02236"
+      "https://arxiv.org/abs/2404.02236",
+      "https://arxiv.org/pdf/2404.02236#page=11"
     ],
     "code": [],
     "review": [
@@ -331,13 +332,60 @@
     ],
     "locator": "Selected open problems · 4.6",
     "en": "Develop a spectral theory of the expected mixing matrix for arbitrary random times. Feasibility of J/n is one target inside this wider program. QWM-06 (F12) reports a finite exact feasibility test for this target; the broader spectral theory remains open.",
-    "zh": "为任意随机读出时刻的平均混合矩阵建立谱理论。判断 J/n 是否可达只是其中一问。 QWM-06（F12）报告该目标的有限精确可行性判据，更广泛的谱理论仍开放。",
+    "zh": "为任意随机读出时刻的平均混合矩阵建立谱理论。判断 J/n 是否可达只是其中一问。QWM-06（F12）报告该目标的有限精确可行性判据，更广泛的谱理论仍开放。",
     "sources": [
       "https://doi.org/10.1515/spma-2024-0025",
-      "https://arxiv.org/abs/2404.02236"
+      "https://arxiv.org/abs/2404.02236",
+      "https://arxiv.org/pdf/2404.02236#page=13"
     ],
     "code": [],
     "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F12",
+    "year": 2026,
+    "family": "basics",
+    "topics": [
+      "I",
+      "R",
+      "D",
+      "S"
+    ],
+    "methods": [
+      "spectral",
+      "arithmetic",
+      "convex",
+      "algebra",
+      "moments"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "X",
+      "L"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-06 · v1.0.0",
+    "en": "Finite time-independent spectral decisions for global instantaneous uniform mixing (Coutinho–Guo 3.3) and exact Borel-law random-time uniform mixing (a specific target in 4.6). The release reports compilation and individual replay of 80 local modules, 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review. The new paper credits the continuous Skolem factor methods and core-variety theory; it does not claim a complete solver or resolve all of 4.6.",
+    "zh": "全局瞬时均匀混合（Coutinho–Guo 3.3）及精确 Borel 随机时间均匀混合（4.6 的特定均匀存在性问题）的有限无时间谱判据。按发布记录，80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。文中注明连续 Skolem 因子方法和核心簇的来源，不声称通用求解器或完整解决 4.6。",
+    "sources": [
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf",
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf",
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0",
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/paper-en.tex"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/tree/v1.0.0/reproduction/src",
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedQuantumSchanuel.lean",
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedUAM.lean"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md",
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/PRIOR-ART-REVIEW.md"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -499,7 +547,8 @@
     ],
     "review": [
       "https://github.com/jpbruneton/open_quantum_problems/issues/136",
-      "https://openquantumproblems.com/p/A36"
+      "https://openquantumproblems.com/p/A36",
+      "https://arxiv.org/html/2612.36095v2"
     ],
     "checked": "2026-12-30"
   },
@@ -535,7 +584,7 @@
     ],
     "review": [
       "https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/bf09b7debf47240a994ae2f0570c60ebb5cff1d6",
-      "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/quant-ph.0209106/CycleMixing.lean"
+      "https://github.com/google-deepmind/formal-conjectures/blob/6f1a546a1c6d101b387616616e3bec45d0618196/FormalConjectures/Arxiv/quant-ph.0209106/CycleMixing.lean"
     ],
     "checked": "2026-12-30"
   },
@@ -773,7 +822,8 @@
     "en": "Equal gaps with incompatible forced cosine moments refute the all-paths question. This example is subsumed by P02.",
     "zh": "同一能隙被迫取两个不同余弦矩，否定所有路径均可混合的设想。P02 包含这一反例。",
     "sources": [
-      "https://arxiv.org/abs/2607.25490"
+      "https://arxiv.org/abs/2607.25490",
+      "https://arxiv.org/abs/2609.14463"
     ],
     "code": [],
     "review": [],
@@ -1441,12 +1491,13 @@
     "credit": [
       "Xiwang Cao"
     ],
-    "locator": "1911.07495 · integral abelian Cayley graphs · v9",
+    "locator": "1911.07495 · integral abelian Cayley graphs · v9 · §4.2.3 Theorem 5",
     "en": "Test Fourier flatness by differences of character phases. A bent connection indicator gives cubelike examples. The alphabet restriction to 2,3,4 concerns the paper’s linear abelian class.",
     "zh": "以特征标相位差检验傅里叶平坦性。弯曲函数作连接集指示函数产生类立方图例子。字母表仅限 2、3、4 的限制针对文中线性阿贝尔图类。",
     "sources": [
       "https://arxiv.org/abs/1911.07495",
-      "https://arxiv.org/abs/1911.07495v9"
+      "https://arxiv.org/abs/1911.07495v9",
+      "https://arxiv.org/html/1911.07495v9"
     ],
     "code": [],
     "review": [],
@@ -1475,8 +1526,8 @@
       "Musung Kang"
     ],
     "locator": "EJC P3.22 · arXiv version Thm 5.1 and Lemma 5.2",
-    "en": "Kang challenges the sign and parity conditions in the SRG classification. The halved 5-cube and parameters (36,14,4,6) give opposite tests. See the audit for direct calculations.",
-    "zh": "Kang 指出强正则图分类的符号和奇偶条件有误。半 5 立方体与 (36,14,4,6) 分别给出正反检验，核查页有直接计算。",
+    "en": "Kang challenges the sign and parity conditions in the SRG classification. The halved 5-cube and parameters (36,14,4,6) give opposite tests. See the correction in G05.",
+    "zh": "Kang 指出强正则图分类的符号和奇偶条件有误。半 5 立方体与 (36,14,4,6) 分别给出正反检验，详见 G05 对原文的更正。",
     "sources": [
       "https://arxiv.org/abs/1301.5889",
       "https://doi.org/10.37236/4745",
@@ -1786,7 +1837,7 @@
     "credit": [
       "Hermie Monterde"
     ],
-    "locator": "Local ε-uniform mixing in continuous quantum walks",
+    "locator": "Local ε-uniform mixing · twin obstruction",
     "en": "Eigenvector inequalities and twin obstructions work locally. In the stated adjacency, Laplacian and signless Laplacian settings a vertex with a twin cannot mix even approximately for n≥5.",
     "zh": "通过本征向量不等式与孪生点排除局部近似混合。在文中的邻接、拉普拉斯及无符号拉普拉斯模型中，n≥5 时有孪生点的顶点无法任意逼近均匀。",
     "sources": [
@@ -2009,7 +2060,7 @@
   },
   {
     "id": "T01",
-    "year": 2005,
+    "year": 2006,
     "family": "tools",
     "topics": [
       "R",
@@ -2020,7 +2071,7 @@
     ],
     "status": "settled",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "Christian Bayer",
@@ -2030,6 +2081,7 @@
     "en": "Integrable finite-dimensional observables have an exact positive finite quadrature using actual domain points. Append the constant 1. Affine dimension D gives ≤D+1 atoms, with no optimality implication.",
     "zh": "有限维可积观测量存在取实际定义域点的精确正求积。附加常数 1 后，仿射维数 D 给出至多 D+1 个原子，未断言最优。",
     "sources": [
+      "https://doi.org/10.1090/S0002-9939-06-08249-9",
       "https://arxiv.org/abs/math/0502473",
       "https://people.math.ethz.ch/~jteichma/tchakaloff120405.pdf"
     ],
@@ -2059,8 +2111,8 @@
       "Andrew V. Sutherland"
     ],
     "locator": "Complex Schanuel · December release and verification",
-    "en": "A transcendence-degree lower bound underlies C05–C08, C10 and L03. Sutherland reports individual challenges passing. One supplementary single-process whole-build kernel replay exhausted memory. Scope and port verification must be checked separately.",
-    "zh": "复 Schanuel 超越次数下界用于 C05–C08、C10、L03。Sutherland 报告逐题检查通过，一次额外的全构建单进程内核重放耗尽内存。陈述匹配及各移植版本须分别核验。",
+    "en": "A transcendence-degree lower bound underlies C05–C08, C10, L03 and F12. Sutherland reports individual challenges passing. One supplementary single-process whole-build kernel replay exhausted memory. Scope and port verification must be checked separately.",
+    "zh": "复 Schanuel 超越次数下界用于 C05–C08、C10、L03、F12。Sutherland 报告逐题检查通过，一次额外的全构建单进程内核重放耗尽内存。陈述匹配及各移植版本须分别核验。",
     "sources": [
       "https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026"
     ],
@@ -2074,7 +2126,7 @@
   },
   {
     "id": "T03",
-    "year": 2015,
+    "year": 2016,
     "family": "tools",
     "topics": [
       "I",
@@ -2086,7 +2138,7 @@
     ],
     "status": "partial",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "Ventsislav Chonev",
@@ -2097,6 +2149,7 @@
     "en": "Continuous zero detection. The cited work gives a bounded-interval algorithm conditional on Schanuel and reductions in restricted frequency regimes. Its hypotheses and interval matter. Discrete recurrence results do not by themselves decide IUM.",
     "zh": "连续零点检测。该文在 Schanuel 条件下处理有界区间，并给出特定频率情形的归约。须保留区间与频率假设。离散递推零点结论本身不能判定瞬时混合。",
     "sources": [
+      "https://doi.org/10.4230/LIPIcs.ICALP.2016.100",
       "https://arxiv.org/abs/1506.00695"
     ],
     "code": [],
@@ -2149,7 +2202,7 @@
     ],
     "status": "partial",
     "evidence": [
-      "P"
+      "J"
     ],
     "credit": [
       "Shantanav Chakraborty",
@@ -2160,6 +2213,7 @@
     "en": "Random graph gap estimates govern convergence towards a limiting distribution. A bound on that mixing time does not supply a law with exact target J/n.",
     "zh": "随机图的谱隙估计控制趋向极限分布的时间。此类混合时间界无法直接给出以 J/n 为精确目标的采样律。",
     "sources": [
+      "https://doi.org/10.1103/PhysRevLett.124.050501",
       "https://arxiv.org/abs/2001.06305"
     ],
     "code": [],
@@ -2377,10 +2431,11 @@
       "Chris Godsil",
       "Hanmeng Zhan"
     ],
-    "locator": "Uniform Mixing on Cayley Graphs · arXiv §12 Q2–3",
+    "locator": "Uniform Mixing on Cayley Graphs · arXiv §12 Q2–3 · pp. 30–31",
     "en": "Do mixing Cayley graphs on (Z/q)ᵈ have integral spectrum? The authors single out q=5. The cyclic case C10 and the linear restriction G03 leave non-linear connections in higher rank to investigate.",
     "zh": "在 (Z/q)ᵈ 上，瞬时混合是否迫使 Cayley 图谱为整数？原文点名 q=5。C10 的循环群和 G03 的线性连接集限制尚未覆盖高秩非线性情形。",
     "sources": [
+      "https://arxiv.org/pdf/1504.00721#page=30",
       "https://arxiv.org/pdf/1504.00721#page=31",
       "https://doi.org/10.37236/6855",
       "https://arxiv.org/html/2612.38598v1"
@@ -2625,45 +2680,94 @@
     "checked": "2026-12-30"
   },
   {
-    "id": "F12",
-    "year": 2026,
-    "family": "basics",
+    "id": "T11",
+    "year": 1982,
+    "family": "tools",
     "topics": [
       "I",
+      "D"
+    ],
+    "methods": [
+      "representation",
+      "arithmetic"
+    ],
+    "status": "settled",
+    "evidence": [
+      "J"
+    ],
+    "credit": [
+      "W. G. Bridges",
+      "R. A. Mena"
+    ],
+    "locator": "Rational G-matrices with rational eigenvalues · JCTA 32",
+    "en": "For abelian Cayley graphs the integral spectra correspond to connection sets in the Boolean algebra generated by subgroups. In an elementary abelian group this means unions of punctured lines. The extra link supplies a character proof.",
+    "zh": "阿贝尔 Cayley 图整谱等价于连接集属于子群生成的布尔代数。初等阿贝尔群上等价于若干去零直线之并。另附特征标证明。",
+    "sources": [
+      "https://www.sciencedirect.com/science/article/pii/0097316582900267",
+      "https://www.sfu.ca/~mdevos/notes/misc/int_cayley.pdf"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G13",
+    "year": 2011,
+    "family": "groups",
+    "topics": [
+      "I",
+      "D"
+    ],
+    "methods": [
+      "algebra"
+    ],
+    "status": "partial",
+    "evidence": [
+      "P"
+    ],
+    "credit": [
+      "Ada Chan"
+    ],
+    "locator": "Complex Hadamard Matrices and Strongly Regular Graphs",
+    "en": "Classifies parameter families supporting complex Hadamard matrices in the adjacency algebra. Dynamical attainability of a phase pattern places extra constraints. Compare G04 and G05.",
+    "zh": "分类邻接代数可含复 Hadamard 矩阵的参数族。动力学还须满足相位可达条件，参见 G04、G05。",
+    "sources": [
+      "https://arxiv.org/abs/1102.5601"
+    ],
+    "code": [],
+    "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "T12",
+    "year": 2020,
+    "family": "tools",
+    "topics": [
       "R",
       "D",
       "S"
     ],
     "methods": [
-      "spectral",
-      "arithmetic",
-      "convex",
-      "algebra",
-      "moments"
+      "moments",
+      "convex"
     ],
-    "status": "claimed",
+    "status": "settled",
     "evidence": [
-      "R",
-      "X",
-      "L"
+      "J"
     ],
     "credit": [
-      "Quantum4242"
+      "Grigoriy Blekherman",
+      "Lawrence Fialkow"
     ],
-    "locator": "QWM-06 · v1.0.0",
-    "en": "Finite time-independent spectral decisions for global instantaneous uniform mixing (Coutinho–Guo 3.3) and exact Borel-law random-time uniform mixing (a specific target in 4.6). 80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review. The new paper credits the continuous Skolem factor methods and core-variety theory; it does not claim a complete solver or resolve all of 4.6.",
-    "zh": "全局瞬时均匀混合（Coutinho–Guo 3.3）及精确 Borel 随机时间均匀混合（4.6 的特定均匀存在性问题）的有限无时间谱判据。80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。 文中注明连续 Skolem 因子方法和核心簇的来源，不声称通用求解器或完整解决4.6。",
+    "locator": "The Core Variety and Representing Measures in the Truncated Moment Problem · J. Operator Theory 84",
+    "en": "The core variety characterizes existence of representing measures for a finite-dimensional function space under the stated positivity hypotheses. Iterated zeros constrain the support. For a walk, distinguishing the restricted real-time orbit from its closure is a separate step in F12.",
+    "zh": "在文中正性假设下，有限维函数空间上线性泛函能否由测度表示，可由核心簇刻画。逐层取零集缩小支撑。在量子行走中，F12 还要区分受限真实时间轨道及其闭包。",
     "sources": [
-      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf",
-      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf",
-      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0"
+      "https://doi.org/10.7900/jot.2019mar15.2239",
+      "https://arxiv.org/abs/1804.04276"
     ],
-    "code": [
-      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/tree/v1.0.0/reproduction/src"
-    ],
-    "review": [
-      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md"
-    ],
+    "code": [],
+    "review": [],
     "checked": "2026-12-30"
   }
 ]

@@ -2,7 +2,7 @@
 
 [Map](README.md) · [中文](evidence.zh-CN.md) · [JSON](claims.json)
 
-2026-12-30 · 81 records. Multiple records can concern one claim. A dash means no matching code was located.
+2026-12-30 · 84 records. Multiple records can concern one claim. A dash means no matching code was located.
 
 Publication, formalization and external reading are independent attributes. See each entry for the scope of a check.
 
@@ -13,35 +13,35 @@ Publication, formalization and external reading are independent attributes. See 
 | Foundations | [F01](#f01) · [F02](#f02) · [F03](#f03) · [F04](#f04) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [F12](#f12) |
 | Cycles and circulants | [C01](#c01) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [C12](#c12) · [C13](#c13) · [C14](#c14) |
 | Paths and spin chains | [P01](#p01) · [P02](#p02) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [P19](#p19) |
-| Cayley graphs and schemes | [G01](#g01) · [G02](#g02) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [G06](#g06) · [G07](#g07) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [G12](#g12) |
+| Cayley graphs and schemes | [G01](#g01) · [G02](#g02) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [G06](#g06) · [G07](#g07) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [G13](#g13) |
 | Products and grids | [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [X05](#x05) |
 | Local and weighted models | [L01](#l01) · [L02](#l02) · [L03](#l03) · [L04](#l04) · [L05](#l05) · [L06](#l06) · [L07](#l07) · [L08](#l08) · [L09](#l09) |
-| Transferable methods and resources | [T01](#t01) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) |
+| Transferable methods and resources | [T01](#t01) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T11](#t11) · [T12](#t12) |
 
 ## Questions
 
 | Questions | ID |
 |---|---|
-| I · Instantaneous | [F01](#f01) · [F02](#f02) · [F03](#f03) · [F05](#f05) · [F09](#f09) · [F10](#f10) · [C01](#c01) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [G01](#g01) · [G02](#g02) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L03](#l03) · [L04](#l04) · [L05](#l05) · [P19](#p19) · [L07](#l07) · [T02](#t02) · [T03](#t03) · [C13](#c13) · [C14](#c14) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [L08](#l08) · [F12](#f12) |
-| R · Random time | [F08](#f08) · [F11](#f11) · [C12](#c12) · [P01](#p01) · [P02](#p02) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P09](#p09) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L05](#l05) · [T01](#t01) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [F12](#f12) |
+| I · Instantaneous | [F01](#f01) · [F02](#f02) · [F03](#f03) · [F05](#f05) · [F09](#f09) · [F10](#f10) · [F12](#f12) · [C01](#c01) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [G01](#g01) · [G02](#g02) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L03](#l03) · [L04](#l04) · [L05](#l05) · [P19](#p19) · [L07](#l07) · [T02](#t02) · [T03](#t03) · [C13](#c13) · [C14](#c14) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [L08](#l08) · [T11](#t11) · [G13](#g13) |
+| R · Random time | [F08](#f08) · [F11](#f11) · [F12](#f12) · [C12](#c12) · [P01](#p01) · [P02](#p02) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P09](#p09) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L05](#l05) · [T01](#t01) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T12](#t12) |
 | E · Approximate | [F04](#f04) · [C01](#c01) · [C02](#c02) · [C07](#c07) · [C11](#c11) · [X05](#x05) · [L02](#l02) · [L05](#l05) · [L06](#l06) · [P19](#p19) · [T04](#t04) · [C14](#c14) · [L09](#l09) |
 | C · Cesàro | [F03](#f03) · [F06](#f06) · [F07](#f07) · [L04](#l04) · [T05](#t05) · [T06](#t06) · [C13](#c13) · [G08](#g08) |
-| S · Resources | [F04](#f04) · [F08](#f08) · [C12](#c12) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X02](#x02) · [X03](#x03) · [L05](#l05) · [T01](#t01) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [G11](#g11) · [L09](#l09) · [T08](#t08) · [T09](#t09) · [F12](#f12) |
-| D · Spectral tests | [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [C05](#c05) · [C06](#c06) · [C08](#c08) · [C10](#c10) · [P02](#p02) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [G03](#g03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [T07](#t07) · [G10](#g10) · [G11](#g11) · [L08](#l08) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [F12](#f12) |
+| S · Resources | [F04](#f04) · [F08](#f08) · [F12](#f12) · [C12](#c12) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X02](#x02) · [X03](#x03) · [L05](#l05) · [T01](#t01) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [G11](#g11) · [L09](#l09) · [T08](#t08) · [T09](#t09) · [T12](#t12) |
+| D · Spectral tests | [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [F12](#f12) · [C05](#c05) · [C06](#c06) · [C08](#c08) · [C10](#c10) · [P02](#p02) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [G03](#g03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [T07](#t07) · [G10](#g10) · [G11](#g11) · [L08](#l08) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T11](#t11) · [G13](#g13) · [T12](#t12) |
 | L · Local | [L01](#l01) · [L02](#l02) · [L03](#l03) · [L04](#l04) · [L07](#l07) · [L09](#l09) |
 
 ## Methods
 
 | Methods | ID |
 |---|---|
-| Projectors | [F02](#f02) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F10](#f10) · [F11](#f11) · [G07](#g07) · [L01](#l01) · [L02](#l02) · [L03](#l03) · [P19](#p19) · [L07](#l07) · [T05](#t05) · [T06](#t06) · [G12](#g12) · [F12](#f12) |
+| Projectors | [F02](#f02) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F10](#f10) · [F11](#f11) · [F12](#f12) · [G07](#g07) · [L01](#l01) · [L02](#l02) · [L03](#l03) · [P19](#p19) · [L07](#l07) · [T05](#t05) · [T06](#t06) · [G12](#g12) |
 | Tensor products | [F01](#f01) · [F02](#f02) · [F05](#f05) · [G01](#g01) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [X05](#x05) · [G12](#g12) |
 | Fourier characters | [F05](#f05) · [C01](#c01) · [C02](#c02) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [C12](#c12) · [P03](#p03) · [P07](#p07) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G01](#g01) · [G02](#g02) · [G03](#g03) · [X02](#x02) · [L04](#l04) · [T04](#t04) · [C13](#c13) · [G09](#g09) · [G10](#g10) · [L08](#l08) |
-| Arithmetic and transcendence | [F09](#f09) · [F10](#f10) · [C01](#c01) · [C02](#c02) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [P01](#p01) · [P02](#p02) · [P11](#p11) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [G04](#g04) · [X04](#x04) · [L03](#l03) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [C14](#c14) · [G10](#g10) · [G11](#g11) · [F12](#f12) |
-| Moment constraints | [F08](#f08) · [F11](#f11) · [C12](#c12) · [P01](#p01) · [P02](#p02) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P10](#p10) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X03](#x03) · [L05](#l05) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [F12](#f12) |
-| Convex geometry | [C12](#c12) · [P02](#p02) · [P03](#p03) · [P05](#p05) · [P09](#p09) · [P12](#p12) · [P14](#p14) · [P17](#p17) · [G05](#g05) · [X02](#x02) · [L05](#l05) · [T01](#t01) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [F12](#f12) |
-| Polynomial and matrix methods | [C03](#c03) · [C04](#c04) · [C09](#c09) · [C11](#c11) · [G02](#g02) · [G04](#g04) · [G06](#g06) · [G07](#g07) · [L03](#l03) · [L06](#l06) · [T03](#t03) · [C14](#c14) · [L08](#l08) · [T10](#t10) · [F12](#f12) |
-| Group representations | [F03](#f03) · [G06](#g06) · [G08](#g08) · [G09](#g09) |
+| Arithmetic and transcendence | [F09](#f09) · [F10](#f10) · [F12](#f12) · [C01](#c01) · [C02](#c02) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [P01](#p01) · [P02](#p02) · [P11](#p11) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [G04](#g04) · [X04](#x04) · [L03](#l03) · [T02](#t02) · [T03](#t03) · [T04](#t04) · [C14](#c14) · [G10](#g10) · [G11](#g11) · [T11](#t11) |
+| Moment constraints | [F08](#f08) · [F11](#f11) · [F12](#f12) · [C12](#c12) · [P01](#p01) · [P02](#p02) · [P06](#p06) · [P07](#p07) · [P08](#p08) · [P10](#p10) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X03](#x03) · [L05](#l05) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T12](#t12) |
+| Convex geometry | [F12](#f12) · [C12](#c12) · [P02](#p02) · [P03](#p03) · [P05](#p05) · [P09](#p09) · [P12](#p12) · [P14](#p14) · [P17](#p17) · [G05](#g05) · [X02](#x02) · [L05](#l05) · [T01](#t01) · [T07](#t07) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T12](#t12) |
+| Polynomial and matrix methods | [F12](#f12) · [C03](#c03) · [C04](#c04) · [C09](#c09) · [C11](#c11) · [G02](#g02) · [G04](#g04) · [G06](#g06) · [G07](#g07) · [L03](#l03) · [L06](#l06) · [T03](#t03) · [C14](#c14) · [L08](#l08) · [T10](#t10) · [G13](#g13) |
+| Group representations | [F03](#f03) · [G06](#g06) · [G08](#g08) · [G09](#g09) · [T11](#t11) |
 | Interval certificates | [P04](#p04) · [P05](#p05) · [P06](#p06) · [P08](#p08) · [P09](#p09) |
 | Measurement protocols | [F04](#f04) · [X05](#x05) · [L04](#l04) · [L07](#l07) · [T05](#t05) · [T06](#t06) · [L09](#l09) |
 
@@ -49,10 +49,10 @@ Publication, formalization and external reading are independent attributes. See 
 
 | Status | ID |
 |---|---|
-| Established | [F01](#f01) · [F02](#f02) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [C01](#c01) · [G01](#g01) · [G02](#g02) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L07](#l07) · [T01](#t01) · [C14](#c14) · [T08](#t08) · [T09](#t09) · [T10](#t10) |
-| Reported solution | [F10](#f10) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [C12](#c12) · [P01](#p01) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P07](#p07) · [P08](#p08) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [P19](#p19) · [T02](#t02) · [G09](#g09) · [L08](#l08) · [F12](#f12) |
+| Established | [F01](#f01) · [F02](#f02) · [F05](#f05) · [F06](#f06) · [F07](#f07) · [C01](#c01) · [G01](#g01) · [G02](#g02) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L07](#l07) · [T01](#t01) · [C14](#c14) · [T08](#t08) · [T09](#t09) · [T10](#t10) · [T11](#t11) · [T12](#t12) |
+| Reported solution | [F10](#f10) · [F12](#f12) · [C02](#c02) · [C03](#c03) · [C04](#c04) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C09](#c09) · [C10](#c10) · [C12](#c12) · [P01](#p01) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P07](#p07) · [P08](#p08) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [G05](#g05) · [X01](#x01) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [P19](#p19) · [T02](#t02) · [G09](#g09) · [L08](#l08) |
 | Conditional | [C05](#c05) |
-| Partial or scoped | [F03](#f03) · [F04](#f04) · [F08](#f08) · [F11](#f11) · [P02](#p02) · [P06](#p06) · [P09](#p09) · [G03](#g03) · [X05](#x05) · [L02](#l02) · [L04](#l04) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [C13](#c13) · [G08](#g08) · [G10](#g10) · [G11](#g11) |
+| Partial or scoped | [F03](#f03) · [F04](#f04) · [F08](#f08) · [F11](#f11) · [P02](#p02) · [P06](#p06) · [P09](#p09) · [G03](#g03) · [X05](#x05) · [L02](#l02) · [L04](#l04) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [C13](#c13) · [G08](#g08) · [G10](#g10) · [G11](#g11) · [G13](#g13) |
 | Correction or dispute | [G04](#g04) · [L06](#l06) |
 | Open in scope | [F09](#f09) · [C11](#c11) · [P10](#p10) · [T07](#t07) · [G12](#g12) · [L09](#l09) |
 
@@ -60,11 +60,11 @@ Publication, formalization and external reading are independent attributes. See 
 
 | Evidence | ID |
 |---|---|
-| J · Journal or proceedings | [F01](#f01) · [F02](#f02) · [F04](#f04) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [C01](#c01) · [G01](#g01) · [G02](#g02) · [G04](#g04) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L07](#l07) · [C14](#c14) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [T09](#t09) · [T10](#t10) |
-| P · Preprint | [F03](#f03) · [F05](#f05) · [C02](#c02) · [C03](#c03) · [C06](#c06) · [C07](#c07) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [P01](#p01) · [P02](#p02) · [P06](#p06) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [X01](#x01) · [X05](#x05) · [L02](#l02) · [L04](#l04) · [P19](#p19) · [T01](#t01) · [T03](#t03) · [T04](#t04) · [T05](#t05) · [T06](#t06) · [T07](#t07) · [C13](#c13) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [L09](#l09) · [T08](#t08) |
-| R · Other public record | [C04](#c04) · [C05](#c05) · [C08](#c08) · [C12](#c12) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [C14](#c14) · [L08](#l08) · [F12](#f12) |
-| X · Computational evidence | [P04](#p04) · [P05](#p05) · [P06](#p06) · [P08](#p08) · [P09](#p09) · [P16](#p16) · [F12](#f12) |
-| L · Formal proof reported | [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C12](#c12) · [P07](#p07) · [P10](#p10) · [P11](#p11) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P17](#p17) · [P18](#p18) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [L08](#l08) · [F12](#f12) |
+| J · Journal or proceedings | [F01](#f01) · [F02](#f02) · [F04](#f04) · [F06](#f06) · [F07](#f07) · [F08](#f08) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [C01](#c01) · [G01](#g01) · [G02](#g02) · [G04](#g04) · [G06](#g06) · [G07](#g07) · [L01](#l01) · [L07](#l07) · [T01](#t01) · [T03](#t03) · [T05](#t05) · [C14](#c14) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [T09](#t09) · [T10](#t10) · [T11](#t11) · [T12](#t12) |
+| P · Preprint | [F03](#f03) · [F05](#f05) · [C02](#c02) · [C03](#c03) · [C06](#c06) · [C07](#c07) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [P01](#p01) · [P02](#p02) · [P06](#p06) · [G03](#g03) · [G04](#g04) · [G05](#g05) · [X01](#x01) · [X05](#x05) · [L02](#l02) · [L04](#l04) · [P19](#p19) · [T04](#t04) · [T06](#t06) · [T07](#t07) · [C13](#c13) · [G08](#g08) · [G09](#g09) · [G10](#g10) · [G11](#g11) · [L09](#l09) · [T08](#t08) · [G13](#g13) |
+| R · Other public record | [F12](#f12) · [C04](#c04) · [C05](#c05) · [C08](#c08) · [C12](#c12) · [P03](#p03) · [P04](#p04) · [P05](#p05) · [P07](#p07) · [P08](#p08) · [P09](#p09) · [P10](#p10) · [P11](#p11) · [P12](#p12) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [P18](#p18) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [C14](#c14) · [L08](#l08) |
+| X · Computational evidence | [F12](#f12) · [P04](#p04) · [P05](#p05) · [P06](#p06) · [P08](#p08) · [P09](#p09) · [P16](#p16) |
+| L · Formal proof reported | [F12](#f12) · [C04](#c04) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [C12](#c12) · [P07](#p07) · [P10](#p10) · [P11](#p11) · [P13](#p13) · [P14](#p14) · [P15](#p15) · [P17](#p17) · [P18](#p18) · [X02](#x02) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [T02](#t02) · [L08](#l08) |
 | V · External check or reading | [C04](#c04) · [C05](#c05) · [C07](#c07) · [C08](#c08) · [C11](#c11) · [C12](#c12) · [P07](#p07) · [P11](#p11) · [P14](#p14) · [P15](#p15) · [P16](#p16) · [P17](#p17) · [T02](#t02) · [T07](#t07) |
 
 ## Foundations
@@ -177,7 +177,7 @@ Gabriel Coutinho, Krystal Guo
 
 Seek time-independent spectral conditions for global IUM. QWM-06 (F12) reports a finite criterion for arbitrary algebraic Hermitian inputs, including simple graphs; independent assessment remains outstanding.
 
-[Source 1 · spma-2024-0025](https://doi.org/10.1515/spma-2024-0025) · [Source 2 · 2404.02236](https://arxiv.org/abs/2404.02236) · Code — · [Review 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0)
+[Source 1 · spma-2024-0025](https://doi.org/10.1515/spma-2024-0025) · [Source 2 · 2404.02236](https://arxiv.org/abs/2404.02236) · [Source 3 · 2404.02236#page=11](https://arxiv.org/pdf/2404.02236#page=11) · Code — · [Review 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0)
 
 ### F11
 
@@ -188,7 +188,7 @@ Gabriel Coutinho, Krystal Guo
 
 Develop a spectral theory of the expected mixing matrix for arbitrary random times. Feasibility of J/n is one target inside this wider program. QWM-06 (F12) reports a finite exact feasibility test for this target; the broader spectral theory remains open.
 
-[Source 1 · spma-2024-0025](https://doi.org/10.1515/spma-2024-0025) · [Source 2 · 2404.02236](https://arxiv.org/abs/2404.02236) · Code —
+[Source 1 · spma-2024-0025](https://doi.org/10.1515/spma-2024-0025) · [Source 2 · 2404.02236](https://arxiv.org/abs/2404.02236) · [Source 3 · 2404.02236#page=13](https://arxiv.org/pdf/2404.02236#page=13) · Code —
 
 ### F12
 
@@ -197,9 +197,9 @@ Quantum4242
 
 **Reported solution** · R+X+L · Projectors, Arithmetic and transcendence, Convex geometry, Polynomial and matrix methods, Moment constraints
 
-Finite time-independent spectral decisions for global instantaneous uniform mixing (Coutinho–Guo 3.3) and exact Borel-law random-time uniform mixing (a specific target in 4.6). 80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review. The new paper credits the continuous Skolem factor methods and core-variety theory; it does not claim a complete solver or resolve all of 4.6.
+Finite time-independent spectral decisions for global instantaneous uniform mixing (Coutinho–Guo 3.3) and exact Borel-law random-time uniform mixing (a specific target in 4.6). The release reports compilation and individual replay of 80 local modules, 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review. The new paper credits the continuous Skolem factor methods and core-variety theory; it does not claim a complete solver or resolve all of 4.6.
 
-[Source 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [Source 2 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [Source 3 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [Code 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/tree/v1.0.0/reproduction/src) · [Review 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md)
+[Source 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [Source 2 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [Source 3 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [Source 4 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/paper-en.tex) · [Code 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/tree/v1.0.0/reproduction/src) · [Code 2 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedQuantumSchanuel.lean) · [Code 3 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/src/IntegratedUAM.lean) · [Review 1 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md) · [Review 2 · github](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/PRIOR-ART-REVIEW.md)
 
 ## Cycles and circulants
 
@@ -278,7 +278,7 @@ Zhaoting Ye
 
 All-cycle exclusion for n≥5. Even case unconditional, odd case takes Schanuel as a hypothesis. The common-factor reduction uses support extrema. See T02 and C08 for dependency closure.
 
-[Source 1 · zenodo.25264940](https://doi.org/10.5281/zenodo.25264940) · [Source 2 · zenodo.25246709](https://doi.org/10.5281/zenodo.25246709) · [Code 1 · github](https://github.com/LingyeNBird/cycle-quantum-walk-uniform-mixing) · [Review 1 · github](https://github.com/jpbruneton/open_quantum_problems/issues/136) · [Review 2 · openquantumproblems](https://openquantumproblems.com/p/A36)
+[Source 1 · zenodo.25264940](https://doi.org/10.5281/zenodo.25264940) · [Source 2 · zenodo.25246709](https://doi.org/10.5281/zenodo.25246709) · [Code 1 · github](https://github.com/LingyeNBird/cycle-quantum-walk-uniform-mixing) · [Review 1 · github](https://github.com/jpbruneton/open_quantum_problems/issues/136) · [Review 2 · openquantumproblems](https://openquantumproblems.com/p/A36) · [Review 3 · 2612.36095v2](https://arxiv.org/html/2612.36095v2)
 
 ### C06
 
@@ -289,7 +289,7 @@ Our Goldbach, zhilizeng6648
 
 The linked theorem excludes every n≥5 from vertex 0 under A/2. Fourier diagonalization, a Newton polytope obstruction and an imported Schanuel result. Same target as C05, with a different dependency record.
 
-[Source 1 · 2612.38135v2](https://arxiv.org/abs/2612.38135v2) · [Code 1 · github](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bf09b7debf47240a994ae2f0570c60ebb5cff1d6/lean/Conjectures/ArxivProblems/CycleNoMixing.lean) · [Review 1 · github](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/bf09b7debf47240a994ae2f0570c60ebb5cff1d6) · [Review 2 · github](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/quant-ph.0209106/CycleMixing.lean)
+[Source 1 · 2612.38135v2](https://arxiv.org/abs/2612.38135v2) · [Code 1 · github](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bf09b7debf47240a994ae2f0570c60ebb5cff1d6/lean/Conjectures/ArxivProblems/CycleNoMixing.lean) · [Review 1 · github](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/bf09b7debf47240a994ae2f0570c60ebb5cff1d6) · [Review 2 · github](https://github.com/google-deepmind/formal-conjectures/blob/6f1a546a1c6d101b387616616e3bec45d0618196/FormalConjectures/Arxiv/quant-ph.0209106/CycleMixing.lean)
 
 ### C07
 
@@ -368,7 +368,7 @@ Musung Kang
 
 Equal gaps with incompatible forced cosine moments refute the all-paths question. This example is subsumed by P02.
 
-[Source 1 · 2607.25490](https://arxiv.org/abs/2607.25490) · Code —
+[Source 1 · 2607.25490](https://arxiv.org/abs/2607.25490) · [Source 2 · 2609.14463](https://arxiv.org/abs/2609.14463) · Code —
 
 ### P02
 
@@ -581,6 +581,17 @@ Group circulants and bunkbed graphs illustrate the difference between mixing on 
 
 [Source 1 · 0308073](https://arxiv.org/abs/quant-ph/0308073) · Code —
 
+### G13
+
+**2011 · Complex Hadamard Matrices and Strongly Regular Graphs**  
+Ada Chan
+
+**Partial or scoped** · P · Polynomial and matrix methods
+
+Classifies parameter families supporting complex Hadamard matrices in the adjacency algebra. Dynamical attainability of a phase pattern places extra constraints. Compare G04 and G05.
+
+[Source 1 · 1102.5601](https://arxiv.org/abs/1102.5601) · Code —
+
 ### G01
 
 **2017 · Uniform Mixing on Cayley Graphs · EJC P3.20**  
@@ -599,20 +610,20 @@ Chris Godsil, Natalie Mullin, Aidan Roy, Musung Kang
 
 **Correction or dispute** · J+P · Polynomial and matrix methods, Arithmetic and transcendence
 
-Kang challenges the sign and parity conditions in the SRG classification. The halved 5-cube and parameters (36,14,4,6) give opposite tests. See the audit for direct calculations.
+Kang challenges the sign and parity conditions in the SRG classification. The halved 5-cube and parameters (36,14,4,6) give opposite tests. See the correction in G05.
 
 [Source 1 · 1301.5889](https://arxiv.org/abs/1301.5889) · [Source 2 · 4745](https://doi.org/10.37236/4745) · [Source 3 · 2610.10017](https://arxiv.org/abs/2610.10017) · Code —
 
 ### G10
 
-**2017 · Uniform Mixing on Cayley Graphs · arXiv §12 Q2–3**  
+**2017 · Uniform Mixing on Cayley Graphs · arXiv §12 Q2–3 · pp. 30–31**  
 Chris Godsil, Hanmeng Zhan
 
 **Partial or scoped** · J+P · Arithmetic and transcendence, Fourier characters
 
 Do mixing Cayley graphs on (Z/q)ᵈ have integral spectrum? The authors single out q=5. The cyclic case C10 and the linear restriction G03 leave non-linear connections in higher rank to investigate.
 
-[Source 1 · 1504.00721#page=31](https://arxiv.org/pdf/1504.00721#page=31) · [Source 2 · 6855](https://doi.org/10.37236/6855) · [Source 3 · 2612.38598v1](https://arxiv.org/html/2612.38598v1) · Code —
+[Source 1 · 1504.00721#page=30](https://arxiv.org/pdf/1504.00721#page=30) · [Source 2 · 1504.00721#page=31](https://arxiv.org/pdf/1504.00721#page=31) · [Source 3 · 6855](https://doi.org/10.37236/6855) · [Source 4 · 2612.38598v1](https://arxiv.org/html/2612.38598v1) · Code —
 
 ### G11
 
@@ -638,14 +649,14 @@ Seek further irregular simple graphs with IUM, beyond the claw and known product
 
 ### G03
 
-**2019 · 1911.07495 · integral abelian Cayley graphs · v9**  
+**2019 · 1911.07495 · integral abelian Cayley graphs · v9 · §4.2.3 Theorem 5**  
 Xiwang Cao
 
 **Partial or scoped** · P · Fourier characters
 
 Test Fourier flatness by differences of character phases. A bent connection indicator gives cubelike examples. The alphabet restriction to 2,3,4 concerns the paper’s linear abelian class.
 
-[Source 1 · 1911.07495](https://arxiv.org/abs/1911.07495) · [Source 2 · 1911.07495v9](https://arxiv.org/abs/1911.07495v9) · Code —
+[Source 1 · 1911.07495](https://arxiv.org/abs/1911.07495) · [Source 2 · 1911.07495v9](https://arxiv.org/abs/1911.07495v9) · [Source 3 · 1911.07495v9](https://arxiv.org/html/1911.07495v9) · Code —
 
 ### G02
 
@@ -785,7 +796,7 @@ The apex over a regular base of degree ≤2 admits local mixing. The apex evolve
 
 ### L02
 
-**2026 · Local ε-uniform mixing in continuous quantum walks**  
+**2026 · Local ε-uniform mixing · twin obstruction**  
 Hermie Monterde
 
 **Partial or scoped** · P · Projectors
@@ -862,16 +873,27 @@ High-diameter trees with probabilistic mixing, speed limits for randomized stopp
 
 ## Transferable methods and resources
 
+### T11
+
+**1982 · Rational G-matrices with rational eigenvalues · JCTA 32**  
+W. G. Bridges, R. A. Mena
+
+**Established** · J · Group representations, Arithmetic and transcendence
+
+For abelian Cayley graphs the integral spectra correspond to connection sets in the Boolean algebra generated by subgroups. In an elementary abelian group this means unions of punctured lines. The extra link supplies a character proof.
+
+[Source 1 · www](https://www.sciencedirect.com/science/article/pii/0097316582900267) · [Source 2 · www](https://www.sfu.ca/~mdevos/notes/misc/int_cayley.pdf) · Code —
+
 ### T01
 
-**2005 · The proof of Tchakaloff’s theorem · Corollary 2**  
+**2006 · The proof of Tchakaloff’s theorem · Corollary 2**  
 Christian Bayer, Josef Teichmann
 
-**Established** · P · Convex geometry
+**Established** · J · Convex geometry
 
 Integrable finite-dimensional observables have an exact positive finite quadrature using actual domain points. Append the constant 1. Affine dimension D gives ≤D+1 atoms, with no optimality implication.
 
-[Source 1 · 0502473](https://arxiv.org/abs/math/0502473) · [Source 2 · people](https://people.math.ethz.ch/~jteichma/tchakaloff120405.pdf) · Code —
+[Source 1 · S0002-9939-06-08249-9](https://doi.org/10.1090/S0002-9939-06-08249-9) · [Source 2 · 0502473](https://arxiv.org/abs/math/0502473) · [Source 3 · people](https://people.math.ethz.ch/~jteichma/tchakaloff120405.pdf) · Code —
 
 ### T08
 
@@ -886,14 +908,14 @@ The full trigonometric moment body through degree d is a PSD Hermitian Toeplitz 
 
 ### T03
 
-**2015 · On the Skolem Problem for Continuous Linear Dynamical Systems**  
+**2016 · On the Skolem Problem for Continuous Linear Dynamical Systems**  
 Ventsislav Chonev, Joël Ouaknine, James Worrell
 
-**Partial or scoped** · P · Arithmetic and transcendence, Polynomial and matrix methods
+**Partial or scoped** · J · Arithmetic and transcendence, Polynomial and matrix methods
 
 Continuous zero detection. The cited work gives a bounded-interval algorithm conditional on Schanuel and reductions in restricted frequency regimes. Its hypotheses and interval matter. Discrete recurrence results do not by themselves decide IUM.
 
-[Source 1 · 1506.00695](https://arxiv.org/abs/1506.00695) · Code —
+[Source 1 · LIPIcs.ICALP.2016.100](https://doi.org/10.4230/LIPIcs.ICALP.2016.100) · [Source 2 · 1506.00695](https://arxiv.org/abs/1506.00695) · Code —
 
 ### T04
 
@@ -922,11 +944,22 @@ Some compact convex semialgebraic sets lack semidefinite lifts. This rules out a
 **2020 · How fast do quantum walks mix?**  
 Shantanav Chakraborty, Kyle Luh, Jérémie Roland
 
-**Partial or scoped** · P · Projectors, Measurement protocols
+**Partial or scoped** · J · Projectors, Measurement protocols
 
 Random graph gap estimates govern convergence towards a limiting distribution. A bound on that mixing time does not supply a law with exact target J/n.
 
-[Source 1 · 2001.06305](https://arxiv.org/abs/2001.06305) · Code —
+[Source 1 · PhysRevLett.124.050501](https://doi.org/10.1103/PhysRevLett.124.050501) · [Source 2 · 2001.06305](https://arxiv.org/abs/2001.06305) · Code —
+
+### T12
+
+**2020 · The Core Variety and Representing Measures in the Truncated Moment Problem · J. Operator Theory 84**  
+Grigoriy Blekherman, Lawrence Fialkow
+
+**Established** · J · Moment constraints, Convex geometry
+
+The core variety characterizes existence of representing measures for a finite-dimensional function space under the stated positivity hypotheses. Iterated zeros constrain the support. For a walk, distinguishing the restricted real-time orbit from its closure is a separate step in F12.
+
+[Source 1 · jot.2019mar15.2239](https://doi.org/10.7900/jot.2019mar15.2239) · [Source 2 · 1804.04276](https://arxiv.org/abs/1804.04276) · Code —
 
 ### T06
 
@@ -957,7 +990,7 @@ OpenAI, Andrew V. Sutherland
 
 **Reported solution** · R+L+V · Arithmetic and transcendence
 
-A transcendence-degree lower bound underlies C05–C08, C10 and L03. Sutherland reports individual challenges passing. One supplementary single-process whole-build kernel replay exhausted memory. Scope and port verification must be checked separately.
+A transcendence-degree lower bound underlies C05–C08, C10, L03 and F12. Sutherland reports individual challenges passing. One supplementary single-process whole-build kernel replay exhausted memory. Scope and port verification must be checked separately.
 
 [Source 1 · github](https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026) · [Code 1 · github](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) · [Review 1 · math](https://math.mit.edu/~drew/schanuel/)
 
@@ -977,7 +1010,7 @@ Determine minimal support and effective readout horizons as functions of size. K
 | Credit | ID |
 |---|---|
 | A. Ford | [L07](#l07) |
-| Ada Chan | [G02](#g02) · [X05](#x05) · [G12](#g12) |
+| Ada Chan | [G02](#g02) · [X05](#x05) · [G12](#g12) · [G13](#g13) |
 | Addison Ballif | [X05](#x05) |
 | Aidan Roy | [C01](#c01) · [G04](#g04) |
 | Aldo Delgado | [L08](#l08) |
@@ -1010,6 +1043,7 @@ Determine minimal support and effective readout horizons as functions of size. K
 | Gabriel Tucker | [L04](#l04) · [L09](#l09) |
 | Gaojun Luo | [C10](#c10) |
 | godot-attendant | [P18](#p18) |
+| Grigoriy Blekherman | [T12](#t12) |
 | Hanmeng Zhan | [F07](#f07) · [G01](#g01) · [L04](#l04) · [G10](#g10) · [G11](#g11) · [G12](#g12) · [L09](#l09) |
 | Heath Gerhardt | [F03](#f03) |
 | Hermie Monterde | [L02](#l02) · [P19](#p19) |
@@ -1031,6 +1065,7 @@ Determine minimal support and effective readout horizons as functions of size. K
 | Konrad Schmüdgen | [T09](#t09) |
 | Krystal Guo | [F07](#f07) · [F09](#f09) · [F10](#f10) · [F11](#f11) · [G07](#g07) |
 | Kyle Luh | [T05](#t05) |
+| Lawrence Fialkow | [T12](#t12) |
 | Lean4Human | [P10](#p10) |
 | Leon Bergen | [C13](#c13) |
 | Leonardo Banchi | [T04](#t04) |
@@ -1051,7 +1086,8 @@ Determine minimal support and effective readout horizons as functions of size. K
 | Peter Sin | [G06](#g06) · [G09](#g09) |
 | Philipp J. di Dio | [T09](#t09) |
 | Pransu Patel | [C03](#c03) |
-| Quantum4242 | [C12](#c12) · [P04](#p04) · [P05](#p05) · [P14](#p14) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) · [F12](#f12) |
+| Quantum4242 | [F12](#f12) · [C12](#c12) · [P04](#p04) · [P05](#p05) · [P14](#p14) · [X03](#x03) · [X04](#x04) · [L03](#l03) · [L05](#l05) · [L06](#l06) |
+| R. A. Mena | [T11](#t11) |
 | Rajath Gadagkar | [P12](#p12) |
 | Raman Sanyal | [T08](#t08) |
 | Rohan Balani | [C07](#c07) · [C08](#c08) · [C11](#c11) |
@@ -1068,6 +1104,7 @@ Determine minimal support and effective readout horizons as functions of size. K
 | vinnor | [P16](#p16) |
 | Vitor Marques | [F08](#f08) |
 | W. Carlson | [L07](#l07) |
+| W. G. Bridges | [T11](#t11) |
 | Wee Chong Aw | [C09](#c09) |
 | William Adamczak | [C13](#c13) · [G08](#g08) |
 | Xiwang Cao | [C02](#c02) · [C09](#c09) · [C10](#c10) · [C11](#c11) · [G03](#g03) |
