@@ -9,8 +9,8 @@
 | 优先问题 | 已知边界 | 下一步可判定的目标 |
 |---|---|---|
 | [Godsil–Zhan §12 Q3](evidence.zh-CN.md#g10) | [循环图已有分类稿](evidence.zh-CN.md#c10)，线性连接集有额外限制 | 在五元向量空间上证明瞬时混合迫使整谱，或给非整谱简单图反例 |
-| [Coutinho–Guo 3.3](evidence.zh-CN.md#f10) | [独立支撑能隙](evidence.zh-CN.md#l03)及特定图族有判据 | 找出依赖能隙下能从谱投影消去时间的条件，保留全局共时量词 |
-| [Coutinho–Guo 4.6](evidence.zh-CN.md#f11) | [强正则图](evidence.zh-CN.md#g05)有低维矩方法，[带符号模型](evidence.zh-CN.md#l05)存在边界不可达 | 刻画普通简单图上近似随机平均何时可精确实现 |
+| [Coutinho–Guo 3.3](evidence.zh-CN.md#f10) | [QWM-06](evidence.zh-CN.md#f12) 报告一般有限谱判据 | 独立外部审查；从判据推出结构分类 |
+| [Coutinho–Guo 4.6](evidence.zh-CN.md#f11) | [QWM-06](evidence.zh-CN.md#f12) 报告均匀目标的有限精确可行性判定，[强正则图](evidence.zh-CN.md#g05)有低维矩方法，[带符号模型](evidence.zh-CN.md#l05)存在边界不可达 | 刻画普通简单图上近似随机平均何时可精确实现 |
 | [Cao–Zhu §6](evidence.zh-CN.md#c11) | 奇素数和素数平方可近似，偶环 n≥6 有误差下界 | 先判 C₂₇ 的近似瞬时混合，再推广到奇素数幂 |
 | [Viren §7](evidence.zh-CN.md#t07) | 存在性、点数、窗口是三个目标 | 区分自由时刻最小支持、指定网格和最短读出窗口 |
 

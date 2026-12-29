@@ -288,7 +288,7 @@
       "spectral",
       "arithmetic"
     ],
-    "status": "partial",
+    "status": "claimed",
     "evidence": [
       "J"
     ],
@@ -297,14 +297,16 @@
       "Krystal Guo"
     ],
     "locator": "Selected open problems · 3.3",
-    "en": "Seek conditions in terms of eigenvalues and eigenspaces eliminating the unknown time for global IUM. Family and independent-gap criteria cover sectors. A complete published answer was not identified here.",
-    "zh": "从特征值与特征空间出发，消去全局瞬时混合中的未知时间。图族和独立能隙判据覆盖部分情形，本次未核到完整的正式发表答案。",
+    "en": "Seek time-independent spectral conditions for global IUM. QWM-06 (F12) reports a finite criterion for arbitrary algebraic Hermitian inputs, including simple graphs; independent assessment remains outstanding.",
+    "zh": "从特征值与特征空间消去全局瞬时混合中的未知时间。QWM-06（F12）报告任意代数厄米输入（含简单图）的有限判据，独立外部审查尚待完成。",
     "sources": [
       "https://doi.org/10.1515/spma-2024-0025",
       "https://arxiv.org/abs/2404.02236"
     ],
     "code": [],
-    "review": [],
+    "review": [
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -328,8 +330,8 @@
       "Krystal Guo"
     ],
     "locator": "Selected open problems · 4.6",
-    "en": "Develop a spectral theory of the expected mixing matrix for arbitrary random times. Feasibility of J/n is one target inside this wider program.",
-    "zh": "为任意随机读出时刻的平均混合矩阵建立谱理论。判断 J/n 是否可达只是其中一问。",
+    "en": "Develop a spectral theory of the expected mixing matrix for arbitrary random times. Feasibility of J/n is one target inside this wider program. QWM-06 (F12) reports a finite exact feasibility test for this target; the broader spectral theory remains open.",
+    "zh": "为任意随机读出时刻的平均混合矩阵建立谱理论。判断 J/n 是否可达只是其中一问。 QWM-06（F12）报告该目标的有限精确可行性判据，更广泛的谱理论仍开放。",
     "sources": [
       "https://doi.org/10.1515/spma-2024-0025",
       "https://arxiv.org/abs/2404.02236"
@@ -2620,6 +2622,48 @@
     ],
     "code": [],
     "review": [],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "F12",
+    "year": 2026,
+    "family": "basics",
+    "topics": [
+      "I",
+      "R",
+      "D",
+      "S"
+    ],
+    "methods": [
+      "spectral",
+      "arithmetic",
+      "convex",
+      "algebra",
+      "moments"
+    ],
+    "status": "claimed",
+    "evidence": [
+      "R",
+      "X",
+      "L"
+    ],
+    "credit": [
+      "Quantum4242"
+    ],
+    "locator": "QWM-06 · v1.0.0",
+    "en": "Finite time-independent spectral decisions for global instantaneous uniform mixing (Coutinho–Guo 3.3) and exact Borel-law random-time uniform mixing (a specific target in 4.6). 80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review. The new paper credits the continuous Skolem factor methods and core-variety theory; it does not claim a complete solver or resolve all of 4.6.",
+    "zh": "全局瞬时均匀混合（Coutinho–Guo 3.3）及精确 Borel 随机时间均匀混合（4.6 的特定均匀存在性问题）的有限无时间谱判据。80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。 文中注明连续 Skolem 因子方法和核心簇的来源，不声称通用求解器或完整解决4.6。",
+    "sources": [
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf",
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf",
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0"
+    ],
+    "code": [
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/tree/v1.0.0/reproduction/src"
+    ],
+    "review": [
+      "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md"
+    ],
     "checked": "2026-12-30"
   }
 ]

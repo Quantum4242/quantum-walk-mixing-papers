@@ -14,6 +14,7 @@ The series index below remains independent. The map also tracks external papers,
 
 - **Graph-family classification:** random-time uniform average mixing on paths, cycles, and Cartesian products.
 - **Spectral arithmetic and structure:** rationally independent spectral gaps, weighted affine-plane mixing thresholds, and sampling rigidity.
+- **General decision theory:** finite algebraic spectral tests for instantaneous and random-time uniform mixing (QWM-06).
 - **Mathematical tools:** reusable matrix inequalities, exact algebra, and checkable proofs.
 
 ## Core research papers
@@ -58,6 +59,14 @@ Four-way exact/approximate, instantaneous/random-time mixing thresholds for a pa
 
 **Status:** 52 Lean modules; 184 standard-only axiom reports; both CI jobs passed. Additional protocol/arithmetic corollaries are analytic.
 
+### QWM-06 — Decidability of Instantaneous and Random-Time Uniform Mixing for Finite Algebraic Hamiltonians
+
+Finite time-independent spectral decisions for global instantaneous uniform mixing (Coutinho–Guo 3.3) and exact Borel-law random-time uniform mixing (a specific target in 4.6).
+
+[English](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md) · [Repository](https://github.com/Quantum4242/quantum-uniform-mixing-decidability)
+
+**Status:** 80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review.
+
 ## Related mathematical work
 
 ### QWM-R01 — Sharp Entrywise Bounds for Real Orthogonal Matrices
@@ -93,4 +102,4 @@ Explicit half-integer 17-time readout; prior existence and support upper bound c
 - Cite the original paper title and a specific edition. Prior and contemporaneous overlapping work is credited in the individual manuscripts. Evidence-based corrections are welcome.
 - This lightweight index only links to public materials. New papers are added after substantial coherent progress and a satisfactory provenance, proof, and reproducibility review. The original repositories retain their own licenses.
 
-Last checked: 2026-12-29.
+Last checked: 2026-12-30.

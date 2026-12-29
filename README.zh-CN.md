@@ -14,6 +14,7 @@
 
 - **图族分类**：路径、环及笛卡尔积上的随机时间均匀平均混合。
 - **谱算术与结构判据**：从有理独立谱间隙，到带符号加权仿射平面上的混合阈值及采样刚性。
+- **一般判定理论**：瞬时与随机时间均匀混合的有限代数谱判据（QWM-06）。
 - **数学工具**：可复用矩阵不等式、精确代数和可检查证明。
 
 ## 核心研究论文
@@ -58,6 +59,14 @@
 
 **状态:** 52 个 Lean 模块、184 项标准公理审计、两项 CI 通过；部分采样与算术推论仅有解析证明。
 
+### QWM-06 — 有限维代数哈密顿量瞬时与随机时间均匀混合的可判定性
+
+全局瞬时均匀混合（Coutinho–Guo 3.3）及精确 Borel 随机时间均匀混合（4.6 的特定均匀存在性问题）的有限无时间谱判据。
+
+[英文](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md) · [仓库](https://github.com/Quantum4242/quantum-uniform-mixing-decidability)
+
+**状态:** 80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。
+
 ## 相关数学成果
 
 ### QWM-R01 — 实正交矩阵最大元素绝对值的锐下界
@@ -93,4 +102,4 @@
 - 引用请使用每篇论文的原始标题和明确版本。已知在先、同期和重合成果在原文中注明；欢迎有依据的纠错。
 - 本索引作为轻量主页，仅收录已经公开的材料。后续只在形成实质性、完整且审查通过的研究成果时加入新论文。各原仓库的许可独立生效。
 
-最近核对：2026-12-29。
+最近核对：2026-12-30。

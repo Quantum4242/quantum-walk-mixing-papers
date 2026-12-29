@@ -9,8 +9,8 @@
 | Problem | Boundary of current results | Target |
 |---|---|---|
 | [Godsil–Zhan §12 Q3](evidence.md#g10) | [Circulants have a reported classification](evidence.md#c10). Linear connections have additional restrictions. | Prove integrality for mixing Cayley graphs on vector spaces over the field of five elements, or find a nonintegral simple counterexample. |
-| [Coutinho–Guo 3.3](evidence.md#f10) | [Independent supported gaps](evidence.md#l03) and certain graph families have criteria. | Eliminate time using spectral projectors with dependent gaps, retaining a common time for every start. |
-| [Coutinho–Guo 4.6](evidence.md#f11) | Low-dimensional moments on [SRGs](evidence.md#g05). Unattainable boundary points in a [signed model](evidence.md#l05). | Characterize when approximate random-time uniformity on ordinary simple graphs lifts to exact sampling. |
+| [Coutinho–Guo 3.3](evidence.md#f10) | [QWM-06](evidence.md#f12) reports a general finite spectral criterion. | Independent assessment; derive useful structural classifications from the criterion. |
+| [Coutinho–Guo 4.6](evidence.md#f11) | [QWM-06](evidence.md#f12) reports a finite exact feasibility test for uniform targets; low-dimensional moments on [SRGs](evidence.md#g05). Unattainable boundary points in a [signed model](evidence.md#l05). | Characterize when approximate random-time uniformity on ordinary simple graphs lifts to exact sampling. |
 | [Cao–Zhu §6](evidence.md#c11) | Odd primes and their squares work approximately. Even cycles of order ≥6 have an error floor. | Decide approximate instantaneous mixing for C₂₇, then odd prime powers. |
 | [Viren §7](evidence.md#t07) | Feasibility, number of times and observation window differ. | Separate minimum free support, prescribed grids and earliest readout horizon. |
 

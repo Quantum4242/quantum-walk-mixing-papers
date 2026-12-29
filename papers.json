@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-30",
   "papers": [
     {
       "id": "QWM-01",
@@ -86,6 +86,23 @@
       "scopeZh": "配对谱带符号加权仿射平面哈密顿量族的四类混合阈值、任意允许时刻集合上的转换及采样刚性。",
       "status": "52 Lean modules; 184 standard-only axiom reports; both CI jobs passed. Additional protocol/arithmetic corollaries are analytic.",
       "statusZh": "52 个 Lean 模块、184 项标准公理审计、两项 CI 通过；部分采样与算术推论仅有解析证明。"
+    },
+    {
+      "id": "QWM-06",
+      "category": "core",
+      "year": 2026,
+      "title": "Decidability of Instantaneous and Random-Time Uniform Mixing for Finite Algebraic Hamiltonians",
+      "zh": "有限维代数哈密顿量瞬时与随机时间均匀混合的可判定性",
+      "repo": "quantum-uniform-mixing-decidability",
+      "edition": "v1.0.0",
+      "en": "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf",
+      "cn": "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf",
+      "release": "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0",
+      "verify": "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md",
+      "scope": "Finite time-independent spectral decisions for global instantaneous uniform mixing (Coutinho–Guo 3.3) and exact Borel-law random-time uniform mixing (a specific target in 4.6).",
+      "scopeZh": "全局瞬时均匀混合（Coutinho–Guo 3.3）及精确 Borel 随机时间均匀混合（4.6 的特定均匀存在性问题）的有限无时间谱判据。",
+      "status": "80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review.",
+      "statusZh": "80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。"
     },
     {
       "id": "QWM-R01",
