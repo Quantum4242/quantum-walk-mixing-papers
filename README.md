@@ -76,6 +76,8 @@ Explicit connected unweighted Cayley graph family on elementary abelian groups o
 
 **Status:** 15 project modules passed fresh local builds and official LeanChecker replay; standalone GitHub replay also passed. Standard axioms only; analytic extensions marked separately; no journal peer review. [GitHub replay](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255).
 
+**Submission:** [Physics Commons PC-91354 · #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391) (submitted; review pending).
+
 ## Related mathematical work
 
 ### QWM-R01 — Sharp Entrywise Bounds for Real Orthogonal Matrices

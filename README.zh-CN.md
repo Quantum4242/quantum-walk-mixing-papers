@@ -76,6 +76,8 @@
 
 **状态:** 15 个项目模块本地全新编译和官方 LeanChecker 重放通过，独立 GitHub 全新复验亦通过；仅标准公理。解析推广另行说明，尚无期刊同行评审。 [GitHub 验证](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255)。
 
+**投稿：** [Physics Commons PC-91354 · #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391)（已提交，待审查）。
+
 ## 相关数学成果
 
 ### QWM-R01 — 实正交矩阵最大元素绝对值的锐下界

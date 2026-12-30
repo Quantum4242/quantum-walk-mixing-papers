@@ -118,8 +118,9 @@
       "verify": "https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255",
       "scope": "Explicit connected unweighted Cayley graph family on elementary abelian groups of every prime exponent p≥5, mixing at 2π/p² with an irrational adjacency eigenvalue and an infinite-order propagator eigenphase. Counterexamples to Mullin 9.1.1, Godsil–Zhan Q3 and Coutinho–Guo OP 3.1 (PC-91354).",
       "scopeZh": "对任意素数 p≥5 构造连通无权 Cayley 图族，在 2π/p² 时刻实现瞬时均匀混合且具有无理邻接特征值及无限阶演化特征相位。否定 Mullin 9.1.1、Godsil–Zhan Q3 与 Coutinho–Guo OP 3.1（PC-91354）。",
-      "status": "15 project modules passed fresh local builds and official LeanChecker replay; standalone GitHub replay also passed. Standard axioms only; analytic extensions marked separately; no journal peer review.",
-      "statusZh": "15 个项目模块本地全新编译和官方 LeanChecker 重放通过，独立 GitHub 全新复验亦通过；仅标准公理。解析推广另行说明，尚无期刊同行评审。"
+      "status": "15 project modules passed fresh local builds and official LeanChecker replay; standalone GitHub replay also passed. Standard axioms only; analytic extensions marked separately; no journal peer review. Submitted to Physics Commons PC-91354 (issue #14391); review pending.",
+      "statusZh": "15 个项目模块本地全新编译和官方 LeanChecker 重放通过，独立 GitHub 全新复验亦通过；仅标准公理。解析推广另行说明，尚无期刊同行评审。 已提交 Physics Commons PC-91354（#14391），待审查。",
+      "submission": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14391"
     },
     {
       "id": "QWM-R01",
