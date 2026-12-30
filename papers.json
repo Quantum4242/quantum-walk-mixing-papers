@@ -105,6 +105,23 @@
       "statusZh": "80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。"
     },
     {
+      "id": "QWM-07",
+      "category": "core",
+      "year": 2026,
+      "title": "Nonintegral Cayley Graphs with Instantaneous Uniform Mixing",
+      "zh": "具有瞬时均匀混合的非整数谱 Cayley 图",
+      "repo": "nonintegral-cayley-uniform-mixing",
+      "edition": "v1.0.0",
+      "en": "https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-en.pdf",
+      "cn": "https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-zh.pdf",
+      "release": "https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/tag/v1.0.0",
+      "verify": "https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/blob/0469f87c9f67e0ddb5342252c0ba88c8794ad275/VERIFICATION.md",
+      "scope": "Explicit connected unweighted Cayley graph family on elementary abelian groups of every prime exponent p≥5, mixing at 2π/p² with an irrational adjacency eigenvalue and an infinite-order propagator eigenphase. Counterexamples to Mullin 9.1.1, Godsil–Zhan Q3 and Coutinho–Guo OP 3.1 (PC-91354).",
+      "scopeZh": "对任意素数 p≥5 构造连通无权 Cayley 图族，在 2π/p² 时刻实现瞬时均匀混合且具有无理邻接特征值及无限阶演化特征相位。否定 Mullin 9.1.1、Godsil–Zhan Q3 与 Coutinho–Guo OP 3.1（PC-91354）。",
+      "status": "15 project modules freshly compiled and individually replayed by stock LeanChecker, standard axioms only; pinned upstream dependencies reused. Analytic extensions marked separately; no journal peer review.",
+      "statusZh": "15 个项目模块全新编译与官方 LeanChecker 单模块重放通过，仅标准公理；复用固定版本外部依赖。解析推广另行说明，尚无期刊同行评审。"
+    },
+    {
       "id": "QWM-R01",
       "category": "related",
       "year": 2026,

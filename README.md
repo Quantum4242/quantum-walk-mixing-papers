@@ -15,6 +15,7 @@ The series index below remains independent. The map also tracks external papers,
 - **Graph-family classification:** random-time uniform average mixing on paths, cycles, and Cartesian products.
 - **Spectral arithmetic and structure:** rationally independent spectral gaps, weighted affine-plane mixing thresholds, and sampling rigidity.
 - **General decision theory:** finite algebraic spectral tests for instantaneous and random-time uniform mixing (QWM-06).
+- **Spectral counterexamples:** nonintegral Cayley graph families with exact global instantaneous mixing (QWM-07).
 - **Mathematical tools:** reusable matrix inequalities, exact algebra, and checkable proofs.
 
 ## Core research papers
@@ -66,6 +67,14 @@ Finite time-independent spectral decisions for global instantaneous uniform mixi
 [English](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md) · [Repository](https://github.com/Quantum4242/quantum-uniform-mixing-decidability)
 
 **Status:** 80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review.
+
+### QWM-07 — Nonintegral Cayley Graphs with Instantaneous Uniform Mixing
+
+Explicit connected unweighted Cayley graph family on elementary abelian groups of every prime exponent p≥5, mixing at 2π/p² with an irrational adjacency eigenvalue and an infinite-order propagator eigenphase. Counterexamples to Mullin 9.1.1, Godsil–Zhan Q3 and Coutinho–Guo OP 3.1 (PC-91354).
+
+[English](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-en.pdf) · [中文](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-zh.pdf) · [Edition](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/blob/0469f87c9f67e0ddb5342252c0ba88c8794ad275/VERIFICATION.md) · [Repository](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing)
+
+**Status:** 15 project modules freshly compiled and individually replayed by stock LeanChecker, standard axioms only; pinned upstream dependencies reused. Analytic extensions marked separately; no journal peer review.
 
 ## Related mathematical work
 

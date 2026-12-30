@@ -15,6 +15,7 @@
 - **图族分类**：路径、环及笛卡尔积上的随机时间均匀平均混合。
 - **谱算术与结构判据**：从有理独立谱间隙，到带符号加权仿射平面上的混合阈值及采样刚性。
 - **一般判定理论**：瞬时与随机时间均匀混合的有限代数谱判据（QWM-06）。
+- **谱结构反例**：具有全局瞬时均匀混合的非整数谱 Cayley 图族（QWM-07）。
 - **数学工具**：可复用矩阵不等式、精确代数和可检查证明。
 
 ## 核心研究论文
@@ -66,6 +67,14 @@
 [英文](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md) · [仓库](https://github.com/Quantum4242/quantum-uniform-mixing-decidability)
 
 **状态:** 80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。
+
+### QWM-07 — 具有瞬时均匀混合的非整数谱 Cayley 图
+
+对任意素数 p≥5 构造连通无权 Cayley 图族，在 2π/p² 时刻实现瞬时均匀混合且具有无理邻接特征值及无限阶演化特征相位。否定 Mullin 9.1.1、Godsil–Zhan Q3 与 Coutinho–Guo OP 3.1（PC-91354）。
+
+[英文](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-en.pdf) · [中文](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-zh.pdf) · [版本](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/blob/0469f87c9f67e0ddb5342252c0ba88c8794ad275/VERIFICATION.md) · [仓库](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing)
+
+**状态:** 15 个项目模块全新编译与官方 LeanChecker 单模块重放通过，仅标准公理；复用固定版本外部依赖。解析推广另行说明，尚无期刊同行评审。
 
 ## 相关数学成果
 
