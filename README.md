@@ -74,7 +74,7 @@ Explicit connected unweighted Cayley graph family on elementary abelian groups o
 
 [English](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-en.pdf) · [中文](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-zh.pdf) · [Edition](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/blob/0469f87c9f67e0ddb5342252c0ba88c8794ad275/VERIFICATION.md) · [Repository](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing)
 
-**Status:** 15 project modules freshly compiled and individually replayed by stock LeanChecker, standard axioms only; pinned upstream dependencies reused. Analytic extensions marked separately; no journal peer review.
+**Status:** 15 project modules passed fresh local builds and official LeanChecker replay; standalone GitHub replay also passed. Standard axioms only; analytic extensions marked separately; no journal peer review. [GitHub replay](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255).
 
 ## Related mathematical work
 

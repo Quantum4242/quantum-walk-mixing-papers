@@ -74,7 +74,7 @@
 
 [英文](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-en.pdf) · [中文](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/download/v1.0.0/cayley-zh.pdf) · [版本](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/blob/0469f87c9f67e0ddb5342252c0ba88c8794ad275/VERIFICATION.md) · [仓库](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing)
 
-**状态:** 15 个项目模块全新编译与官方 LeanChecker 单模块重放通过，仅标准公理；复用固定版本外部依赖。解析推广另行说明，尚无期刊同行评审。
+**状态:** 15 个项目模块本地全新编译和官方 LeanChecker 重放通过，独立 GitHub 全新复验亦通过；仅标准公理。解析推广另行说明，尚无期刊同行评审。 [GitHub 验证](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255)。
 
 ## 相关数学成果
 
