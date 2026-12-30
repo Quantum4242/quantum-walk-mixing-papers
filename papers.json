@@ -123,6 +123,23 @@
       "submission": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14391"
     },
     {
+      "id": "QWM-08",
+      "category": "core",
+      "year": 2026,
+      "title": "Uniform Average Mixing of Continuous-Time Quantum Walks on Wheel Graphs",
+      "zh": "轮图上连续时间量子行走的均匀平均混合",
+      "repo": "wheel-uniform-mixing",
+      "edition": "v1.0.0",
+      "en": "https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-en.pdf",
+      "cn": "https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-zh.pdf",
+      "release": "https://github.com/Quantum4242/wheel-uniform-mixing/releases/tag/v1.0.0",
+      "verify": "https://github.com/Quantum4242/wheel-uniform-mixing/blob/ba106bfb8638238c9ea61abb77fb36851768fd54/VERIFICATION.md",
+      "scope": "All ordinary adjacency wheels W_n=K_1∨C_n admit global random-time uniform average mixing exactly when n≠4 (n≥3 rim vertices). At most floor(n/2)+1 positive observation times after any prescribed bound; exact laws supported on the discrete hub clock; no atomless exact law; explicit 1/20 error-gap obstruction for W_4.",
+      "scopeZh": "全体普通邻接轮图 W_n=K_1∨C_n（n≥3 为外环顶点数）具有全局随机时间均匀平均混合当且仅当 n≠4。任意等待下界后至多 ⌊n/2⌋+1 个正观测时刻；精确采样分布集中于离散中心时钟，排除无原子分布；W_4 存在显式 1/20 偏差下界。",
+      "status": "680 modules, 64,304 Lean source lines; complete fresh local compilation and stock LeanChecker replay passed with pinned upstream dependencies. Prior GitHub CI stopped on runner termination; no successful CI claim. No journal peer review.",
+      "statusZh": "680 个模块、64,304 行 Lean 源码；固定上游依赖下全新本地编译与官方 LeanChecker 全量重放通过。先前 GitHub CI 因运行器终止中断，不声称 CI 通过；尚无期刊同行评审。"
+    },
+    {
       "id": "QWM-R01",
       "category": "related",
       "year": 2026,

@@ -16,6 +16,7 @@
 - **谱算术与结构判据**：从有理独立谱间隙，到带符号加权仿射平面上的混合阈值及采样刚性。
 - **一般判定理论**：瞬时与随机时间均匀混合的有限代数谱判据（QWM-06）。
 - **谱结构反例**：具有全局瞬时均匀混合的非整数谱 Cayley 图族（QWM-07）。
+- **图族分类**：轮图随机时间均匀平均混合完整分类及强制时钟刚性（QWM-08）。
 - **数学工具**：可复用矩阵不等式、精确代数和可检查证明。
 
 ## 核心研究论文
@@ -77,6 +78,14 @@
 **状态:** 15 个项目模块本地全新编译和官方 LeanChecker 重放通过，独立 GitHub 全新复验亦通过；仅标准公理。解析推广另行说明，尚无期刊同行评审。 [GitHub 验证](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255)。
 
 **投稿：** [Physics Commons PC-91354 · #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391)（已提交，待审查）。
+
+### QWM-08 — 轮图上连续时间量子行走的均匀平均混合
+
+全体普通邻接轮图 W_n=K_1∨C_n（n≥3 为外环顶点数）具有全局随机时间均匀平均混合当且仅当 n≠4。任意等待下界后至多 ⌊n/2⌋+1 个正观测时刻；精确采样分布集中于离散中心时钟，排除无原子分布；W_4 存在显式 1/20 偏差下界。
+
+[英文](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-en.pdf) · [中文](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-zh.pdf) · [数学补充证明](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-supplement.pdf) · [版本](https://github.com/Quantum4242/wheel-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/wheel-uniform-mixing/blob/ba106bfb8638238c9ea61abb77fb36851768fd54/VERIFICATION.md) · [仓库](https://github.com/Quantum4242/wheel-uniform-mixing)
+
+**状态:** 680 个模块、64,304 行 Lean 源码；固定上游依赖下全新本地编译与官方 LeanChecker 全量重放通过。先前 GitHub CI 因运行器终止中断，不声称 CI 通过；尚无期刊同行评审。
 
 ## 相关数学成果
 

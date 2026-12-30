@@ -16,6 +16,7 @@ The series index below remains independent. The map also tracks external papers,
 - **Spectral arithmetic and structure:** rationally independent spectral gaps, weighted affine-plane mixing thresholds, and sampling rigidity.
 - **General decision theory:** finite algebraic spectral tests for instantaneous and random-time uniform mixing (QWM-06).
 - **Spectral counterexamples:** nonintegral Cayley graph families with exact global instantaneous mixing (QWM-07).
+- **Graph-family classification:** complete wheel-graph random-time uniform average mixing and sampling-clock rigidity (QWM-08).
 - **Mathematical tools:** reusable matrix inequalities, exact algebra, and checkable proofs.
 
 ## Core research papers
@@ -77,6 +78,14 @@ Explicit connected unweighted Cayley graph family on elementary abelian groups o
 **Status:** 15 project modules passed fresh local builds and official LeanChecker replay; standalone GitHub replay also passed. Standard axioms only; analytic extensions marked separately; no journal peer review. [GitHub replay](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255).
 
 **Submission:** [Physics Commons PC-91354 · #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391) (submitted; review pending).
+
+### QWM-08 — Uniform Average Mixing of Continuous-Time Quantum Walks on Wheel Graphs
+
+All ordinary adjacency wheels W_n=K_1∨C_n admit global random-time uniform average mixing exactly when n≠4 (n≥3 rim vertices). At most floor(n/2)+1 positive observation times after any prescribed bound; exact laws supported on the discrete hub clock; no atomless exact law; explicit 1/20 error-gap obstruction for W_4.
+
+[English](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-en.pdf) · [中文](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-zh.pdf) · [Mathematical supplement](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-supplement.pdf) · [Edition](https://github.com/Quantum4242/wheel-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/wheel-uniform-mixing/blob/ba106bfb8638238c9ea61abb77fb36851768fd54/VERIFICATION.md) · [Repository](https://github.com/Quantum4242/wheel-uniform-mixing)
+
+**Status:** 680 modules, 64,304 Lean source lines; complete fresh local compilation and stock LeanChecker replay passed with pinned upstream dependencies. Prior GitHub CI stopped on runner termination; no successful CI claim. No journal peer review.
 
 ## Related mathematical work
 
