@@ -20,6 +20,7 @@ The series index below remains independent. The map also tracks external papers,
 - **Structural Cayley criteria:** Hamming quotients, Walsh clocks, inverse design and coupled ordinary graphs (QWM-09).
 - **Complement product rigidity:** all-time converse and mixed Hamming complement classification (QWM-10).
 - **Strong-product mixing and resources:** depth-invariant four-mode mixing and finite readout budgets, all-depth path classification (QWM-11).
+- **Complete bipartite strong-product classification:** four mixing modes and sharp observation budgets (QWM-12).
 - **Mathematical tools:** reusable matrix inequalities, exact algebra, and checkable proofs.
 
 ## Core research papers
@@ -113,6 +114,14 @@ Four-mode and fixed approximate-support invariance at every positive strong-prod
 [English](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/blob/1936128a00a19f2a51b5ffbfe6a838cb7e2179cd/formal/ENDPOINTS.md) · [Repository](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing)
 
 **Status:** 148 project modules, 13,864 Lean source lines (including reused modules); fresh local compilation and official LeanChecker replay passed with 536 standard-only axiom reports. Pinned Mathlib cache reused; independent GitHub CI clean compilation and kernel replay also passed. No journal peer review. [GitHub replay](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/actions/runs/52968684516).
+
+### QWM-12 — Uniform Mixing and Observation Budgets in Strong Products of Complete Bipartite Graphs
+
+Full four-mode classification for arbitrary nonempty strong products of complete bipartite graphs and sharp least fixed approximate observation budgets; factor marginals, non-torsion path-pair saturation, claw powers, and nine forbidden subproducts.
+
+[English](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/blob/19111c60a41c0afef2cd6030450733f5e0045bc8/formal/ENDPOINTS.md) · [Repository](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing)
+
+**Status:** 189 modules from a new local output directory compiled and officially replayed, 739 standard axiom reports; 41 new modules and 148 frozen reused modules. Exact P3 strong P3 exclusion explicitly uses the classical Gelfond–Schneider special case; the budget endpoint has no such premise. Public CI repetition in progress; no journal peer review. [GitHub verification](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/actions/runs/52990865750).
 
 ## Related mathematical work
 
