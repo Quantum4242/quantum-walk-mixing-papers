@@ -112,7 +112,7 @@ Four-mode and fixed approximate-support invariance at every positive strong-prod
 
 [English](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/blob/1936128a00a19f2a51b5ffbfe6a838cb7e2179cd/formal/ENDPOINTS.md) · [Repository](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing)
 
-**Status:** 148 project modules, 13,864 Lean source lines (including reused modules); fresh local compilation and official LeanChecker replay passed with 536 standard-only axiom reports. Pinned Mathlib cache reused; GitHub CI in progress. No journal peer review.
+**Status:** 148 project modules, 13,864 Lean source lines (including reused modules); fresh local compilation and official LeanChecker replay passed with 536 standard-only axiom reports. Pinned Mathlib cache reused; independent GitHub CI clean compilation and kernel replay also passed. No journal peer review. [GitHub replay](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/actions/runs/52968684516).
 
 ## Related mathematical work
 

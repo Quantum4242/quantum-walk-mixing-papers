@@ -112,7 +112,7 @@ Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分
 
 [英文](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/blob/1936128a00a19f2a51b5ffbfe6a838cb7e2179cd/formal/ENDPOINTS.md) · [仓库](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing)
 
-**状态:** 148 个项目模块，13,864 行 Lean 源码（含复用模块）；固定 Mathlib 缓存下全新本地编译及官方 LeanChecker 重放通过，536 项公理报告仅涉及标准公理。GitHub CI 正在运行，尚无期刊同行评审。
+**状态:** 148 个项目模块，13,864 行 Lean 源码（含复用模块）；固定 Mathlib 缓存下全新本地编译及官方 LeanChecker 重放通过，536 项公理报告仅涉及标准公理。独立 GitHub CI 全新编译和内核重放亦通过，尚无期刊同行评审。 [GitHub 验证](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/actions/runs/52968684516)。
 
 ## 相关数学成果
 
