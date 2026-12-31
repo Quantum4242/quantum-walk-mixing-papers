@@ -146,15 +146,15 @@
       "title": "Uniform mixing on Hamming quotients and exponent-four Cayley graphs",
       "zh": "Hamming 商图与指数四凯莱图的均匀混合",
       "repo": "hamming-cayley-uniform-mixing",
-      "edition": "v1.0.0",
-      "en": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-en.pdf",
-      "cn": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf",
+      "edition": "v1.0.0; manuscript revision 2027-01-01",
+      "en": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/60fb7b7a7acf4f0a1c1452546d9837e45a9fdbc5/paper-en.pdf",
+      "cn": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/60fb7b7a7acf4f0a1c1452546d9837e45a9fdbc5/paper-zh.pdf",
       "release": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/tag/v1.0.0",
       "verify": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/355bc823b7ee55742e378cb5a446f890dd003bce/verification/ACCEPTANCE.md",
-      "scope": "Natural Hamming zero-coset criterion; all-time low-density quotient and independent-direction classifications, dyadic Walsh permutation clocks, rank-one inverse design and coupled ordinary graphs with a two-time sampling minimum. No unrestricted structural Q2 or general Q4 claim.",
-      "scopeZh": "Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分类、二进制 Walsh 置换时钟、秩一逆向设计、跨块普通图两点随机混合最小支持。未宣称解决一般结构性 Q2 或 Q4。",
-      "status": "148 project modules (98 research modules), staged clean compilation and stock LeanChecker replay passed; 728 standard-only reports, including 485 research reports. Pinned Mathlib caches reused. Analytic supplements marked separately; not journal peer review.",
-      "statusZh": "148 个项目模块（98个新研究模块）分阶段清洁编译和官方 LeanChecker 重放通过；728 项标准公理报告（其中485项新研究报告）。复用固定 Mathlib 缓存，解析补充另行标明，尚无期刊同行评审。"
+      "scope": "Natural Hamming zero-coset criterion; all-time low-density quotient and independent-direction classifications, dyadic Walsh permutation clocks, rank-one inverse design and coupled ordinary graphs with a two-time sampling minimum. No unrestricted structural Q2 or general Q4 claim. Explicit general joint relation-code criterion and four-mode bridge in manuscript revision; QWM-06 reused.",
+      "scopeZh": "Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分类、二进制 Walsh 置换时钟、秩一逆向设计、跨块普通图两点随机混合最小支持。未宣称解决一般结构性 Q2 或 Q4。 修订版明确给出通用联合关系码判据及四类混合归约，复用 QWM-06。",
+      "status": "148 project modules (98 research modules), staged clean compilation and stock LeanChecker replay passed; 728 standard-only reports, including 485 research reports. Pinned Mathlib caches reused. Analytic supplements marked separately; not journal peer review. The 1 January 2027 manuscript revision explicitly states the general joint relation-code criterion and four-mode bridge; QWM-06 is reused, and the separately archived 14 adapter modules (75 standard-only reports) retain their recorded verification boundaries.",
+      "statusZh": "148 个项目模块（98个新研究模块）分阶段清洁编译和官方 LeanChecker 重放通过；728 项标准公理报告（其中485项新研究报告）。复用固定 Mathlib 缓存，解析补充另行标明，尚无期刊同行评审。 2027年1月1日修订版在正文明确给出通用联合关系码判据和四类混合归约；复用 QWM-06，另附此前认证的14个适配模块（75项标准公理报告）及其验证边界。"
     },
     {
       "id": "QWM-10",

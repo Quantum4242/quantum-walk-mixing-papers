@@ -95,9 +95,11 @@ All ordinary adjacency wheels W_n=K_1∨C_n admit global random-time uniform ave
 
 Natural Hamming zero-coset criterion; all-time low-density quotient and independent-direction classifications, dyadic Walsh permutation clocks, rank-one inverse design and coupled ordinary graphs with a two-time sampling minimum. No unrestricted structural Q2 or general Q4 claim.
 
-[English](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/355bc823b7ee55742e378cb5a446f890dd003bce/verification/ACCEPTANCE.md) · [Repository](https://github.com/Quantum4242/hamming-cayley-uniform-mixing)
+[English](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/60fb7b7a7acf4f0a1c1452546d9837e45a9fdbc5/paper-en.pdf) · [中文](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/60fb7b7a7acf4f0a1c1452546d9837e45a9fdbc5/paper-zh.pdf) · [Original release v1.0.0](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/355bc823b7ee55742e378cb5a446f890dd003bce/verification/ACCEPTANCE.md) · [Repository](https://github.com/Quantum4242/hamming-cayley-uniform-mixing)
 
-**Status:** 148 project modules (98 research modules), staged clean compilation and stock LeanChecker replay passed; 728 standard-only reports, including 485 research reports. Pinned Mathlib caches reused. Analytic supplements marked separately; not journal peer review.
+[Relation criterion supplement](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/60fb7b7a7acf4f0a1c1452546d9837e45a9fdbc5/supplement/relation-criterion/README.md)
+
+**Status:** 148 project modules (98 research modules), staged clean compilation and stock LeanChecker replay passed; 728 standard-only reports, including 485 research reports. Pinned Mathlib caches reused. Analytic supplements marked separately; not journal peer review. The 1 January 2027 manuscript revision explicitly states the general joint relation-code criterion and four-mode bridge; QWM-06 is reused, and the separately archived 14 adapter modules (75 standard-only reports) retain their recorded verification boundaries.
 
 ### QWM-10 — Clock rigidity and uniform mixing of complements of Cartesian products
 

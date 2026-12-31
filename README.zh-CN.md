@@ -95,9 +95,11 @@
 
 Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分类、二进制 Walsh 置换时钟、秩一逆向设计、跨块普通图两点随机混合最小支持。未宣称解决一般结构性 Q2 或 Q4。
 
-[英文](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/355bc823b7ee55742e378cb5a446f890dd003bce/verification/ACCEPTANCE.md) · [仓库](https://github.com/Quantum4242/hamming-cayley-uniform-mixing)
+[英文](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/60fb7b7a7acf4f0a1c1452546d9837e45a9fdbc5/paper-en.pdf) · [中文](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/60fb7b7a7acf4f0a1c1452546d9837e45a9fdbc5/paper-zh.pdf) · [原发行版 v1.0.0](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/355bc823b7ee55742e378cb5a446f890dd003bce/verification/ACCEPTANCE.md) · [仓库](https://github.com/Quantum4242/hamming-cayley-uniform-mixing)
 
-**状态:** 148 个项目模块（98个新研究模块）分阶段清洁编译和官方 LeanChecker 重放通过；728 项标准公理报告（其中485项新研究报告）。复用固定 Mathlib 缓存，解析补充另行标明，尚无期刊同行评审。
+[通用判据验证补充](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/60fb7b7a7acf4f0a1c1452546d9837e45a9fdbc5/supplement/relation-criterion/README.md)
+
+**状态:** 148 个项目模块（98个新研究模块）分阶段清洁编译和官方 LeanChecker 重放通过；728 项标准公理报告（其中485项新研究报告）。复用固定 Mathlib 缓存，解析补充另行标明，尚无期刊同行评审。 2027年1月1日修订版在正文明确给出通用联合关系码判据和四类混合归约；复用 QWM-06，另附此前认证的14个适配模块（75项标准公理报告）及其验证边界。
 
 ### QWM-10 — 笛卡尔积补图的时钟刚性与均匀混合
 
