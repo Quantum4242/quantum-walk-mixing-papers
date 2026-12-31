@@ -174,6 +174,23 @@
       "statusZh": "72 个项目模块（70个新研究模块）清洁编译和官方 LeanChecker 重放通过，338 项标准公理报告。复用固定 Mathlib 缓存；另一条算术证明路线为解析补充，尚无期刊同行评审。"
     },
     {
+      "id": "QWM-11",
+      "category": "core",
+      "year": 2026,
+      "title": "Uniform Mixing and Readout Resources on Strong Products with Four-Cycles",
+      "zh": "四环强积图的均匀混合与读出资源",
+      "repo": "four-cycle-strong-product-uniform-mixing",
+      "edition": "v1.0.0",
+      "en": "https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-en.pdf",
+      "cn": "https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf",
+      "release": "https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/tag/v1.0.0",
+      "verify": "https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/blob/1936128a00a19f2a51b5ffbfe6a838cb7e2179cd/formal/ENDPOINTS.md",
+      "scope": "Four-mode and fixed approximate-support invariance at every positive strong-product depth; all-depth path classification, exact clock rigidity and finite spectral saturation. Optimal waiting-time exponents and sharp finite-support tradeoffs are analytic.",
+      "scopeZh": "任意正层数四环强积的四种均匀混合及固定近似支持预算不变性；强积路径全参数分类、精确时钟刚性及有限谱饱和判据。最优等待时间指数与锐阶采样折中为解析证明。",
+      "status": "148 project modules, 13,864 Lean source lines (including reused modules); fresh local compilation and official LeanChecker replay passed with 536 standard-only axiom reports. Pinned Mathlib cache reused; GitHub CI in progress. No journal peer review.",
+      "statusZh": "148 个项目模块，13,864 行 Lean 源码（含复用模块）；固定 Mathlib 缓存下全新本地编译及官方 LeanChecker 重放通过，536 项公理报告仅涉及标准公理。GitHub CI 正在运行，尚无期刊同行评审。"
+    },
+    {
       "id": "QWM-R01",
       "category": "related",
       "year": 2026,

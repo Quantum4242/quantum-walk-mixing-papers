@@ -19,6 +19,7 @@
 - **图族分类**：轮图随机时间均匀平均混合完整分类及强制时钟刚性（QWM-08）。
 - **Cayley 图结构判据**：Hamming 商、Walsh 时钟、逆向设计及跨块普通图（QWM-09）。
 - **笛卡尔积补图刚性**：全时刻逆定理及混合 Hamming 补图分类（QWM-10）。
+- **强积混合与资源**：四种混合及有限预算层数不变性、强积路径全参数分类（QWM-11）。
 - **数学工具**：可复用矩阵不等式、精确代数和可检查证明。
 
 ## 核心研究论文
@@ -104,6 +105,14 @@ Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分
 [英文](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/blob/9d0a6c40f77450150c95c098bc22832c3b69407d/FORMALIZATION.md) · [仓库](https://github.com/Quantum4242/cartesian-complement-uniform-mixing)
 
 **状态:** 72 个项目模块（70个新研究模块）清洁编译和官方 LeanChecker 重放通过，338 项标准公理报告。复用固定 Mathlib 缓存；另一条算术证明路线为解析补充，尚无期刊同行评审。
+
+### QWM-11 — 四环强积图的均匀混合与读出资源
+
+任意正层数四环强积的四种均匀混合及固定近似支持预算不变性；强积路径全参数分类、精确时钟刚性及有限谱饱和判据。最优等待时间指数与锐阶采样折中为解析证明。
+
+[英文](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/blob/1936128a00a19f2a51b5ffbfe6a838cb7e2179cd/formal/ENDPOINTS.md) · [仓库](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing)
+
+**状态:** 148 个项目模块，13,864 行 Lean 源码（含复用模块）；固定 Mathlib 缓存下全新本地编译及官方 LeanChecker 重放通过，536 项公理报告仅涉及标准公理。GitHub CI 正在运行，尚无期刊同行评审。
 
 ## 相关数学成果
 

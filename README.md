@@ -19,6 +19,7 @@ The series index below remains independent. The map also tracks external papers,
 - **Graph-family classification:** complete wheel-graph random-time uniform average mixing and sampling-clock rigidity (QWM-08).
 - **Structural Cayley criteria:** Hamming quotients, Walsh clocks, inverse design and coupled ordinary graphs (QWM-09).
 - **Complement product rigidity:** all-time converse and mixed Hamming complement classification (QWM-10).
+- **Strong-product mixing and resources:** depth-invariant four-mode mixing and finite readout budgets, all-depth path classification (QWM-11).
 - **Mathematical tools:** reusable matrix inequalities, exact algebra, and checkable proofs.
 
 ## Core research papers
@@ -104,6 +105,14 @@ All-real-time complement converse for regular Cartesian products; four-mode clas
 [English](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/blob/9d0a6c40f77450150c95c098bc22832c3b69407d/FORMALIZATION.md) · [Repository](https://github.com/Quantum4242/cartesian-complement-uniform-mixing)
 
 **Status:** 72 project modules (70 research modules), clean compilation and stock LeanChecker replay passed; 338 standard-only research axiom reports. Pinned Mathlib caches reused; alternative arithmetic route is analytic; not journal peer review.
+
+### QWM-11 — Uniform Mixing and Readout Resources on Strong Products with Four-Cycles
+
+Four-mode and fixed approximate-support invariance at every positive strong-product depth; all-depth path classification, exact clock rigidity and finite spectral saturation. Optimal waiting-time exponents and sharp finite-support tradeoffs are analytic.
+
+[English](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing/blob/1936128a00a19f2a51b5ffbfe6a838cb7e2179cd/formal/ENDPOINTS.md) · [Repository](https://github.com/Quantum4242/four-cycle-strong-product-uniform-mixing)
+
+**Status:** 148 project modules, 13,864 Lean source lines (including reused modules); fresh local compilation and official LeanChecker replay passed with 536 standard-only axiom reports. Pinned Mathlib cache reused; GitHub CI in progress. No journal peer review.
 
 ## Related mathematical work
 
