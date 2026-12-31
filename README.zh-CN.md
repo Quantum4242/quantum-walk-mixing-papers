@@ -17,6 +17,8 @@
 - **一般判定理论**：瞬时与随机时间均匀混合的有限代数谱判据（QWM-06）。
 - **谱结构反例**：具有全局瞬时均匀混合的非整数谱 Cayley 图族（QWM-07）。
 - **图族分类**：轮图随机时间均匀平均混合完整分类及强制时钟刚性（QWM-08）。
+- **Cayley 图结构判据**：Hamming 商、Walsh 时钟、逆向设计及跨块普通图（QWM-09）。
+- **笛卡尔积补图刚性**：全时刻逆定理及混合 Hamming 补图分类（QWM-10）。
 - **数学工具**：可复用矩阵不等式、精确代数和可检查证明。
 
 ## 核心研究论文
@@ -87,6 +89,22 @@
 
 **状态:** 680 个模块、64,304 行 Lean 源码；固定上游依赖下全新本地编译与官方 LeanChecker 全量重放通过。先前 GitHub CI 因运行器终止中断，不声称 CI 通过；尚无期刊同行评审。
 
+### QWM-09 — Hamming 商图与指数四凯莱图的均匀混合
+
+Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分类、二进制 Walsh 置换时钟、秩一逆向设计、跨块普通图两点随机混合最小支持。未宣称解决一般结构性 Q2 或 Q4。
+
+[英文](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/355bc823b7ee55742e378cb5a446f890dd003bce/verification/ACCEPTANCE.md) · [仓库](https://github.com/Quantum4242/hamming-cayley-uniform-mixing)
+
+**状态:** 148 个项目模块（98个新研究模块）分阶段清洁编译和官方 LeanChecker 重放通过；728 项标准公理报告（其中485项新研究报告）。复用固定 Mathlib 缓存，解析补充另行标明，尚无期刊同行评审。
+
+### QWM-10 — 笛卡尔积补图的时钟刚性与均匀混合
+
+正则图笛卡尔积补图的全实时间逆定理；混合 Hamming 补图四种混合形式的完整分类；精确与近似采样刚性及重复因子障碍。
+
+[英文](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/blob/9d0a6c40f77450150c95c098bc22832c3b69407d/FORMALIZATION.md) · [仓库](https://github.com/Quantum4242/cartesian-complement-uniform-mixing)
+
+**状态:** 72 个项目模块（70个新研究模块）清洁编译和官方 LeanChecker 重放通过，338 项标准公理报告。复用固定 Mathlib 缓存；另一条算术证明路线为解析补充，尚无期刊同行评审。
+
 ## 相关数学成果
 
 ### QWM-R01 — 实正交矩阵最大元素绝对值的锐下界
@@ -122,4 +140,4 @@
 - 引用请使用每篇论文的原始标题和明确版本。已知在先、同期和重合成果在原文中注明；欢迎有依据的纠错。
 - 本索引作为轻量主页，仅收录已经公开的材料。后续只在形成实质性、完整且审查通过的研究成果时加入新论文。各原仓库的许可独立生效。
 
-最近核对：2026-12-30。
+最近核对：2026-12-31。

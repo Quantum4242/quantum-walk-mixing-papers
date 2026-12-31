@@ -17,6 +17,8 @@ The series index below remains independent. The map also tracks external papers,
 - **General decision theory:** finite algebraic spectral tests for instantaneous and random-time uniform mixing (QWM-06).
 - **Spectral counterexamples:** nonintegral Cayley graph families with exact global instantaneous mixing (QWM-07).
 - **Graph-family classification:** complete wheel-graph random-time uniform average mixing and sampling-clock rigidity (QWM-08).
+- **Structural Cayley criteria:** Hamming quotients, Walsh clocks, inverse design and coupled ordinary graphs (QWM-09).
+- **Complement product rigidity:** all-time converse and mixed Hamming complement classification (QWM-10).
 - **Mathematical tools:** reusable matrix inequalities, exact algebra, and checkable proofs.
 
 ## Core research papers
@@ -87,6 +89,22 @@ All ordinary adjacency wheels W_n=K_1∨C_n admit global random-time uniform ave
 
 **Status:** 680 modules, 64,304 Lean source lines; complete fresh local compilation and stock LeanChecker replay passed with pinned upstream dependencies. Prior GitHub CI stopped on runner termination; no successful CI claim. No journal peer review.
 
+### QWM-09 — Uniform mixing on Hamming quotients and exponent-four Cayley graphs
+
+Natural Hamming zero-coset criterion; all-time low-density quotient and independent-direction classifications, dyadic Walsh permutation clocks, rank-one inverse design and coupled ordinary graphs with a two-time sampling minimum. No unrestricted structural Q2 or general Q4 claim.
+
+[English](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/355bc823b7ee55742e378cb5a446f890dd003bce/verification/ACCEPTANCE.md) · [Repository](https://github.com/Quantum4242/hamming-cayley-uniform-mixing)
+
+**Status:** 148 project modules (98 research modules), staged clean compilation and stock LeanChecker replay passed; 728 standard-only reports, including 485 research reports. Pinned Mathlib caches reused. Analytic supplements marked separately; not journal peer review.
+
+### QWM-10 — Clock rigidity and uniform mixing of complements of Cartesian products
+
+All-real-time complement converse for regular Cartesian products; four-mode classification of mixed Hamming complements; exact and approximate law rigidity and repeated-factor obstructions.
+
+[English](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/cartesian-complement-uniform-mixing/blob/9d0a6c40f77450150c95c098bc22832c3b69407d/FORMALIZATION.md) · [Repository](https://github.com/Quantum4242/cartesian-complement-uniform-mixing)
+
+**Status:** 72 project modules (70 research modules), clean compilation and stock LeanChecker replay passed; 338 standard-only research axiom reports. Pinned Mathlib caches reused; alternative arithmetic route is analytic; not journal peer review.
+
 ## Related mathematical work
 
 ### QWM-R01 — Sharp Entrywise Bounds for Real Orthogonal Matrices
@@ -122,4 +140,4 @@ Explicit half-integer 17-time readout; prior existence and support upper bound c
 - Cite the original paper title and a specific edition. Prior and contemporaneous overlapping work is credited in the individual manuscripts. Evidence-based corrections are welcome.
 - This lightweight index only links to public materials. New papers are added after substantial coherent progress and a satisfactory provenance, proof, and reproducibility review. The original repositories retain their own licenses.
 
-Last checked: 2026-12-30.
+Last checked: 2026-12-31.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "papers": [
     {
       "id": "QWM-01",
@@ -138,6 +138,40 @@
       "scopeZh": "全体普通邻接轮图 W_n=K_1∨C_n（n≥3 为外环顶点数）具有全局随机时间均匀平均混合当且仅当 n≠4。任意等待下界后至多 ⌊n/2⌋+1 个正观测时刻；精确采样分布集中于离散中心时钟，排除无原子分布；W_4 存在显式 1/20 偏差下界。",
       "status": "680 modules, 64,304 Lean source lines; complete fresh local compilation and stock LeanChecker replay passed with pinned upstream dependencies. Prior GitHub CI stopped on runner termination; no successful CI claim. No journal peer review.",
       "statusZh": "680 个模块、64,304 行 Lean 源码；固定上游依赖下全新本地编译与官方 LeanChecker 全量重放通过。先前 GitHub CI 因运行器终止中断，不声称 CI 通过；尚无期刊同行评审。"
+    },
+    {
+      "id": "QWM-09",
+      "category": "core",
+      "year": 2026,
+      "title": "Uniform mixing on Hamming quotients and exponent-four Cayley graphs",
+      "zh": "Hamming 商图与指数四凯莱图的均匀混合",
+      "repo": "hamming-cayley-uniform-mixing",
+      "edition": "v1.0.0",
+      "en": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-en.pdf",
+      "cn": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf",
+      "release": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/releases/tag/v1.0.0",
+      "verify": "https://github.com/Quantum4242/hamming-cayley-uniform-mixing/blob/355bc823b7ee55742e378cb5a446f890dd003bce/verification/ACCEPTANCE.md",
+      "scope": "Natural Hamming zero-coset criterion; all-time low-density quotient and independent-direction classifications, dyadic Walsh permutation clocks, rank-one inverse design and coupled ordinary graphs with a two-time sampling minimum. No unrestricted structural Q2 or general Q4 claim.",
+      "scopeZh": "Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分类、二进制 Walsh 置换时钟、秩一逆向设计、跨块普通图两点随机混合最小支持。未宣称解决一般结构性 Q2 或 Q4。",
+      "status": "148 project modules (98 research modules), staged clean compilation and stock LeanChecker replay passed; 728 standard-only reports, including 485 research reports. Pinned Mathlib caches reused. Analytic supplements marked separately; not journal peer review.",
+      "statusZh": "148 个项目模块（98个新研究模块）分阶段清洁编译和官方 LeanChecker 重放通过；728 项标准公理报告（其中485项新研究报告）。复用固定 Mathlib 缓存，解析补充另行标明，尚无期刊同行评审。"
+    },
+    {
+      "id": "QWM-10",
+      "category": "core",
+      "year": 2026,
+      "title": "Clock rigidity and uniform mixing of complements of Cartesian products",
+      "zh": "笛卡尔积补图的时钟刚性与均匀混合",
+      "repo": "cartesian-complement-uniform-mixing",
+      "edition": "v1.0.0",
+      "en": "https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-en.pdf",
+      "cn": "https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf",
+      "release": "https://github.com/Quantum4242/cartesian-complement-uniform-mixing/releases/tag/v1.0.0",
+      "verify": "https://github.com/Quantum4242/cartesian-complement-uniform-mixing/blob/9d0a6c40f77450150c95c098bc22832c3b69407d/FORMALIZATION.md",
+      "scope": "All-real-time complement converse for regular Cartesian products; four-mode classification of mixed Hamming complements; exact and approximate law rigidity and repeated-factor obstructions.",
+      "scopeZh": "正则图笛卡尔积补图的全实时间逆定理；混合 Hamming 补图四种混合形式的完整分类；精确与近似采样刚性及重复因子障碍。",
+      "status": "72 project modules (70 research modules), clean compilation and stock LeanChecker replay passed; 338 standard-only research axiom reports. Pinned Mathlib caches reused; alternative arithmetic route is analytic; not journal peer review.",
+      "statusZh": "72 个项目模块（70个新研究模块）清洁编译和官方 LeanChecker 重放通过，338 项标准公理报告。复用固定 Mathlib 缓存；另一条算术证明路线为解析补充，尚无期刊同行评审。"
     },
     {
       "id": "QWM-R01",
