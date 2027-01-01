@@ -32,7 +32,7 @@
 
 [英文](https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/PathUAM-CP529-main-en.pdf) · [中文](https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/PathUAM-CP529-main-zh.pdf) · [版本](https://github.com/Quantum4242/path-uniform-mixing-classification/releases/tag/v1.0.1) · [复现与审查](https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/REPRODUCIBILITY.md) · [仓库](https://github.com/Quantum4242/path-uniform-mixing-classification)
 
-**状态:** 历史 Lean 生产认证已通过；增强独立内核重放及第三方全新项目重放尚未完成。论文已注明同期重合研究。
+**状态:** 历史 Lean 生产认证已通过；增强独立内核重放及第三方全新项目重放尚未完成。论文已注明同期重合研究。 CP492 冻结证据记录1209/1209模块、9957项模块及9984项根审计目标（有重叠）。OQP A60 将本成果列为四项候选证明之一；其 Lean verified 徽章对应 Kuprel 的独立形式化，并非本成果。
 
 ### QWM-02 — 全体环图上连续时间量子行走的均匀平均混合
 
@@ -40,7 +40,7 @@
 
 [英文](https://github.com/Quantum4242/cycle-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/cycle-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/cycle-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/cycle-uniform-mixing/actions/runs/51961093053) · [仓库](https://github.com/Quantum4242/cycle-uniform-mixing)
 
-**状态:** 361 个 Lean 模块全新编译与独立重放通过；OQP #225 已获得维护者审查，不等于期刊同行评审。
+**状态:** 361/361 项目模块独立 GitHub CI 全新编译及官方重放通过，未复用已验证项目对象。OQP #225 维护者通读正文及补充证明、重跑算术检查并独立数值复核；静态核查 Lean 命题，未重新编译。列入 A60 其他图族剩余问题的进展，不是独立 OQP 认证徽章或期刊同行评审。
 
 ### QWM-03 — 完全图与完全二部图笛卡尔积上的均匀平均混合
 
@@ -48,7 +48,7 @@
 
 [英文](https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-en.pdf) · [中文](https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-zh.pdf) · [版本](https://github.com/Quantum4242/cartesian-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/cartesian-uniform-mixing/blob/7187eebf636bc6a97cc0a6a2cee584f3fb99459f/VERIFICATION.md) · [仓库](https://github.com/Quantum4242/cartesian-uniform-mixing)
 
-**状态:** 49 个 Lean 模块、154 项标准公理审计；本地全新验证及 GitHub 重放通过。
+**状态:** 49 个 Lean 模块、154 项标准公理审计；本地全新验证及 GitHub 重放通过。 OQP A60 引述本图族成果；该引述不等于独立外部验收或重放。
 
 ### QWM-04 — 有理线性独立谱间隙下的局部瞬时均匀混合
 
@@ -56,7 +56,7 @@
 
 [英文](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/download/v1.0.0/independent-mixing-en.pdf) · [中文](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/download/v1.0.0/independent-mixing-zh.pdf) · [版本](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/actions/runs/52450351915) · [仓库](https://github.com/Quantum4242/local-instantaneous-uniform-mixing)
 
-**状态:** GitHub 三项验证通过；不主张一般全局均匀混合分类。
+**状态:** 101 个项目源码模块（95 个旧格式及6个接口/链接模块）；GitHub 三项验证通过。局部主分类与同步定理使用已链接的固定版本公开 Schanuel 定理，无新增公理；未全新独立重放1710个上游证明模块。不主张一般全局分类，两个解析构造也未单独形式化。
 
 ### QWM-05 — 加权仿射平面量子行走的均匀混合与采样刚性
 
@@ -64,7 +64,7 @@
 
 [英文](https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/download/v1.0.0/affine-mixing-en.pdf) · [中文](https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/download/v1.0.0/affine-mixing-zh.pdf) · [版本](https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/affine-plane-uniform-mixing/actions/runs/52459338210) · [仓库](https://github.com/Quantum4242/affine-plane-uniform-mixing)
 
-**状态:** 52 个 Lean 模块、184 项标准公理审计、两项 CI 通过；部分采样与算术推论仅有解析证明。
+**状态:** 52 个 Lean 模块、184 项标准公理审计、两项 CI 通过；部分采样与算术推论仅有解析证明。 52模块修订版 GitHub 第2次运行成功；解析第5节任意秩特征消除显式假设 Schanuel，未端到端 Lean 认证。
 
 ### QWM-06 — 有限维代数哈密顿量瞬时与随机时间均匀混合的可判定性
 
@@ -72,7 +72,7 @@
 
 [英文](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md) · [仓库](https://github.com/Quantum4242/quantum-uniform-mixing-decidability)
 
-**状态:** 80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。
+**状态:** 80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。 链接判定定理使用已公开具名 Schanuel 证明，无新增公理；完整上游重放不在此次认证范围内。Python 原型不等同于已形式化的一般量词消去求解器。
 
 ### QWM-07 — 具有瞬时均匀混合的非整数谱 Cayley 图
 
@@ -82,7 +82,7 @@
 
 **状态:** 15 个项目模块本地全新编译和官方 LeanChecker 重放通过，独立 GitHub 全新复验亦通过；仅标准公理。解析推广另行说明，尚无期刊同行评审。 [GitHub 验证](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255)。
 
-**投稿：** [Physics Commons PC-91354 · #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391)（已提交，待审查）。
+**投稿：** [Physics Commons PC-91354 · #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391)（2026年12月30日以 AI-checked 状态接收并列入贡献记录；领域专家评审待进行，非期刊同行评审）。
 
 ### QWM-08 — 轮图上连续时间量子行走的均匀平均混合
 
@@ -90,7 +90,7 @@
 
 [英文](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-en.pdf) · [中文](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-zh.pdf) · [数学补充证明](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-supplement.pdf) · [版本](https://github.com/Quantum4242/wheel-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/wheel-uniform-mixing/blob/ba106bfb8638238c9ea61abb77fb36851768fd54/VERIFICATION.md) · [仓库](https://github.com/Quantum4242/wheel-uniform-mixing)
 
-**状态:** 680 个模块、64,304 行 Lean 源码；固定上游依赖下全新本地编译与官方 LeanChecker 全量重放通过。先前 GitHub CI 因运行器终止中断，不声称 CI 通过；尚无期刊同行评审。
+**状态:** 680 个模块、64,304 行 Lean 源码；固定上游依赖下全新本地编译与官方 LeanChecker 全量重放通过。先前 GitHub CI 因运行器终止中断，不声称 CI 通过；尚无期刊同行评审。 OQP A60 引述轮图成果，该引述不代表独立外部验收或重跑证明。
 
 ### QWM-09 — Hamming 商图与指数四凯莱图的均匀混合
 
@@ -124,7 +124,7 @@ Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分
 
 [英文](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/blob/19111c60a41c0afef2cd6030450733f5e0045bc8/formal/ENDPOINTS.md) · [仓库](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing)
 
-**状态:** 189个模块全新本地编译及官方内核重放通过，739项标准公理报告；41个新增模块，148个冻结复用模块。路径对精确否定显式使用经典 Gelfond–Schneider 特例，预算总定理无此前提。独立公开 GitHub CI 全新编译与内核重放亦通过（189模块、739项标准公理报告），尚无期刊同行评审。 [GitHub 验证](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/actions/runs/52990865750)。
+**状态:** 189个模块全新本地编译及官方内核重放通过，739项标准公理报告；41个新增模块，148个冻结复用模块。路径对精确否定显式使用经典 Gelfond–Schneider 特例，预算总定理无此前提。独立公开 GitHub CI 全新编译与内核重放亦通过（189模块、739项标准公理报告），尚无期刊同行评审。 外部 Gelfond–Schneider 定理本身未在此证明包认证。 [GitHub 验证](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/actions/runs/52990865750)。
 
 ### QWM-13 — 强积图的量子概率多重分形与对数时间信息尺度
 
@@ -132,7 +132,13 @@ Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分
 
 [英文](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/strong-power-quantum-multifractals/blob/f4da352ab09661d62e801a9a28a02a88f258c24c/verification/CI-REPORT.md) · [仓库](https://github.com/Quantum4242/strong-power-quantum-multifractals)
 
-**状态:** 七组编号主定理及四环显式符号奇异谱在所述假设下已形式化；332/332 固定源码（331 个研究模块及1个复用依赖）全新编译和官方 LeanChecker 独立重放通过，1299 项项目标准公理报告及2项单独固定 Matveev 依赖标准公理报告通过。额外解析/计算补充有明确边界，无期刊同行评审。
+**状态:** 七组编号主定理及四环显式符号奇异谱在所述假设下已形式化；332/332 固定源码（331 个研究模块及1个复用依赖）全新编译和官方 LeanChecker 独立重放通过，1299 项项目标准公理报告及2项单独固定 Matveev 依赖标准公理报告通过。额外解析/计算补充有明确边界，无期刊同行评审。 固定验证报告记录全新 CI 运行53111258244、任务164465506438成功完成。
+
+## 外部平台记录
+
+[OQP A60](https://openquantumproblems.com/p/A60) · [OQP 贡献及审查列表](https://openquantumproblems.com/contributors) · [环图提交及维护者意见 #225](https://github.com/jpbruneton/open_quantum_problems/issues/225) · [Physics Commons PC-91354 接收决定 #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391)。
+
+最新公开 GitHub 发行标签：QWM-01 为 v1.0.1；QWM-02–13 为 v1.0.0，QWM-09 另链接1月1日固定提交修订稿；QWM-R01 学术归属更正版为 v1.1.1。发行版、仓库验证、平台收录或接收、专家评审及期刊发表是不同状态。以上记录不证明期刊或独立领域专家验收；没有外部记录链接者的外部验收状态未核实。
 
 ## 相关数学成果
 
