@@ -16,8 +16,8 @@
       "verify": "https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/REPRODUCIBILITY.md",
       "scope": "All-length arithmetic classification for paths; prescribed algebraic-step grid existence and a finite support upper bound.",
       "scopeZh": "路径图全长度算术分类、预定代数步长网格上的存在性与有限采样支持数上界。",
-      "status": "Historical Lean production certification completed; enhanced independent kernel replay and third-party fresh-project replay remain incomplete. Credits contemporaneous overlapping work.",
-      "statusZh": "历史 Lean 生产认证已通过；增强独立内核重放及第三方全新项目重放尚未完成。论文已注明同期重合研究。"
+      "status": "Historical Lean production certification completed; enhanced independent kernel replay and third-party fresh-project replay remain incomplete. Credits contemporaneous overlapping work. Frozen CP492 evidence records 1,209/1,209 modules, 9,957 module and 9,984 root audit targets (overlapping). OQP A60 lists this as one of four claimed proofs; its Lean-verified badge refers to Kuprel's separate development, not this one.",
+      "statusZh": "历史 Lean 生产认证已通过；增强独立内核重放及第三方全新项目重放尚未完成。论文已注明同期重合研究。 CP492 冻结证据记录1209/1209模块、9957项模块及9984项根审计目标（有重叠）。OQP A60 将本成果列为四项候选证明之一；其 Lean verified 徽章对应 Kuprel 的独立形式化，并非本成果。"
     },
     {
       "id": "QWM-02",
@@ -33,8 +33,8 @@
       "verify": "https://github.com/Quantum4242/cycle-uniform-mixing/actions/runs/51961093053",
       "scope": "Every ordinary cycle admits random-time UAM; at most floor(n/2)+1 observation times. This is an upper bound, not a minimum.",
       "scopeZh": "全体普通无权环图均存在随机时间 UAM，至多 ⌊n/2⌋+1 个观测时刻，该上界并非最小采样数。",
-      "status": "361 Lean modules; fresh build and stock replay passed. External maintainer review on OQP #225, not journal peer review.",
-      "statusZh": "361 个 Lean 模块全新编译与独立重放通过；OQP #225 已获得维护者审查，不等于期刊同行评审。"
+      "status": "361/361 project modules freshly compiled and officially replayed on standalone CI with zero checked-object reuse. OQP #225 records maintainer review of the full manuscript/supplement, arithmetic rerun and independent numerical checks; Lean statements inspected, build not rerun externally. Listed as progress on the residual graph-family question of A60, not a separate OQP verification badge or journal peer review.",
+      "statusZh": "361/361 项目模块独立 GitHub CI 全新编译及官方重放通过，未复用已验证项目对象。OQP #225 维护者通读正文及补充证明、重跑算术检查并独立数值复核；静态核查 Lean 命题，未重新编译。列入 A60 其他图族剩余问题的进展，不是独立 OQP 认证徽章或期刊同行评审。"
     },
     {
       "id": "QWM-03",
@@ -50,8 +50,8 @@
       "verify": "https://github.com/Quantum4242/cartesian-uniform-mixing/blob/7187eebf636bc6a97cc0a6a2cee584f3fb99459f/VERIFICATION.md",
       "scope": "Classification of arbitrary unweighted Cartesian products in the stated families, and arbitrary positive direction weights for their two-factor products.",
       "scopeZh": "所述完全图、完全二部图的任意无权笛卡尔积分类，以及两因子积的任意正方向权重分类。",
-      "status": "49 Lean modules, 154 standard-only axiom reports; fresh local and standalone GitHub replays passed.",
-      "statusZh": "49 个 Lean 模块、154 项标准公理审计；本地全新验证及 GitHub 重放通过。"
+      "status": "49 Lean modules, 154 standard-only axiom reports; fresh local and standalone GitHub replays passed. OQP A60 references this graph-family result; no separate external acceptance or replay is established by that mention.",
+      "statusZh": "49 个 Lean 模块、154 项标准公理审计；本地全新验证及 GitHub 重放通过。 OQP A60 引述本图族成果；该引述不等于独立外部验收或重放。"
     },
     {
       "id": "QWM-04",
@@ -67,8 +67,8 @@
       "verify": "https://github.com/Quantum4242/local-instantaneous-uniform-mixing/actions/runs/52450351915",
       "scope": "Local instantaneous uniform mixing classification in the rationally independent supported-gap sector, including synchronization.",
       "scopeZh": "有理独立的可见谱间隙情形下的局部瞬时均匀混合分类及同步定理。",
-      "status": "Three GitHub verification jobs passed; does not classify unrestricted global mixing.",
-      "statusZh": "GitHub 三项验证通过；不主张一般全局均匀混合分类。"
+      "status": "101 custom source modules (95 legacy, six interfaces/linking); three GitHub verification jobs passed. Main local classification and synchronization formalized with the pinned published Schanuel theorem linked; no new axiom, no new independent replay of the entire 1,710-module upstream proof. Unrestricted global classification and separate formalization of two analytic example families are not claimed.",
+      "statusZh": "101 个项目源码模块（95 个旧格式及6个接口/链接模块）；GitHub 三项验证通过。局部主分类与同步定理使用已链接的固定版本公开 Schanuel 定理，无新增公理；未全新独立重放1710个上游证明模块。不主张一般全局分类，两个解析构造也未单独形式化。"
     },
     {
       "id": "QWM-05",
@@ -84,8 +84,8 @@
       "verify": "https://github.com/Quantum4242/affine-plane-uniform-mixing/actions/runs/52459338210",
       "scope": "Four-way exact/approximate, instantaneous/random-time mixing thresholds for a paired-spectrum signed weighted affine-plane family, admissible-time-set transfer, and sampling rigidity.",
       "scopeZh": "配对谱带符号加权仿射平面哈密顿量族的四类混合阈值、任意允许时刻集合上的转换及采样刚性。",
-      "status": "52 Lean modules; 184 standard-only axiom reports; both CI jobs passed. Additional protocol/arithmetic corollaries are analytic.",
-      "statusZh": "52 个 Lean 模块、184 项标准公理审计、两项 CI 通过；部分采样与算术推论仅有解析证明。"
+      "status": "52 Lean modules; 184 standard-only axiom reports; both CI jobs passed. Additional protocol/arithmetic corollaries are analytic. The 52-module revision's GitHub run #2 succeeded; analytic Section 5's arbitrary-rank character exclusion explicitly assumes Schanuel and is not end-to-end Lean verified.",
+      "statusZh": "52 个 Lean 模块、184 项标准公理审计、两项 CI 通过；部分采样与算术推论仅有解析证明。 52模块修订版 GitHub 第2次运行成功；解析第5节任意秩特征消除显式假设 Schanuel，未端到端 Lean 认证。"
     },
     {
       "id": "QWM-06",
@@ -101,8 +101,8 @@
       "verify": "https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md",
       "scope": "Finite time-independent spectral decisions for global instantaneous uniform mixing (Coutinho–Guo 3.3) and exact Borel-law random-time uniform mixing (a specific target in 4.6).",
       "scopeZh": "全局瞬时均匀混合（Coutinho–Guo 3.3）及精确 Borel 随机时间均匀混合（4.6 的特定均匀存在性问题）的有限无时间谱判据。",
-      "status": "80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review.",
-      "statusZh": "80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。"
+      "status": "80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review. The linked decision theorem uses the named published Schanuel proof, without adding an axiom; full upstream replay remains outside this verification. The Python prototype is not a formally verified general QE solver.",
+      "statusZh": "80 个本地模块全新构建与单模块内核重放通过、276 项标准公理审计及 21 个随机时间精确案例通过；复用已构建外部依赖，未进行全部外部依赖独立重放或同行评审。 链接判定定理使用已公开具名 Schanuel 证明，无新增公理；完整上游重放不在此次认证范围内。Python 原型不等同于已形式化的一般量词消去求解器。"
     },
     {
       "id": "QWM-07",
@@ -118,8 +118,8 @@
       "verify": "https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255",
       "scope": "Explicit connected unweighted Cayley graph family on elementary abelian groups of every prime exponent p≥5, mixing at 2π/p² with an irrational adjacency eigenvalue and an infinite-order propagator eigenphase. Counterexamples to Mullin 9.1.1, Godsil–Zhan Q3 and Coutinho–Guo OP 3.1 (PC-91354).",
       "scopeZh": "对任意素数 p≥5 构造连通无权 Cayley 图族，在 2π/p² 时刻实现瞬时均匀混合且具有无理邻接特征值及无限阶演化特征相位。否定 Mullin 9.1.1、Godsil–Zhan Q3 与 Coutinho–Guo OP 3.1（PC-91354）。",
-      "status": "15 project modules passed fresh local builds and official LeanChecker replay; standalone GitHub replay also passed. Standard axioms only; analytic extensions marked separately; no journal peer review. Submitted to Physics Commons PC-91354 (issue #14391); review pending.",
-      "statusZh": "15 个项目模块本地全新编译和官方 LeanChecker 重放通过，独立 GitHub 全新复验亦通过；仅标准公理。解析推广另行说明，尚无期刊同行评审。 已提交 Physics Commons PC-91354（#14391），待审查。",
+      "status": "15 project modules passed fresh local builds and official LeanChecker replay; standalone GitHub replay also passed. Standard axioms only; analytic extensions marked separately; no journal peer review. Physics Commons PC-91354 (issue #14391) accepted on 30 December 2026 with status AI-checked and contributor credit. Expert evaluation remains pending.",
+      "statusZh": "15 个项目模块本地全新编译和官方 LeanChecker 重放通过，独立 GitHub 全新复验亦通过；仅标准公理。解析推广另行说明，尚无期刊同行评审。 Physics Commons PC-91354（#14391）于2026年12月30日以 AI-checked 状态接收并列入贡献记录；领域专家评审仍待进行。",
       "submission": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14391"
     },
     {
@@ -136,8 +136,8 @@
       "verify": "https://github.com/Quantum4242/wheel-uniform-mixing/blob/ba106bfb8638238c9ea61abb77fb36851768fd54/VERIFICATION.md",
       "scope": "All ordinary adjacency wheels W_n=K_1∨C_n admit global random-time uniform average mixing exactly when n≠4 (n≥3 rim vertices). At most floor(n/2)+1 positive observation times after any prescribed bound; exact laws supported on the discrete hub clock; no atomless exact law; explicit 1/20 error-gap obstruction for W_4.",
       "scopeZh": "全体普通邻接轮图 W_n=K_1∨C_n（n≥3 为外环顶点数）具有全局随机时间均匀平均混合当且仅当 n≠4。任意等待下界后至多 ⌊n/2⌋+1 个正观测时刻；精确采样分布集中于离散中心时钟，排除无原子分布；W_4 存在显式 1/20 偏差下界。",
-      "status": "680 modules, 64,304 Lean source lines; complete fresh local compilation and stock LeanChecker replay passed with pinned upstream dependencies. Prior GitHub CI stopped on runner termination; no successful CI claim. No journal peer review.",
-      "statusZh": "680 个模块、64,304 行 Lean 源码；固定上游依赖下全新本地编译与官方 LeanChecker 全量重放通过。先前 GitHub CI 因运行器终止中断，不声称 CI 通过；尚无期刊同行评审。"
+      "status": "680 modules, 64,304 Lean source lines; complete fresh local compilation and stock LeanChecker replay passed with pinned upstream dependencies. Prior GitHub CI stopped on runner termination; no successful CI claim. No journal peer review. OQP A60 references the wheel result, without a separate acceptance or externally rerun proof established by that mention.",
+      "statusZh": "680 个模块、64,304 行 Lean 源码；固定上游依赖下全新本地编译与官方 LeanChecker 全量重放通过。先前 GitHub CI 因运行器终止中断，不声称 CI 通过；尚无期刊同行评审。 OQP A60 引述轮图成果，该引述不代表独立外部验收或重跑证明。"
     },
     {
       "id": "QWM-09",
@@ -204,8 +204,8 @@
       "verify": "https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/blob/19111c60a41c0afef2cd6030450733f5e0045bc8/formal/ENDPOINTS.md",
       "scope": "Full four-mode classification for arbitrary nonempty strong products of complete bipartite graphs and sharp least fixed approximate observation budgets; factor marginals, non-torsion path-pair saturation, claw powers, and nine forbidden subproducts.",
       "scopeZh": "任意非空有限完全二部图强积四种均匀混合的完整分类与最少固定近似观测次数；因子边际、非单位根路径对饱和、爪图强积幂及九类禁子积。",
-      "status": "189 modules from a new local output directory compiled and officially replayed, 739 standard axiom reports; 41 new modules and 148 frozen reused modules. Exact P3 strong P3 exclusion explicitly uses the classical Gelfond–Schneider special case; the budget endpoint has no such premise. Independent public GitHub CI fresh compilation and kernel replay also passed (189 modules, 739 standard-only reports); no journal peer review.",
-      "statusZh": "189个模块全新本地编译及官方内核重放通过，739项标准公理报告；41个新增模块，148个冻结复用模块。路径对精确否定显式使用经典 Gelfond–Schneider 特例，预算总定理无此前提。独立公开 GitHub CI 全新编译与内核重放亦通过（189模块、739项标准公理报告），尚无期刊同行评审。"
+      "status": "189 modules from a new local output directory compiled and officially replayed, 739 standard axiom reports; 41 new modules and 148 frozen reused modules. Exact P3 strong P3 exclusion explicitly uses the classical Gelfond–Schneider special case; the budget endpoint has no such premise. Independent public GitHub CI fresh compilation and kernel replay also passed (189 modules, 739 standard-only reports); no journal peer review. The external Gelfond–Schneider theorem itself is not certified in this bundle.",
+      "statusZh": "189个模块全新本地编译及官方内核重放通过，739项标准公理报告；41个新增模块，148个冻结复用模块。路径对精确否定显式使用经典 Gelfond–Schneider 特例，预算总定理无此前提。独立公开 GitHub CI 全新编译与内核重放亦通过（189模块、739项标准公理报告），尚无期刊同行评审。 外部 Gelfond–Schneider 定理本身未在此证明包认证。"
     },
     {
       "id": "QWM-13",
@@ -221,8 +221,8 @@
       "verify": "https://github.com/Quantum4242/strong-power-quantum-multifractals/blob/f4da352ab09661d62e801a9a28a02a88f258c24c/verification/CI-REPORT.md",
       "scope": "Exact shared-phase representation of actual long-time position probabilities on strong graph powers; Rényi dimensions, spectral-rank return law, full C4 symbolic singularity spectrum, logarithmic-time Gaussian crossover of probability and information observables, and ordinary matching-coupled families with identical multifractal spectra but opposite four-mode mixing feasibility.",
       "scopeZh": "普通强积图真实长期位置概率的共享相位表示、Rényi 维数、谱秩回返律、四环完整符号奇异谱、概率与信息观测量的对数时间高斯过渡，以及多重分形谱相同而四种混合可行性相反的普通匹配耦合图族。",
-      "status": "Seven numbered main theorem families and explicit C4 symbolic spectrum formally verified under their stated hypotheses. 332/332 pinned sources (331 research modules and one reused dependency) freshly compiled and independently replayed by official LeanChecker, 1,299 standard project axiom reports plus 2 standard-only reports for the separately pinned external Matveev result. Additional analytic/computational supplements are explicitly delimited; no journal peer review.",
-      "statusZh": "七组编号主定理及四环显式符号奇异谱在所述假设下已形式化；332/332 固定源码（331 个研究模块及1个复用依赖）全新编译和官方 LeanChecker 独立重放通过，1299 项项目标准公理报告及2项单独固定 Matveev 依赖标准公理报告通过。额外解析/计算补充有明确边界，无期刊同行评审。"
+      "status": "Seven numbered main theorem families and explicit C4 symbolic spectrum formally verified under their stated hypotheses. 332/332 pinned sources (331 research modules and one reused dependency) freshly compiled and independently replayed by official LeanChecker, 1,299 standard project axiom reports plus 2 standard-only reports for the separately pinned external Matveev result. Additional analytic/computational supplements are explicitly delimited; no journal peer review. Clean CI run 53111258244, job 164465506438, completed successfully, as documented in the pinned report.",
+      "statusZh": "七组编号主定理及四环显式符号奇异谱在所述假设下已形式化；332/332 固定源码（331 个研究模块及1个复用依赖）全新编译和官方 LeanChecker 独立重放通过，1299 项项目标准公理报告及2项单独固定 Matveev 依赖标准公理报告通过。额外解析/计算补充有明确边界，无期刊同行评审。 固定验证报告记录全新 CI 运行53111258244、任务164465506438成功完成。"
     },
     {
       "id": "QWM-R01",
