@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-31",
+  "last_checked": "2027-01-01",
   "papers": [
     {
       "id": "QWM-01",
@@ -206,6 +206,23 @@
       "scopeZh": "任意非空有限完全二部图强积四种均匀混合的完整分类与最少固定近似观测次数；因子边际、非单位根路径对饱和、爪图强积幂及九类禁子积。",
       "status": "189 modules from a new local output directory compiled and officially replayed, 739 standard axiom reports; 41 new modules and 148 frozen reused modules. Exact P3 strong P3 exclusion explicitly uses the classical Gelfond–Schneider special case; the budget endpoint has no such premise. Independent public GitHub CI fresh compilation and kernel replay also passed (189 modules, 739 standard-only reports); no journal peer review.",
       "statusZh": "189个模块全新本地编译及官方内核重放通过，739项标准公理报告；41个新增模块，148个冻结复用模块。路径对精确否定显式使用经典 Gelfond–Schneider 特例，预算总定理无此前提。独立公开 GitHub CI 全新编译与内核重放亦通过（189模块、739项标准公理报告），尚无期刊同行评审。"
+    },
+    {
+      "id": "QWM-13",
+      "category": "core",
+      "year": 2027,
+      "title": "Multifractal quantum probabilities and logarithmic-time information scaling on strong graph powers",
+      "zh": "强积图的量子概率多重分形与对数时间信息尺度",
+      "repo": "strong-power-quantum-multifractals",
+      "edition": "v1.0.0",
+      "en": "https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-en.pdf",
+      "cn": "https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-zh.pdf",
+      "release": "https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/tag/v1.0.0",
+      "verify": "https://github.com/Quantum4242/strong-power-quantum-multifractals/blob/f4da352ab09661d62e801a9a28a02a88f258c24c/verification/CI-REPORT.md",
+      "scope": "Exact shared-phase representation of actual long-time position probabilities on strong graph powers; Rényi dimensions, spectral-rank return law, full C4 symbolic singularity spectrum, logarithmic-time Gaussian crossover of probability and information observables, and ordinary matching-coupled families with identical multifractal spectra but opposite four-mode mixing feasibility.",
+      "scopeZh": "普通强积图真实长期位置概率的共享相位表示、Rényi 维数、谱秩回返律、四环完整符号奇异谱、概率与信息观测量的对数时间高斯过渡，以及多重分形谱相同而四种混合可行性相反的普通匹配耦合图族。",
+      "status": "Seven numbered main theorem families and explicit C4 symbolic spectrum formally verified under their stated hypotheses. 332/332 pinned sources (331 research modules and one reused dependency) freshly compiled and independently replayed by official LeanChecker, 1,299 standard project axiom reports plus 2 standard-only reports for the separately pinned external Matveev result. Additional analytic/computational supplements are explicitly delimited; no journal peer review.",
+      "statusZh": "七组编号主定理及四环显式符号奇异谱在所述假设下已形式化；332/332 固定源码（331 个研究模块及1个复用依赖）全新编译和官方 LeanChecker 独立重放通过，1299 项项目标准公理报告及2项单独固定 Matveev 依赖标准公理报告通过。额外解析/计算补充有明确边界，无期刊同行评审。"
     },
     {
       "id": "QWM-R01",

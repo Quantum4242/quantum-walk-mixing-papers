@@ -21,6 +21,7 @@
 - **笛卡尔积补图刚性**：全时刻逆定理及混合 Hamming 补图分类（QWM-10）。
 - **强积混合与资源**：四种混合及有限预算层数不变性、强积路径全参数分类（QWM-11）。
 - **完全二部强积分类**：四种均匀混合及最少固定观测次数（QWM-12）。
+- **强积图多重分形与信息尺度**：量子概率奇异谱、对数时间过渡与混合性质区分（QWM-13）。
 - **数学工具**：可复用矩阵不等式、精确代数和可检查证明。
 
 ## 核心研究论文
@@ -125,6 +126,14 @@ Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分
 
 **状态:** 189个模块全新本地编译及官方内核重放通过，739项标准公理报告；41个新增模块，148个冻结复用模块。路径对精确否定显式使用经典 Gelfond–Schneider 特例，预算总定理无此前提。独立公开 GitHub CI 全新编译与内核重放亦通过（189模块、739项标准公理报告），尚无期刊同行评审。 [GitHub 验证](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/actions/runs/52990865750)。
 
+### QWM-13 — 强积图的量子概率多重分形与对数时间信息尺度
+
+普通强积图真实长期位置概率的共享相位表示、Rényi 维数、谱秩回返律、四环完整符号奇异谱、概率与信息观测量的对数时间高斯过渡，以及多重分形谱相同而四种混合可行性相反的普通匹配耦合图族。
+
+[英文](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-zh.pdf) · [版本](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/tag/v1.0.0) · [复现与审查](https://github.com/Quantum4242/strong-power-quantum-multifractals/blob/f4da352ab09661d62e801a9a28a02a88f258c24c/verification/CI-REPORT.md) · [仓库](https://github.com/Quantum4242/strong-power-quantum-multifractals)
+
+**状态:** 七组编号主定理及四环显式符号奇异谱在所述假设下已形式化；332/332 固定源码（331 个研究模块及1个复用依赖）全新编译和官方 LeanChecker 独立重放通过，1299 项项目标准公理报告及2项单独固定 Matveev 依赖标准公理报告通过。额外解析/计算补充有明确边界，无期刊同行评审。
+
 ## 相关数学成果
 
 ### QWM-R01 — 实正交矩阵最大元素绝对值的锐下界
@@ -160,4 +169,4 @@ Hamming 自然时钟零陪集判据；低密度商及独立方向的全时刻分
 - 引用请使用每篇论文的原始标题和明确版本。已知在先、同期和重合成果在原文中注明；欢迎有依据的纠错。
 - 本索引作为轻量主页，仅收录已经公开的材料。后续只在形成实质性、完整且审查通过的研究成果时加入新论文。各原仓库的许可独立生效。
 
-最近核对：2026-12-31。
+最近核对：2027-01-01。

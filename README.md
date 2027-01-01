@@ -21,6 +21,7 @@ The series index below remains independent. The map also tracks external papers,
 - **Complement product rigidity:** all-time converse and mixed Hamming complement classification (QWM-10).
 - **Strong-product mixing and resources:** depth-invariant four-mode mixing and finite readout budgets, all-depth path classification (QWM-11).
 - **Complete bipartite strong-product classification:** four mixing modes and sharp observation budgets (QWM-12).
+- **Strong-power multifractals and information scaling:** probability singularity spectra, logarithmic-time crossovers and mixing discrimination (QWM-13).
 - **Mathematical tools:** reusable matrix inequalities, exact algebra, and checkable proofs.
 
 ## Core research papers
@@ -125,6 +126,14 @@ Full four-mode classification for arbitrary nonempty strong products of complete
 
 **Status:** 189 modules from a new local output directory compiled and officially replayed, 739 standard axiom reports; 41 new modules and 148 frozen reused modules. Exact P3 strong P3 exclusion explicitly uses the classical Gelfond–Schneider special case; the budget endpoint has no such premise. Independent public GitHub CI fresh compilation and kernel replay also passed (189 modules, 739 standard-only reports); no journal peer review. [GitHub verification](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/actions/runs/52990865750).
 
+### QWM-13 — Multifractal quantum probabilities and logarithmic-time information scaling on strong graph powers
+
+Exact shared-phase representation of actual long-time position probabilities on strong graph powers; Rényi dimensions, spectral-rank return law, full C4 symbolic singularity spectrum, logarithmic-time Gaussian crossover of probability and information observables, and ordinary matching-coupled families with identical multifractal spectra but opposite four-mode mixing feasibility.
+
+[English](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/strong-power-quantum-multifractals/blob/f4da352ab09661d62e801a9a28a02a88f258c24c/verification/CI-REPORT.md) · [Repository](https://github.com/Quantum4242/strong-power-quantum-multifractals)
+
+**Status:** Seven numbered main theorem families and explicit C4 symbolic spectrum formally verified under their stated hypotheses. 332/332 pinned sources (331 research modules and one reused dependency) freshly compiled and independently replayed by official LeanChecker, 1,299 standard project axiom reports plus 2 standard-only reports for the separately pinned external Matveev result. Additional analytic/computational supplements are explicitly delimited; no journal peer review.
+
 ## Related mathematical work
 
 ### QWM-R01 — Sharp Entrywise Bounds for Real Orthogonal Matrices
@@ -160,4 +169,4 @@ Explicit half-integer 17-time readout; prior existence and support upper bound c
 - Cite the original paper title and a specific edition. Prior and contemporaneous overlapping work is credited in the individual manuscripts. Evidence-based corrections are welcome.
 - This lightweight index only links to public materials. New papers are added after substantial coherent progress and a satisfactory provenance, proof, and reproducibility review. The original repositories retain their own licenses.
 
-Last checked: 2026-12-31.
+Last checked: 2027-01-01.
