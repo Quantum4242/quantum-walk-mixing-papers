@@ -32,7 +32,7 @@ All-length arithmetic classification for paths; prescribed algebraic-step grid e
 
 [English](https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/PathUAM-CP529-main-en.pdf) · [中文](https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/PathUAM-CP529-main-zh.pdf) · [Edition](https://github.com/Quantum4242/path-uniform-mixing-classification/releases/tag/v1.0.1) · [Verification / provenance](https://github.com/Quantum4242/path-uniform-mixing-classification/blob/c0e1f43f125be06b5c2e1a58767e40931906c808/publication/REPRODUCIBILITY.md) · [Repository](https://github.com/Quantum4242/path-uniform-mixing-classification)
 
-**Status:** Historical Lean production certification completed; enhanced independent kernel replay and third-party fresh-project replay remain incomplete. Credits contemporaneous overlapping work.
+**Status:** Historical Lean production certification completed; enhanced independent kernel replay and third-party fresh-project replay remain incomplete. Credits contemporaneous overlapping work. Frozen CP492 evidence records 1,209/1,209 modules, 9,957 module and 9,984 root audit targets (overlapping). OQP A60 lists this as one of four claimed proofs; its Lean-verified badge refers to Kuprel's separate development, not this one.
 
 ### QWM-02 — Uniform Average Mixing of Continuous-Time Quantum Walks on All Cycle Graphs
 
@@ -40,7 +40,7 @@ Every ordinary cycle admits random-time UAM; at most floor(n/2)+1 observation ti
 
 [English](https://github.com/Quantum4242/cycle-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/cycle-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/cycle-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/cycle-uniform-mixing/actions/runs/51961093053) · [Repository](https://github.com/Quantum4242/cycle-uniform-mixing)
 
-**Status:** 361 Lean modules; fresh build and stock replay passed. External maintainer review on OQP #225, not journal peer review.
+**Status:** 361/361 project modules freshly compiled and officially replayed on standalone CI with zero checked-object reuse. OQP #225 records maintainer review of the full manuscript/supplement, arithmetic rerun and independent numerical checks; Lean statements inspected, build not rerun externally. Listed as progress on the residual graph-family question of A60, not a separate OQP verification badge or journal peer review.
 
 ### QWM-03 — Uniform Average Mixing on Cartesian Products of Complete and Complete Bipartite Graphs
 
@@ -48,7 +48,7 @@ Classification of arbitrary unweighted Cartesian products in the stated families
 
 [English](https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-en.pdf) · [中文](https://github.com/Quantum4242/cartesian-uniform-mixing/releases/download/v1.0.0/product-core-zh.pdf) · [Edition](https://github.com/Quantum4242/cartesian-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/cartesian-uniform-mixing/blob/7187eebf636bc6a97cc0a6a2cee584f3fb99459f/VERIFICATION.md) · [Repository](https://github.com/Quantum4242/cartesian-uniform-mixing)
 
-**Status:** 49 Lean modules, 154 standard-only axiom reports; fresh local and standalone GitHub replays passed.
+**Status:** 49 Lean modules, 154 standard-only axiom reports; fresh local and standalone GitHub replays passed. OQP A60 references this graph-family result; no separate external acceptance or replay is established by that mention.
 
 ### QWM-04 — Local Instantaneous Uniform Mixing with Rationally Independent Spectral Gaps
 
@@ -56,7 +56,7 @@ Local instantaneous uniform mixing classification in the rationally independent 
 
 [English](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/download/v1.0.0/independent-mixing-en.pdf) · [中文](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/download/v1.0.0/independent-mixing-zh.pdf) · [Edition](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/local-instantaneous-uniform-mixing/actions/runs/52450351915) · [Repository](https://github.com/Quantum4242/local-instantaneous-uniform-mixing)
 
-**Status:** Three GitHub verification jobs passed; does not classify unrestricted global mixing.
+**Status:** 101 custom source modules (95 legacy, six interfaces/linking); three GitHub verification jobs passed. Main local classification and synchronization formalized with the pinned published Schanuel theorem linked; no new axiom, no new independent replay of the entire 1,710-module upstream proof. Unrestricted global classification and separate formalization of two analytic example families are not claimed.
 
 ### QWM-05 — Uniform Mixing and Sampling Rigidity in Weighted Affine-Plane Quantum Walks
 
@@ -64,7 +64,7 @@ Four-way exact/approximate, instantaneous/random-time mixing thresholds for a pa
 
 [English](https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/download/v1.0.0/affine-mixing-en.pdf) · [中文](https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/download/v1.0.0/affine-mixing-zh.pdf) · [Edition](https://github.com/Quantum4242/affine-plane-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/affine-plane-uniform-mixing/actions/runs/52459338210) · [Repository](https://github.com/Quantum4242/affine-plane-uniform-mixing)
 
-**Status:** 52 Lean modules; 184 standard-only axiom reports; both CI jobs passed. Additional protocol/arithmetic corollaries are analytic.
+**Status:** 52 Lean modules; 184 standard-only axiom reports; both CI jobs passed. Additional protocol/arithmetic corollaries are analytic. The 52-module revision's GitHub run #2 succeeded; analytic Section 5's arbitrary-rank character exclusion explicitly assumes Schanuel and is not end-to-end Lean verified.
 
 ### QWM-06 — Decidability of Instantaneous and Random-Time Uniform Mixing for Finite Algebraic Hamiltonians
 
@@ -72,7 +72,7 @@ Finite time-independent spectral decisions for global instantaneous uniform mixi
 
 [English](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/quantum-uniform-mixing-decidability/blob/v1.0.0/reproduction/VERIFICATION.md) · [Repository](https://github.com/Quantum4242/quantum-uniform-mixing-decidability)
 
-**Status:** 80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review.
+**Status:** 80 local modules freshly compiled and individually replayed; 276 standard-only axiom reports and 21 exact random-time cases. Pinned external dependencies reused; no whole-upstream independent replay or peer review. The linked decision theorem uses the named published Schanuel proof, without adding an axiom; full upstream replay remains outside this verification. The Python prototype is not a formally verified general QE solver.
 
 ### QWM-07 — Nonintegral Cayley Graphs with Instantaneous Uniform Mixing
 
@@ -82,7 +82,7 @@ Explicit connected unweighted Cayley graph family on elementary abelian groups o
 
 **Status:** 15 project modules passed fresh local builds and official LeanChecker replay; standalone GitHub replay also passed. Standard axioms only; analytic extensions marked separately; no journal peer review. [GitHub replay](https://github.com/Quantum4242/nonintegral-cayley-uniform-mixing/actions/runs/52643243255).
 
-**Submission:** [Physics Commons PC-91354 · #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391) (submitted; review pending).
+**Submission:** [Physics Commons PC-91354 · #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391) (accepted 30 December 2026 as AI-checked with contributor credit; expert evaluation pending; not journal peer review).
 
 ### QWM-08 — Uniform Average Mixing of Continuous-Time Quantum Walks on Wheel Graphs
 
@@ -90,7 +90,7 @@ All ordinary adjacency wheels W_n=K_1∨C_n admit global random-time uniform ave
 
 [English](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-en.pdf) · [中文](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-zh.pdf) · [Mathematical supplement](https://github.com/Quantum4242/wheel-uniform-mixing/releases/download/v1.0.0/wheel-supplement.pdf) · [Edition](https://github.com/Quantum4242/wheel-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/wheel-uniform-mixing/blob/ba106bfb8638238c9ea61abb77fb36851768fd54/VERIFICATION.md) · [Repository](https://github.com/Quantum4242/wheel-uniform-mixing)
 
-**Status:** 680 modules, 64,304 Lean source lines; complete fresh local compilation and stock LeanChecker replay passed with pinned upstream dependencies. Prior GitHub CI stopped on runner termination; no successful CI claim. No journal peer review.
+**Status:** 680 modules, 64,304 Lean source lines; complete fresh local compilation and stock LeanChecker replay passed with pinned upstream dependencies. Prior GitHub CI stopped on runner termination; no successful CI claim. No journal peer review. OQP A60 references the wheel result, without a separate acceptance or externally rerun proof established by that mention.
 
 ### QWM-09 — Uniform mixing on Hamming quotients and exponent-four Cayley graphs
 
@@ -124,7 +124,7 @@ Full four-mode classification for arbitrary nonempty strong products of complete
 
 [English](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/blob/19111c60a41c0afef2cd6030450733f5e0045bc8/formal/ENDPOINTS.md) · [Repository](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing)
 
-**Status:** 189 modules from a new local output directory compiled and officially replayed, 739 standard axiom reports; 41 new modules and 148 frozen reused modules. Exact P3 strong P3 exclusion explicitly uses the classical Gelfond–Schneider special case; the budget endpoint has no such premise. Independent public GitHub CI fresh compilation and kernel replay also passed (189 modules, 739 standard-only reports); no journal peer review. [GitHub verification](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/actions/runs/52990865750).
+**Status:** 189 modules from a new local output directory compiled and officially replayed, 739 standard axiom reports; 41 new modules and 148 frozen reused modules. Exact P3 strong P3 exclusion explicitly uses the classical Gelfond–Schneider special case; the budget endpoint has no such premise. Independent public GitHub CI fresh compilation and kernel replay also passed (189 modules, 739 standard-only reports); no journal peer review. The external Gelfond–Schneider theorem itself is not certified in this bundle. [GitHub verification](https://github.com/Quantum4242/complete-bipartite-strong-product-uniform-mixing/actions/runs/52990865750).
 
 ### QWM-13 — Multifractal quantum probabilities and logarithmic-time information scaling on strong graph powers
 
@@ -132,7 +132,13 @@ Exact shared-phase representation of actual long-time position probabilities on 
 
 [English](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-en.pdf) · [中文](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/download/v1.0.0/paper-zh.pdf) · [Edition](https://github.com/Quantum4242/strong-power-quantum-multifractals/releases/tag/v1.0.0) · [Verification / provenance](https://github.com/Quantum4242/strong-power-quantum-multifractals/blob/f4da352ab09661d62e801a9a28a02a88f258c24c/verification/CI-REPORT.md) · [Repository](https://github.com/Quantum4242/strong-power-quantum-multifractals)
 
-**Status:** Seven numbered main theorem families and explicit C4 symbolic spectrum formally verified under their stated hypotheses. 332/332 pinned sources (331 research modules and one reused dependency) freshly compiled and independently replayed by official LeanChecker, 1,299 standard project axiom reports plus 2 standard-only reports for the separately pinned external Matveev result. Additional analytic/computational supplements are explicitly delimited; no journal peer review.
+**Status:** Seven numbered main theorem families and explicit C4 symbolic spectrum formally verified under their stated hypotheses. 332/332 pinned sources (331 research modules and one reused dependency) freshly compiled and independently replayed by official LeanChecker, 1,299 standard project axiom reports plus 2 standard-only reports for the separately pinned external Matveev result. Additional analytic/computational supplements are explicitly delimited; no journal peer review. Clean CI run 53111258244, job 164465506438, completed successfully, as documented in the pinned report.
+
+## External platform records
+
+[OQP A60](https://openquantumproblems.com/p/A60) · [OQP contributor/review listing](https://openquantumproblems.com/contributors) · [Cycle submission and maintainer review #225](https://github.com/jpbruneton/open_quantum_problems/issues/225) · [Physics Commons PC-91354 decision #14391](https://github.com/OpenRSI-Foundation/physics-commons/issues/14391).
+
+The latest public GitHub release tag for QWM-01 is v1.0.1; QWM-02–13 use v1.0.0. QWM-09 links a separately pinned 1 January revision. QWM-R01's attribution correction is v1.1.1. Release, repository verification, platform listing or acceptance, expert review and journal publication are distinct. No journal acceptance or independent expert acceptance is established by these records; where no external record is linked, status remains unverified.
 
 ## Related mathematical work
 
