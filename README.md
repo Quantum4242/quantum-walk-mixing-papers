@@ -10,6 +10,16 @@ A curated index of publicly released AI-assisted research on continuous-time qua
 
 The series index below remains independent. The map also tracks external papers, public proof projects, corrections and open questions.
 
+## Research review
+
+### QWM-S01 — Uniform Mixing in Continuous-Time Quantum Walks: Graph Classifications and a Unified Spectral Framework
+
+Field-wide review of mixing notions, graph-family classifications, spectral–phase–moment tools, research results and open problems, including selected analytic deductions on decidability boundaries.
+
+[English](https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/review-en.pdf) · [中文](https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/review-zh.pdf) · [Edition](https://github.com/Quantum4242/quantum-uniform-mixing-review/releases/tag/v0.4.3) · [Verification / provenance](https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/AUDIT.json) · [Repository](https://github.com/Quantum4242/quantum-uniform-mixing-review)
+
+**Status:** Public bilingual research preprint, 36 English and 31 Chinese pages; 105 references, 10 figures, 9 tables per language. Selected claims reviewed, 146 exact algebraic and 61 numerical identity checks; individual prior formalization scopes cited, no blanket Lean certificate or journal peer review.
+
 ## Research themes
 
 - **Graph-family classification:** random-time uniform average mixing on paths, cycles, and Cartesian products.

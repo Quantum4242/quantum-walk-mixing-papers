@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2027-01-01",
+  "last_checked": "2027-01-03",
   "papers": [
     {
       "id": "QWM-01",
@@ -274,6 +274,23 @@
       "scopeZh": "2000 以下的 91 个非负整数读出时刻及独立相位环面证明。",
       "status": "Exact interval certificates; partial Lean formalization only, no confirmed full matrix proof build.",
       "statusZh": "精确区间证书；仅部分 Lean 形式化，完整矩阵证明编译未获确认。"
+    },
+    {
+      "id": "QWM-S01",
+      "category": "review",
+      "year": 2027,
+      "title": "Uniform Mixing in Continuous-Time Quantum Walks: Graph Classifications and a Unified Spectral Framework",
+      "zh": "连续时间量子行走均匀混合的研究进展：图族分类与统一谱方法",
+      "repo": "quantum-uniform-mixing-review",
+      "edition": "v0.4.3",
+      "en": "https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/review-en.pdf",
+      "cn": "https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/review-zh.pdf",
+      "release": "https://github.com/Quantum4242/quantum-uniform-mixing-review/releases/tag/v0.4.3",
+      "verify": "https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/AUDIT.json",
+      "scope": "Field-wide review of mixing notions, graph-family classifications, spectral–phase–moment tools, research results and open problems, including selected analytic deductions on decidability boundaries.",
+      "scopeZh": "综述各类均匀混合、图族分类、谱—相位—矩方法、既有研究成果及开放问题，并含可计算性边界的若干解析推导。",
+      "status": "Public bilingual research preprint, 36 English and 31 Chinese pages; 105 references, 10 figures, 9 tables per language. Selected claims reviewed, 146 exact algebraic and 61 numerical identity checks; individual prior formalization scopes cited, no blanket Lean certificate or journal peer review.",
+      "statusZh": "双语预印本已公开，英文36页、中文31页，105条参考文献、10幅图、9张表。选定数学命题经146项精确代数检查及61项数值恒等式检查；原有成果认证范围逐项注明，综述本身不宣称全量 Lean 认证或期刊同行评审。"
     }
   ]
 }
