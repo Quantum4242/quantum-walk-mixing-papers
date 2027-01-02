@@ -16,7 +16,7 @@
 
 综述各类均匀混合、图族分类、谱—相位—矩方法、既有研究成果及开放问题，并含可计算性边界的若干解析推导。
 
-[英文](https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/review-en.pdf) · [中文](https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/review-zh.pdf) · [版本](https://github.com/Quantum4242/quantum-uniform-mixing-review/releases/tag/v0.4.3) · [复现与审查](https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/AUDIT.json) · [仓库](https://github.com/Quantum4242/quantum-uniform-mixing-review)
+[英文](https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/review-en.pdf) · [中文](https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/review-zh.pdf) · [版本](https://github.com/Quantum4242/quantum-uniform-mixing-review/releases/tag/v0.4.3) · [DOI](https://doi.org/10.5281/zenodo.25905722) · [复现与审查](https://github.com/Quantum4242/quantum-uniform-mixing-review/blob/60c0faf7d439ea8b62eeb3adec842aaacbaa56d6/AUDIT.json) · [仓库](https://github.com/Quantum4242/quantum-uniform-mixing-review)
 
 **状态:** 双语预印本已公开，英文36页、中文31页，105条参考文献、10幅图、9张表。选定数学命题经146项精确代数检查及61项数值恒等式检查；原有成果认证范围逐项注明，综述本身不宣称全量 Lean 认证或期刊同行评审。
 
